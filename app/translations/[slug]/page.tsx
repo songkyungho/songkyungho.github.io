@@ -218,6 +218,11 @@ function HeadingText({ text, lang }: { text: string; lang: "ko" | "en" }) {
   return <>{title}{auth && <span className="tr-auth" title="권한 수준(authority level)">{lang === "ko" ? AUTHORITY[auth] : auth}</span>}</>;
 }
 
+// 번역 모델이 거절한 문단을 다른 모델이 옮긴 블록(alt_model)에 붙이는 안내.
+function AltNote({ block }: { block: TranslationBlock }) {
+  return block.alt_model ? <p className="tr-alt-note">번역 모델이 거절한 부분이라 다른 모델({block.alt_model})이 옮겼습니다.</p> : null;
+}
+
 const UNTRANSLATED = "번역하지 않음 — 번역 모델이 생물·화학 무기 등 위험한 정보에 해당할 수 있다고 판단해 거절한 부분이라 원문을 그대로 둡니다.";
 
 const CHANGE_LABEL = { revised: "수정", added: "새 문단", removed: "삭제된 문단", moved: "옮겨진 항목" } as const;
@@ -289,7 +294,7 @@ function Row({ block }: { block: TranslationBlock }) {
     const headless = isHeadless(block.ko) && isHeadless(block.en);
     return (
       <div className="tr-row tr-tablerow">
-        <div className="tr-ko"><Table lang="ko" text={block.ko} headless={headless} /></div>
+        <div className="tr-ko"><AltNote block={block} /><Table lang="ko" text={block.ko} headless={headless} /></div>
         <div className="tr-en"><Table lang="en" text={block.en} headless={headless} /></div>
       </div>
     );
@@ -305,7 +310,7 @@ function Row({ block }: { block: TranslationBlock }) {
   }
   return (
     <div className={`tr-row tr-${block.type}`}>
-      <div className="tr-ko"><Paragraphs lang="ko" marks={block.marks} refs={block.refs} text={block.ko} /></div>
+      <div className="tr-ko"><AltNote block={block} /><Paragraphs lang="ko" marks={block.marks} refs={block.refs} text={block.ko} /></div>
       <div className="tr-en"><Paragraphs lang="en" text={block.en} /></div>
     </div>
   );

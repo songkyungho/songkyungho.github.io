@@ -263,9 +263,15 @@ def align(en: list[dict], ko: list[dict]) -> list[dict]:
     return blocks
 
 
-def main(src: str, translated: str, meta_path: str) -> None:
+def main(src: str, translated: str, meta_path: str, refusals_path=None) -> None:
     blocks, notes = extract_footnotes(merge_split_tables(align(parse(src), parse(translated))))
     # doc-translator --keep-refused: 모델이 번역을 거절한 구간은 원문이 그대로 남는다. 페이지가 안내를 달도록 표시한다.
+    # 번역기의 거절 기록(ko.md.refusals.json)을 받으면 거기 적힌, 어느 모델도 옮기지 못한 문단에서 나온 블록에만 표시한다.
+    # 기록이 없으면(손으로 돌린 옛 번역) 번역문이 원문과 같은 블록을 거절로 짐작한다.
+    refused = None
+    if refusals_path:
+        squeeze = lambda t: re.sub(r"\W+", "", t)
+        refused = [squeeze(r["en"]) for r in json.load(open(refusals_path, encoding="utf-8")).get("paragraphs", []) if not r.get("by")]
     # 법령의 조 표시('SECTION 1', 'SEC. 2')처럼 옮길 말이 없어 원문과 같은 제목은 거절이 아니다.
     label = re.compile(r"^(?:SECTION|SEC\.|Section|ARTICLE|Article|§)\s*\d", re.IGNORECASE)
     # 법전 조문 번호만 있는 문단('(5 ILCS 140/7.5)', '(740 ILCS 174/15)')도 옮길 말이 없다.
@@ -284,6 +290,8 @@ def main(src: str, translated: str, meta_path: str) -> None:
                 continue
             stripped = block["en"].strip()
             if citation.match(stripped) or link.match(stripped) or names_only(stripped):
+                continue
+            if refused is not None and not any(len(squeeze(stripped)) >= 12 and squeeze(stripped) in text for text in refused):
                 continue
             block["untranslated"] = True
     for n, block in enumerate(blocks):
@@ -304,4 +312,4 @@ def main(src: str, translated: str, meta_path: str) -> None:
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])

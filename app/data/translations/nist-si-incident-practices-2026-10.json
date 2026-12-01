@@ -938,119 +938,102 @@
    "type": "li",
    "en": "[1] NIST CSWP 29: Cybersecurity Framework 2.0, functions Govern, Identify, Protect, Detect, Respond, and Recover. https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf.",
    "ko": "[1] NIST CSWP 29: Cybersecurity Framework 2.0, functions Govern, Identify, Protect, Detect, Respond, and Recover. https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[2] NIST SP 800-61 Rev. 3 Incident Response Recommendations and Considerations for Cybersecurity Risk Management: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf.",
    "ko": "[2] NIST SP 800-61 Rev. 3 Incident Response Recommendations and Considerations for Cybersecurity Risk Management: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[3] NIST SP 800-53 Rev. 5: Security and Privacy Controls for Information Systems and Organizations. https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf.",
    "ko": "[3] NIST SP 800-53 Rev. 5: Security and Privacy Controls for Information Systems and Organizations. https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[4] NIST SP 800-207 Zero Trust Architecture: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf.",
    "ko": "[4] NIST SP 800-207 Zero Trust Architecture: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[5] NIST IR 8587: Protecting Tokens and Assertions from Forgery, Theft, and Misuse. https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8587.pdf.",
    "ko": "[5] NIST IR 8587: Protecting Tokens and Assertions from Forgery, Theft, and Misuse. https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8587.pdf.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[6] NCSC-UK, CISA, et al. Guidelines for secure AI system development. https://www.ncsc.gov.uk/sites/default/files/documents/Guidelines-for-secure-AI-system-development.pdf.",
    "ko": "[6] NCSC-UK, CISA, et al. Guidelines for secure AI system development. https://www.ncsc.gov.uk/sites/default/files/documents/Guidelines-for-secure-AI-system-development.pdf.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[7] NIST SP 800-218A Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218A.pdf.",
    "ko": "[7] NIST SP 800-218A Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218A.pdf.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[8] NSA, CISA, FBI, et al. Joint Guidance on Deploying AI Systems Securely. https://media.defense.gov/2024/Apr/15/2003439257/-1/-1/0/CSI-DEPLOYING-AI-SYSTEMS-SECURELY.PDF.",
    "ko": "[8] NSA, CISA, FBI, et al. Joint Guidance on Deploying AI Systems Securely. https://media.defense.gov/2024/Apr/15/2003439257/-1/-1/0/CSI-DEPLOYING-AI-SYSTEMS-SECURELY.PDF.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[9] ASD's ACSC, CISA, NSA, et al. Careful Adoption of Agentic AI Services. https://www.cyber.gov.au/sites/default/files/2026-05/careful_adoption_of_agentic_ai_services.pdf.",
    "ko": "[9] ASD's ACSC, CISA, NSA, et al. Careful Adoption of Agentic AI Services. https://www.cyber.gov.au/sites/default/files/2026-05/careful_adoption_of_agentic_ai_services.pdf.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[10] CISA. SI Cybersecurity Collaboration Playbook. https://www.cisa.gov/resources-tools/resources/si-cybersecurity-collaboration-playbook.",
    "ko": "[10] CISA. SI Cybersecurity Collaboration Playbook. https://www.cisa.gov/resources-tools/resources/si-cybersecurity-collaboration-playbook.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[11] CISA. Logging Reference Architecture (LRA). https://www.cisa.gov/sites/default/files/2026-09/logging-reference-architecture-508.pdf.",
    "ko": "[11] CISA. Logging Reference Architecture (LRA). https://www.cisa.gov/sites/default/files/2026-09/logging-reference-architecture-508.pdf.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[12] CISA. Using Cyber Decoys to Strengthen Detection and Response. https://www.cisa.gov/resources-tools/resources/using-cyber-decoys-strengthen-detection-and-response.",
    "ko": "[12] CISA. Using Cyber Decoys to Strengthen Detection and Response. https://www.cisa.gov/resources-tools/resources/using-cyber-decoys-strengthen-detection-and-response.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[13] CISA. Binding Operational Directive (BOD) 26-04 and its Implementation Guidance for forensic triage and containment steps that complement Detect, Respond, and Recover activities. https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk.",
    "ko": "[13] CISA. Binding Operational Directive (BOD) 26-04 and its Implementation Guidance for forensic triage and containment steps that complement Detect, Respond, and Recover activities. https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[14] CISA. Report SI control incidents that also meet the definition of a cybersecurity incident through the Incident Reporting System. https://myservices.cisa.gov/irf.",
    "ko": "[14] CISA. Report SI control incidents that also meet the definition of a cybersecurity incident through the Incident Reporting System. https://myservices.cisa.gov/irf.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[15] NIST SP 800-218: Secure Software Development Framework. https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf.",
    "ko": "[15] NIST SP 800-218: Secure Software Development Framework. https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[16] CISA. Coordinated Vulnerability Disclosure (CVD) Program. https://www.cisa.gov/resources-tools/programs/coordinated-vulnerability-disclosure-cvd-program.",
    "ko": "[16] CISA. Coordinated Vulnerability Disclosure (CVD) Program. https://www.cisa.gov/resources-tools/programs/coordinated-vulnerability-disclosure-cvd-program.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[17] CISA. Known Exploited Vulnerabilities Catalog. https://www.cisa.gov/known-exploited-vulnerabilities-catalog.",
    "ko": "[17] CISA. Known Exploited Vulnerabilities Catalog. https://www.cisa.gov/known-exploited-vulnerabilities-catalog.",
-   "untranslated": true,
    "verbatim": true
   },
   {

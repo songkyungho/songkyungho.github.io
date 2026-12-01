@@ -99,11 +99,12 @@ export type Mark = { t: string; k: "key" | "safety" | "added" };
 export type CrossRef = { t: string; to: string };
 // table: 행은 " ⏎ ", 칸은 "|"로 나눈 Markdown 표 한 줄(scripts/import_translation.py). 첫 행이 머리글.
 // example: 대화 예시(Model Spec). 줄을 " ⏎ "로 이은 '<user> ⏎ 내용 ⏎ </user> ⏎ <comparison> ⏎ <assistant> <!-- GOOD: … --> …' 꼴.
-// untranslated: 번역 모델이 거절해 원문을 그대로 둔 블록(생물·화학 무기 관련 서술 등). ko == en.
+// untranslated: 번역 모델이 거절했고 대체 모델도 옮기지 못해 원문을 그대로 둔 블록(생물·화학 무기 관련 서술 등). ko == en.
+// alt_model: 번역 모델이 거절해 다른 모델이 옮긴 블록. 값은 그 모델 이름.
 // change: 정정본 비교 페이지에서 앞 판과 달라진 블록. added 표시는 marks(번역문)와 en_marks(원문)의 k:"added"로,
 // 지워진 구절은 removed로 싣는다. kind가 removed인 블록은 앞 판에만 있던 문단이다.
 export type BlockChange = { kind: "revised" | "added" | "removed" | "moved"; editorial?: boolean; note?: string; removed?: { en: string; ko: string }[] };
-export type TranslationBlock = { type: "h2" | "h3" | "p" | "li" | "table" | "example"; en: string; ko: string; id?: string; marks?: Mark[]; en_marks?: Mark[]; refs?: CrossRef[]; untranslated?: boolean; verbatim?: boolean; change?: BlockChange };
+export type TranslationBlock = { type: "h2" | "h3" | "p" | "li" | "table" | "example"; en: string; ko: string; id?: string; marks?: Mark[]; en_marks?: Mark[]; refs?: CrossRef[]; untranslated?: boolean; verbatim?: boolean; alt_model?: string; change?: BlockChange };
 export type TranslationDoc = {
   slug: string;
   title: string;

@@ -20,6 +20,14 @@ export function Disclaimer({ doc }: { doc: TranslationDoc }) {
             {` ${doc.blocks.filter((block) => block.untranslated).length}곳`}은 원문(영어)을 그대로 두고 표시했습니다.
           </li>
         )}
+        {doc.blocks.some((block) => block.alt_model) && (
+          <li>
+            번역 모델이 같은 이유로 거절한 부분 가운데
+            {` ${doc.blocks.filter((block) => block.alt_model).length}곳`}은 다른 모델(
+            {[...new Set(doc.blocks.flatMap((block) => block.alt_model ?? []))].join(", ")})이 옮겼고, 해당 문단에 표시했습니다.
+            용어와 문체가 나머지 부분과 다를 수 있습니다.
+          </li>
+        )}
         {doc.blocks.some((block) => block.marks?.length) && (
           <li>번역문의 형광 밑줄(AI 안전 관련 서술)과 굵은 글씨(항목의 핵심 결론)는 번역자가 LLM으로 표시한 것으로, 원문에는 없습니다.</li>
         )}

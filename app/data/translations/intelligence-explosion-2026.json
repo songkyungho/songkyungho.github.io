@@ -27,7 +27,6 @@
    "type": "p",
    "en": "Alan Chan (GovAI), Christoph Winter (CASP, University of Cambridge; Institute for Law & AI), Andrew Barto (University of Massachusetts Amherst), Jakub Pachocki (OpenAI), Geoffrey Hinton (University of Toronto, Vector Institute), Eric Horvitz (Microsoft), Yoshua Bengio (Mila, Université de Montréal, LawZero), Dawn Song (University of California, Berkeley), Jack Clark (Anthropic), Hilary Greaves (University of Oxford), Anton Korinek (University of Virginia, Anthropic), Samuel Hammond (Foundation for American Innovation), Thore Graepel (University College London), Ben Bariach (University of Oxford), Philip H. S. Torr (University of Oxford), Sheila A. McIlraith (University of Toronto, Vector Institute), Jeff Clune (University of British Columbia, Vector Institute), Sam Manning (GovAI, Foundation for American Innovation), Girish Sastry (Guidelight), Tom Davidson (Forethought), Daniel Eth (AI Policy Institute), Sören Mindermann (CASP, University of Cambridge)",
    "ko": "Alan Chan (GovAI), Christoph Winter (CASP, University of Cambridge; Institute for Law & AI), Andrew Barto (University of Massachusetts Amherst), Jakub Pachocki (OpenAI), Geoffrey Hinton (University of Toronto, Vector Institute), Eric Horvitz (Microsoft), Yoshua Bengio (Mila, Université de Montréal, LawZero), Dawn Song (University of California, Berkeley), Jack Clark (Anthropic), Hilary Greaves (University of Oxford), Anton Korinek (University of Virginia, Anthropic), Samuel Hammond (Foundation for American Innovation), Thore Graepel (University College London), Ben Bariach (University of Oxford), Philip H. S. Torr (University of Oxford), Sheila A. McIlraith (University of Toronto, Vector Institute), Jeff Clune (University of British Columbia, Vector Institute), Sam Manning (GovAI, Foundation for American Innovation), Girish Sastry (Guidelight), Tom Davidson (Forethought), Daniel Eth (AI Policy Institute), Sören Mindermann (CASP, University of Cambridge)",
-   "untranslated": true,
    "verbatim": true
   },
   {
@@ -947,364 +946,312 @@
    "type": "li",
    "en": "[1] I. J. Good, 'Speculations concerning the first ultraintelligent machine,' in Advances in computers, vol. 6, Elsevier, 1966, pp. 31-88.",
    "ko": "[1] I. J. Good, 'Speculations concerning the first ultraintelligent machine,' in Advances in computers, vol. 6, Elsevier, 1966, pp. 31-88.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[2] A. M. Turing, Intelligent machinery, a heretical theory, 1951.",
    "ko": "[2] A. M. Turing, Intelligent machinery, a heretical theory, 1951.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[3] J. Evans, B. Bratton, and B. Agüera y Arcas, 'Agentic AI and the next intelligence explosion,' Science, vol. 391, no. 6791, eaeg1895, Mar. 2026. DOI: 10.1126/science.aeg1895.",
    "ko": "[3] J. Evans, B. Bratton, and B. Agüera y Arcas, 'Agentic AI and the next intelligence explosion,' Science, vol. 391, no. 6791, eaeg1895, Mar. 2026. DOI: 10.1126/science.aeg1895.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[4] J. Pachocki, An alien mind, Sep. 2026.",
    "ko": "[4] J. Pachocki, An alien mind, Sep. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[5] M. Favaro and J. Clark, When AI builds itself: Our progress toward recursive self-improvement, and its implications, Jun. 2026.",
    "ko": "[5] M. Favaro and J. Clark, When AI builds itself: Our progress toward recursive self-improvement, and its implications, Jun. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[6] T. Tunguz, Are we being railroaded by AI? Nov. 2025.",
    "ko": "[6] T. Tunguz, Are we being railroaded by AI? Nov. 2025.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[7] C. E. Leiserson, N. C. Thompson, J. S. Emer, B. C. Kuszmaul, B. W. Lampson, D. Sanchez, and T. B. Schardl, 'There's plenty of room at the top: What will drive computer performance after Moore's law?' Science, vol. 368, no. 6495, eaam9744, Jun. 2020. DOI: 10.1126/science.aam9744.",
    "ko": "[7] C. E. Leiserson, N. C. Thompson, J. S. Emer, B. C. Kuszmaul, B. W. Lampson, D. Sanchez, and T. B. Schardl, 'There's plenty of room at the top: What will drive computer performance after Moore's law?' Science, vol. 368, no. 6495, eaam9744, Jun. 2020. DOI: 10.1126/science.aam9744.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[8] A. Ho, T. Besiroglu, E. Erdil, D. Owen, R. Rahman, Z. C. Guo, D. Atkinson, N. Thompson, and J. Sevilla, Algorithmic progress in language models, 2024.",
    "ko": "[8] A. Ho, T. Besiroglu, E. Erdil, D. Owen, R. Rahman, Z. C. Guo, D. Atkinson, N. Thompson, and J. Sevilla, Algorithmic progress in language models, 2024.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[9] OpenAI, How GPT-5.6 fuses frontier intelligence with frontier efficiency, Jul. 2026.",
    "ko": "[9] OpenAI, How GPT-5.6 fuses frontier intelligence with frontier efficiency, Jul. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[10] M. Abdin, J. Aneja, H. Behl, S. Bubeck, R. Eldan, S. Gunasekar, M. Harrison, R. J. Hewett, M. Javaheripi, P. Kauffmann, J. R. Lee, Y. T. Lee, Y. Li, W. Liu, C. C. T. Mendes, A. Nguyen, E. Price, G. de Rosa, O. Saarikivi, A. Salim, S. Shah, X. Wang, R. Ward, Y. Wu, D. Yu, C. Zhang, and Y. Zhang, Phi-4 technical report, Dec. 2024. DOI: 10.48550/arXiv.2412.08905.",
    "ko": "[10] M. Abdin, J. Aneja, H. Behl, S. Bubeck, R. Eldan, S. Gunasekar, M. Harrison, R. J. Hewett, M. Javaheripi, P. Kauffmann, J. R. Lee, Y. T. Lee, Y. Li, W. Liu, C. C. T. Mendes, A. Nguyen, E. Price, G. de Rosa, O. Saarikivi, A. Salim, S. Shah, X. Wang, R. Ward, Y. Wu, D. Yu, C. Zhang, and Y. Zhang, Phi-4 technical report, Dec. 2024. DOI: 10.48550/arXiv.2412.08905.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[11] J.-S. Denain and C. Barber, An FAQ on reinforcement learning environments, 2026.",
    "ko": "[11] J.-S. Denain and C. Barber, An FAQ on reinforcement learning environments, 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[12] D. Guo et al., 'DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning,' Nature, vol. 645, no. 8081, pp. 633-638, Sep. 2025. DOI: 10.1038/s41586-025-09422-z.",
    "ko": "[12] D. Guo et al., 'DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning,' Nature, vol. 645, no. 8081, pp. 633-638, Sep. 2025. DOI: 10.1038/s41586-025-09422-z.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[13] OpenAI, Learning to reason with LLMs, Sep. 2024.",
    "ko": "[13] OpenAI, Learning to reason with LLMs, Sep. 2024.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[14] D. Eth and T. Davidson, 'Will AI R&D automation cause a software intelligence explosion?,' 2025.",
    "ko": "[14] D. Eth and T. Davidson, 'Will AI R&D automation cause a software intelligence explosion?,' 2025.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[15] M. Favaro and P. Wright, Measurements for understanding the pace of AI development inside frontier labs, Anthropic, Sep. 2026.",
    "ko": "[15] M. Favaro and P. Wright, Measurements for understanding the pace of AI development inside frontier labs, Anthropic, Sep. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[16] METR, Frontier risk report (February to March 2026), May 2026.",
    "ko": "[16] METR, Frontier risk report (February to March 2026), May 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[17] METR, Time horizon 1.1, Jan. 2026.",
    "ko": "[17] METR, Time horizon 1.1, Jan. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[18] OpenAI, Research acceleration: The view inside OpenAI, Sep. 2026.",
    "ko": "[18] OpenAI, Research acceleration: The view inside OpenAI, Sep. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[19] B. Rank, H. Bhatnagar, A. Prabhu, S. Eisenberg, K. Nguyen, M. Bethge, and M. Andriushchenko, 'PostTrainBench: Can LLM agents automate LLM post-training?' In International Conference on Machine Learning (ICML), 2026. arXiv: 2603.08640 [cs.SE].",
    "ko": "[19] B. Rank, H. Bhatnagar, A. Prabhu, S. Eisenberg, K. Nguyen, M. Bethge, and M. Andriushchenko, 'PostTrainBench: Can LLM agents automate LLM post-training?' In International Conference on Machine Learning (ICML), 2026. arXiv: 2603.08640 [cs.SE].",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[20] J. Wen, L. Qiu, J. Benton, J. H. Kirchner, and J. Leike, Automated weak-to-strong researcher, Apr. 2026.",
    "ko": "[20] J. Wen, L. Qiu, J. Benton, J. H. Kirchner, and J. Leike, Automated weak-to-strong researcher, Apr. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[21] J. Wen, C. Si, Y.-h. Chen, H. He, and S. Feng, Predicting empirical AI research outcomes with language models, Jun. 2025. DOI: 10.48550/arXiv.2506.00794.",
    "ko": "[21] J. Wen, C. Si, Y.-h. Chen, H. He, and S. Feng, Predicting empirical AI research outcomes with language models, Jun. 2025. DOI: 10.48550/arXiv.2506.00794.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[22] C. Lu, C. Lu, R. T. Lange, Y. Yamada, S. Hu, J. Foerster, D. Ha, and J. Clune, 'Towards end-to-end automation of AI research,' Nature, vol. 651, no. 8107, pp. 914–919, Mar. 2026. DOI: 10.1038/s41586-026-10265-5.",
    "ko": "[22] C. Lu, C. Lu, R. T. Lange, Y. Yamada, S. Hu, J. Foerster, D. Ha, and J. Clune, 'Towards end-to-end automation of AI research,' Nature, vol. 651, no. 8107, pp. 914–919, Mar. 2026. DOI: 10.1038/s41586-026-10265-5.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[23] S. Rabanser, S. Kapoor, P. Kirgis, K. Liu, S. Utpala, and A. Narayanan, Towards a science of AI agent reliability, Feb. 2026. DOI: 10.48550/arXiv.2602.16666.",
    "ko": "[23] S. Rabanser, S. Kapoor, P. Kirgis, K. Liu, S. Utpala, and A. Narayanan, Towards a science of AI agent reliability, Feb. 2026. DOI: 10.48550/arXiv.2602.16666.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[24] Anthropic, 'Claude Fable 5 & Claude Mythos 5 system card,' Tech. Rep., Jun. 2026.",
    "ko": "[24] Anthropic, 'Claude Fable 5 & Claude Mythos 5 system card,' Tech. Rep., Jun. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[25] OpenAI, 'GPT-6 Astra system card,' Tech. Rep., Sep. 2026.",
    "ko": "[25] OpenAI, 'GPT-6 Astra system card,' Tech. Rep., Sep. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[26] P. Whitfill, C. Wu, J. Becker, and N. Rush, Many SWEbench-passing PRs would not be merged into main, Mar. 2026.",
    "ko": "[26] P. Whitfill, C. Wu, J. Becker, and N. Rush, Many SWEbench-passing PRs would not be merged into main, Mar. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[27] N. Bloom, C. I. Jones, J. Van Reenen, and M. Webb, 'Are ideas getting harder to find?' American Economic Review, vol. 110, no. 4, pp. 1104-1144, Apr. 2020. DOI: 10.1257/aer.20180338.",
    "ko": "[27] N. Bloom, C. I. Jones, J. Van Reenen, and M. Webb, 'Are ideas getting harder to find?' American Economic Review, vol. 110, no. 4, pp. 1104-1144, Apr. 2020. DOI: 10.1257/aer.20180338.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[28] A. Ho and P. Whitfill, The software intelligence explosion debate needs experiments, 2025.",
    "ko": "[28] A. Ho and P. Whitfill, The software intelligence explosion debate needs experiments, 2025.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[29] P. Whitfill and C. Wu, Will compute bottlenecks prevent an intelligence explosion? Aug. 2025. DOI: 10.48550/arXiv.2507.23181.",
    "ko": "[29] P. Whitfill and C. Wu, Will compute bottlenecks prevent an intelligence explosion? Aug. 2025. DOI: 10.48550/arXiv.2507.23181.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[30] J. Kaplan, S. McCandlish, T. Henighan, T. B. Brown, B. Chess, R. Child, S. Gray, A. Radford, J. Wu, and D. Amodei, Scaling laws for neural language models, Jan. 2020. DOI: 10.48550/arXiv.2001.08361.",
    "ko": "[30] J. Kaplan, S. McCandlish, T. Henighan, T. B. Brown, B. Chess, R. Child, S. Gray, A. Radford, J. Wu, and D. Amodei, Scaling laws for neural language models, Jan. 2020. DOI: 10.48550/arXiv.2001.08361.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[31] J. Hoffmann, S. Borgeaud, A. Mensch, E. Buchatskaya, T. Cai, E. Rutherford, D. de Las Casas, L. A. Hendricks, J. Welbl, A. Clark, T. Hennigan, E. Noland, K. Millican, G. van den Driessche, B. Damoc, A. Guy, S. Osindero, K. Simonyan, E. Elsen, J. W. Rae, O. Vinyals, and L. Sifre, Training compute-optimal large language models, Mar. 2022. DOI: 10.48550/arXiv.2203.15556.",
    "ko": "[31] J. Hoffmann, S. Borgeaud, A. Mensch, E. Buchatskaya, T. Cai, E. Rutherford, D. de Las Casas, L. A. Hendricks, J. Welbl, A. Clark, T. Hennigan, E. Noland, K. Millican, G. van den Driessche, B. Damoc, A. Guy, S. Osindero, K. Simonyan, E. Elsen, J. W. Rae, O. Vinyals, and L. Sifre, Training compute-optimal large language models, Mar. 2022. DOI: 10.48550/arXiv.2203.15556.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[32] P. Villalobos, A. Ho, J. Sevilla, T. Besiroglu, L. Heim, and M. Hobbhahn, Will we run out of data? Limits of LLM scaling based on human-generated data, Jun. 2024. DOI: 10.48550/arXiv.2211.04325.",
    "ko": "[32] P. Villalobos, A. Ho, J. Sevilla, T. Besiroglu, L. Heim, and M. Hobbhahn, Will we run out of data? Limits of LLM scaling based on human-generated data, Jun. 2024. DOI: 10.48550/arXiv.2211.04325.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[33] T. Davidson, B. Halperin, T. Houlden, and A. Korinek, When does automating AI research produce explosive growth? Feedback loops in innovation networks, Jul. 2026.",
    "ko": "[33] T. Davidson, B. Halperin, T. Houlden, and A. Korinek, When does automating AI research produce explosive growth? Feedback loops in innovation networks, Jul. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[34] L. Emberson and Y. Edelman, Frontier training runs will likely stop getting longer by around 2027, Jul. 2025.",
    "ko": "[34] L. Emberson and Y. Edelman, Frontier training runs will likely stop getting longer by around 2027, Jul. 2025.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[35] T. Davidson, J.-S. Denain, P. Villalobos, and G. Bas, AI capabilities can be significantly improved without expensive retraining, Dec. 2023. DOI: 10.48550/arXiv.2312.07413.",
    "ko": "[35] T. Davidson, J.-S. Denain, P. Villalobos, and G. Bas, AI capabilities can be significantly improved without expensive retraining, Dec. 2023. DOI: 10.48550/arXiv.2312.07413.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[36] A. Novikov, N. Vũ, M. Eisenberger, E. Dupont, P.-S. Huang, A. Z. Wagner, S. Shirobokov, B. Kozlovskii, F. J. R. Ruiz, A. Mehrabian, M. P. Kumar, A. See, S. Chaudhuri, G. Holland, A. Davies, S. Nowozin, P. Kohli, and M. Balog, AlphaEvolve: A coding agent for scientific and algorithmic discovery, Jun. 2025. DOI: 10.48550/arXiv.2506.13131.",
    "ko": "[36] A. Novikov, N. Vũ, M. Eisenberger, E. Dupont, P.-S. Huang, A. Z. Wagner, S. Shirobokov, B. Kozlovskii, F. J. R. Ruiz, A. Mehrabian, M. P. Kumar, A. See, S. Chaudhuri, G. Holland, A. Davies, S. Nowozin, P. Kohli, and M. Balog, AlphaEvolve: A coding agent for scientific and algorithmic discovery, Jun. 2025. DOI: 10.48550/arXiv.2506.13131.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[37] T. Cunningham, L. Althoff, B. Halperin, B. Jabarian, A. Koh, A. Ramani, P. Trammell, P. Whitfill, and C. Wu, The economics of recursive self-improvement, Jul. 2026.",
    "ko": "[37] T. Cunningham, L. Althoff, B. Halperin, B. Jabarian, A. Koh, A. Ramani, P. Trammell, P. Whitfill, and C. Wu, The economics of recursive self-improvement, Jul. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[38] H. Wang, T. Fu, Y. Du, W. Gao, K. Huang, Z. Liu, P. Chandak, S. Liu, P. Van Katwyk, A. Deac, A. Anandkumar, K. Bergen, C. P. Gomes, S. Ho, P. Kohli, J. Lasenby, J. Leskovec, T.-Y. Liu, A. Manrai, D. Marks, B. Ramsundar, L. Song, J. Sun, J. Tang, P. Veličković, M. Welling, L. Zhang, C. W. Coley, Y. Bengio, and M. Zitnik, 'Scientific discovery in the age of artificial intelligence,' Nature, vol. 620, no. 7972, pp. 47-60, Aug. 2023. DOI: 10.1038/s41586-023-06221-2.",
    "ko": "[38] H. Wang, T. Fu, Y. Du, W. Gao, K. Huang, Z. Liu, P. Chandak, S. Liu, P. Van Katwyk, A. Deac, A. Anandkumar, K. Bergen, C. P. Gomes, S. Ho, P. Kohli, J. Lasenby, J. Leskovec, T.-Y. Liu, A. Manrai, D. Marks, B. Ramsundar, L. Song, J. Sun, J. Tang, P. Veličković, M. Welling, L. Zhang, C. W. Coley, Y. Bengio, and M. Zitnik, 'Scientific discovery in the age of artificial intelligence,' Nature, vol. 620, no. 7972, pp. 47-60, Aug. 2023. DOI: 10.1038/s41586-023-06221-2.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[39] K. E. Drexler, Radical abundance: How a revolution in nanotechnology will change civilization. PublicAffairs, 2013.",
    "ko": "[39] K. E. Drexler, Radical abundance: How a revolution in nanotechnology will change civilization. PublicAffairs, 2013.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[40] Y. Bengio, S. Clare, C. Prunkl, M. Murray, M. Andriushchenko, B. Bucknall, R. Bommasani, S. Casper, T. Davidson, R. Douglas, D. Duvenaud, P. Fox, U. Gohar, R. Hadshar, A. Ho, T. Hu, C. Jones, S. Kapoor, A. Kasirzadeh, S. Manning, N. Maslej, V. Mavroudis, C. McGlynn, R. Moulange, J. Newman, K. Y. Ng, P. Paskov, S. Rismani, G. Sastry, E. Seger, S. Singer, C. Stix, L. Velasco, N. Wheeler, D. Acemoglu, V. Conitzer, T. G. Dietterich, E. W. Felten, F. Heintz, G. Hinton, N. Jennings, S. Leavy, T. Ludermir, V. Marda, H. Margetts, J. McDermid, J. Munga, A. Narayanan, A. Nelson, C. Neppel, S. D. Ramchurn, S. Russell, M. Schaake, B. Schölkopf, A. Soto, L. Tiedrich, G. Varoquaux, A. Yao, Y.-Q. Zhang, L. A. Aguirre, O. Ajala, F. Albalawi, N. AlMalek, C. Busch, J. Collas, A. C. P. d. L. F. de Carvalho, A. Gill, A. H. Hatip, J. Heikkilä, C. Johnson, G. Jolly, Z. Katzir, M. N. Kerema, H. Kitano, A. Krüger, K. M. Lee, J. R. López Portillo, A. McLysaght, O. Molchanovskyi, A. Monti, M. Nemer, N. Oliver, R. Pezoa, A. Plonk, B. Ravindran, H. Riza, C. Rugege, H. Sheikh, D. Wong, Y. Zeng, L. Zhu, D. Privitera, and S. Mindermann, 'International AI safety report 2026,' Department for Science, Innovation and Technology, Tech. Rep. DSIT 2026/001, 2026.",
    "ko": "[40] Y. Bengio, S. Clare, C. Prunkl, M. Murray, M. Andriushchenko, B. Bucknall, R. Bommasani, S. Casper, T. Davidson, R. Douglas, D. Duvenaud, P. Fox, U. Gohar, R. Hadshar, A. Ho, T. Hu, C. Jones, S. Kapoor, A. Kasirzadeh, S. Manning, N. Maslej, V. Mavroudis, C. McGlynn, R. Moulange, J. Newman, K. Y. Ng, P. Paskov, S. Rismani, G. Sastry, E. Seger, S. Singer, C. Stix, L. Velasco, N. Wheeler, D. Acemoglu, V. Conitzer, T. G. Dietterich, E. W. Felten, F. Heintz, G. Hinton, N. Jennings, S. Leavy, T. Ludermir, V. Marda, H. Margetts, J. McDermid, J. Munga, A. Narayanan, A. Nelson, C. Neppel, S. D. Ramchurn, S. Russell, M. Schaake, B. Schölkopf, A. Soto, L. Tiedrich, G. Varoquaux, A. Yao, Y.-Q. Zhang, L. A. Aguirre, O. Ajala, F. Albalawi, N. AlMalek, C. Busch, J. Collas, A. C. P. d. L. F. de Carvalho, A. Gill, A. H. Hatip, J. Heikkilä, C. Johnson, G. Jolly, Z. Katzir, M. N. Kerema, H. Kitano, A. Krüger, K. M. Lee, J. R. López Portillo, A. McLysaght, O. Molchanovskyi, A. Monti, M. Nemer, N. Oliver, R. Pezoa, A. Plonk, B. Ravindran, H. Riza, C. Rugege, H. Sheikh, D. Wong, Y. Zeng, L. Zhu, D. Privitera, and S. Mindermann, 'International AI safety report 2026,' Department for Science, Innovation and Technology, Tech. Rep. DSIT 2026/001, 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[41] Y. Bengio, G. Hinton, A. Yao, D. Song, P. Abbeel, T. Darrell, Y. N. Harari, Y.-Q. Zhang, L. Xue, S. Shalev-Shwartz, G. Hadfield, J. Clune, T. Maharaj, F. Hutter, A. G. Baydin, S. McIlraith, Q. Gao, A. Acharya, D. Krueger, A. Dragan, P. Torr, S. Russell, D. Kahneman, J. Brauner, and S. Mindermann, 'Managing extreme AI risks amid rapid progress,' Science, vol. 384, no. 6698, pp. 842-845, May 2024. DOI: 10.1126/science.adn0117.",
    "ko": "[41] Y. Bengio, G. Hinton, A. Yao, D. Song, P. Abbeel, T. Darrell, Y. N. Harari, Y.-Q. Zhang, L. Xue, S. Shalev-Shwartz, G. Hadfield, J. Clune, T. Maharaj, F. Hutter, A. G. Baydin, S. McIlraith, Q. Gao, A. Acharya, D. Krueger, A. Dragan, P. Torr, S. Russell, D. Kahneman, J. Brauner, and S. Mindermann, 'Managing extreme AI risks amid rapid progress,' Science, vol. 384, no. 6698, pp. 842-845, May 2024. DOI: 10.1126/science.adn0117.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[42] C. Aveggio, A. J. Patel, S. Nevo, and K. Webster, 'Exploring the offense-defense balance of biology: Identifying and describing high-level asymmetries,' RAND Corporation, Santa Monica, CA, Tech. Rep. PE-A4102-1, Aug. 2025.",
    "ko": "[42] C. Aveggio, A. J. Patel, S. Nevo, and K. Webster, 'Exploring the offense-defense balance of biology: Identifying and describing high-level asymmetries,' RAND Corporation, Santa Monica, CA, Tech. Rep. PE-A4102-1, Aug. 2025.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[43] R. Greenblatt, A. Cotra, and H. Wijk, 'Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident,' METR and Redwood Research, Tech. Rep., Aug. 2026.",
    "ko": "[43] R. Greenblatt, A. Cotra, and H. Wijk, 'Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident,' METR and Redwood Research, Tech. Rep., Aug. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[44] OpenAI, OpenAI and Hugging Face partner to address security incident during model evaluation, Jul. 2026.",
    "ko": "[44] OpenAI, OpenAI and Hugging Face partner to address security incident during model evaluation, Jul. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[45] OpenAI, The Hugging Face incident and the road ahead, Aug. 2026.",
    "ko": "[45] OpenAI, The Hugging Face incident and the road ahead, Aug. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[46] M. Sulmeyer, 'Artificial intelligence and the risk of strategic cyberattack,' RAND Corporation, Tech. Rep., Jul. 2026.",
    "ko": "[46] M. Sulmeyer, 'Artificial intelligence and the risk of strategic cyberattack,' RAND Corporation, Tech. Rep., Jul. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[47] D. Hendrycks, E. Schmidt, and A. Wang, Superintelligence strategy: Expert version, Mar. 2025. DOI: 10.48550/arXiv.2503.05628.",
    "ko": "[47] D. Hendrycks, E. Schmidt, and A. Wang, Superintelligence strategy: Expert version, Mar. 2025. DOI: 10.48550/arXiv.2503.05628.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[48] C. O'Keefe, A. Z. Rozenshtein, and C. Winter, Executive branch AI and the rule of law: An emerging research agenda, May 2026.",
    "ko": "[48] C. O'Keefe, A. Z. Rozenshtein, and C. Winter, Executive branch AI and the rule of law: An emerging research agenda, May 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[49] T. Davidson, L. Finnveden, and R. Hadshar, 'AI-enabled coups: How a small group could use AI to seize power,' 2025.",
    "ko": "[49] T. Davidson, L. Finnveden, and R. Hadshar, 'AI-enabled coups: How a small group could use AI to seize power,' 2025.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[50] J. Edwards and L. Emberson, Open models lag state-ofthe-art closed models by 4 months, May 2026.",
    "ko": "[50] J. Edwards and L. Emberson, Open models lag state-ofthe-art closed models by 4 months, May 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[51] R. Slayton, 'What is the cyber offense-defense balance? Conceptions, causes, and assessment,' International Security, vol. 41, no. 3, pp. 72-109, 2017. DOI: 10.1162/ISEC_a_00267.",
    "ko": "[51] R. Slayton, 'What is the cyber offense-defense balance? Conceptions, causes, and assessment,' International Security, vol. 41, no. 3, pp. 72-109, 2017. DOI: 10.1162/ISEC_a_00267.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[52] B. Garfinkel and A. Dafoe, 'How does the offensedefense balance scale?' Journal of Strategic Studies, vol. 42, no. 6, pp. 736-763, Aug. 2019. DOI: 10.1080/01402390.2019.1631810.",
    "ko": "[52] B. Garfinkel and A. Dafoe, 'How does the offensedefense balance scale?' Journal of Strategic Studies, vol. 42, no. 6, pp. 736-763, Aug. 2019. DOI: 10.1080/01402390.2019.1631810.",
-   "untranslated": true,
    "verbatim": true
   },
   {
@@ -1317,7 +1264,6 @@
    "type": "li",
    "en": "[54] European Commission, The general-purpose AI code of practice, Jul. 2025.",
    "ko": "[54] European Commission, The general-purpose AI code of practice, Jul. 2025.",
-   "untranslated": true,
    "verbatim": true
   },
   {
@@ -1330,63 +1276,54 @@
    "type": "li",
    "en": "[56] J. Kwon and S. Casper, Internal deployment gaps in AI regulation, Jan. 2026. DOI: 10.48550/arXiv.2601.08005.",
    "ko": "[56] J. Kwon and S. Casper, Internal deployment gaps in AI regulation, Jan. 2026. DOI: 10.48550/arXiv.2601.08005.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[57] M. Pistillo, Internal deployment in the AI Act, Jun. 2026.",
    "ko": "[57] M. Pistillo, Internal deployment in the AI Act, Jun. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[58] A. Chan, R. Padarath, J. Kwon, H. Greaves, and M. Anderljung, Measuring AI R&D automation, Mar. 2026. DOI: 10.48550/arXiv.2603.03992.",
    "ko": "[58] A. Chan, R. Padarath, J. Kwon, H. Greaves, and M. Anderljung, Measuring AI R&D automation, Mar. 2026. DOI: 10.48550/arXiv.2603.03992.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[59] M. Brundage, N. Dreksler, A. Homewood, S. McGregor, P. Paskov, C. Stosz, G. Sastry, A. F. Cooper, G. Balston, S. Adler, S. Casper, M. Anderljung, G. Werner, S. Mindermann, V. Mavroudis, B. Bucknall, C. Stix, J. Freund, L. Pacchiardi, J. Hernandez-Orallo, M. Pistillo, M. Chen, C. Painter, D. W. Ball, C. O'Keefe, G. Weil, B. Harack, G. Finley, R. Hassan, S. Emmons, C. Foster, A. Reuel, B. Treece, Y. Bengio, D. Reti, R. Bommasani, C. Trout, A. S. Shamsabadi, R. Dattani, A. Weller, R. Trager, J. Sevilla, L. Wagner, L. Soder, K. Ramakrishnan, H. Papadatos, M. Murray, and R. Tovcimak, Frontier AI auditing: Toward rigorous third-party assessment of safety and security practices at leading AI companies, Feb. 2026. DOI: 10.48550/arXiv.2601.11699.",
    "ko": "[59] M. Brundage, N. Dreksler, A. Homewood, S. McGregor, P. Paskov, C. Stosz, G. Sastry, A. F. Cooper, G. Balston, S. Adler, S. Casper, M. Anderljung, G. Werner, S. Mindermann, V. Mavroudis, B. Bucknall, C. Stix, J. Freund, L. Pacchiardi, J. Hernandez-Orallo, M. Pistillo, M. Chen, C. Painter, D. W. Ball, C. O'Keefe, G. Weil, B. Harack, G. Finley, R. Hassan, S. Emmons, C. Foster, A. Reuel, B. Treece, Y. Bengio, D. Reti, R. Bommasani, C. Trout, A. S. Shamsabadi, R. Dattani, A. Weller, R. Trager, J. Sevilla, L. Wagner, L. Soder, K. Ramakrishnan, H. Papadatos, M. Murray, and R. Tovcimak, Frontier AI auditing: Toward rigorous third-party assessment of safety and security practices at leading AI companies, Feb. 2026. DOI: 10.48550/arXiv.2601.11699.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[60] P. Wills, Regulatory supervision of frontier AI developers, SSRN Scholarly Paper, Rochester, NY, Mar. 2025. DOI: 10.2139/ssrn.5122871.",
    "ko": "[60] P. Wills, Regulatory supervision of frontier AI developers, SSRN Scholarly Paper, Rochester, NY, Mar. 2025. DOI: 10.2139/ssrn.5122871.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[61] U.S. Nuclear Regulatory Commission, Backgrounder on NRC resident inspectors, 2023.",
    "ko": "[61] U.S. Nuclear Regulatory Commission, Backgrounder on NRC resident inspectors, 2023.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[62] Office of the Comptroller of the Currency, What we do, 2026.",
    "ko": "[62] Office of the Comptroller of the Currency, What we do, 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[63] M. Baker, G. Kulp, O. Marks, M. Brundage, and L. Heim, Verifying international agreements on AI: Six layers of verification for rules on large-scale AI development and deployment, Jul. 2025. DOI: 10.48550/arXiv.2507.15916.",
    "ko": "[63] M. Baker, G. Kulp, O. Marks, M. Brundage, and L. Heim, Verifying international agreements on AI: Six layers of verification for rules on large-scale AI development and deployment, Jul. 2025. DOI: 10.48550/arXiv.2507.15916.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[64] B. Harack, R. F. Trager, A. Reuel, D. Manheim, M. Brundage, O. Aarne, A. Scher, Y. Pan, J. Xiao, K. Loke, S. N. Adan, G. Bas, N. A. Caputo, J. C. Morse, J. Ahuja, I. Duan, J. Egan, B. Bucknall, B. Rosen, R. Araujo, V. Boulanin, R. Lall, F. Barez, S. Alvira, C. Katzke, A. Atamli, and A. Awad, 'Verification for international AI governance,' Oxford Martin AI Governance Initiative, University of Oxford, Tech. Rep., Jul. 2025.",
    "ko": "[64] B. Harack, R. F. Trager, A. Reuel, D. Manheim, M. Brundage, O. Aarne, A. Scher, Y. Pan, J. Xiao, K. Loke, S. N. Adan, G. Bas, N. A. Caputo, J. C. Morse, J. Ahuja, I. Duan, J. Egan, B. Bucknall, B. Rosen, R. Araujo, V. Boulanin, R. Lall, F. Barez, S. Alvira, C. Katzke, A. Atamli, and A. Awad, 'Verification for international AI governance,' Oxford Martin AI Governance Initiative, University of Oxford, Tech. Rep., Jul. 2025.",
-   "untranslated": true,
    "verbatim": true
   },
   {
@@ -1399,126 +1336,108 @@
    "type": "li",
    "en": "[66] G. Sastry, L. Heim, H. Belfield, M. Anderljung, M. Brundage, J. Hazell, C. O'Keefe, G. K. Hadfield, R. Ngo, K. Pilz, G. Gor, E. Bluemke, S. Shoker, J. Egan, R. F. Trager, S. Avin, A. Weller, Y. Bengio, and D. Coyle, Computing power and the governance of artificial intelligence, Feb. 2024. DOI: 10.48550/arXiv.2402.08797.",
    "ko": "[66] G. Sastry, L. Heim, H. Belfield, M. Anderljung, M. Brundage, J. Hazell, C. O'Keefe, G. K. Hadfield, R. Ngo, K. Pilz, G. Gor, E. Bluemke, S. Shoker, J. Egan, R. F. Trager, S. Avin, A. Weller, Y. Bengio, and D. Coyle, Computing power and the governance of artificial intelligence, Feb. 2024. DOI: 10.48550/arXiv.2402.08797.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[67] A. Korinek and J. E. Stiglitz, Steering technological progress, Working Paper, Mar. 2026. DOI: 10.3386/w34994.",
    "ko": "[67] A. Korinek and J. E. Stiglitz, Steering technological progress, Working Paper, Mar. 2026. DOI: 10.3386/w34994.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[68] S. Shoker, A. Reddie, S. Barrington, R. Booth, M. Brundage, H. Chahal, M. Depp, B. Drexel, R. Gupta, M. Favaro, J. Hecla, A. Hickey, M. Konaev, K. Kumar, N. Lambert, A. Lohn, C. O'Keefe, N. Rajani, M. Sellitto, R. Trager, L. Walker, A. Wehsener, and J. Young, Confidence-building measures for artificial intelligence: Workshop proceedings, Aug. 2023. DOI: 10.48550/arXiv.2308.00862.",
    "ko": "[68] S. Shoker, A. Reddie, S. Barrington, R. Booth, M. Brundage, H. Chahal, M. Depp, B. Drexel, R. Gupta, M. Favaro, J. Hecla, A. Hickey, M. Konaev, K. Kumar, N. Lambert, A. Lohn, C. O'Keefe, N. Rajani, M. Sellitto, R. Trager, L. Walker, A. Wehsener, and J. Young, Confidence-building measures for artificial intelligence: Workshop proceedings, Aug. 2023. DOI: 10.48550/arXiv.2308.00862.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[69] Intelligence Rising, Intelligence Rising, n.d..",
    "ko": "[69] Intelligence Rising, Intelligence Rising, n.d..",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[70] AI Futures Project, About AI 2027: Tabletop exercise, 2025.",
    "ko": "[70] AI Futures Project, About AI 2027: Tabletop exercise, 2025.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[71] G. Smith, G. Hage, C. Heitzenrater, M. Chessen, and R. S. Girven, 'Infinite potential—insights from the cyber surprise scenario,' RAND Corporation, Tech. Rep., Mar. 2026.",
    "ko": "[71] G. Smith, G. Hage, C. Heitzenrater, M. Chessen, and R. S. Girven, 'Infinite potential—insights from the cyber surprise scenario,' RAND Corporation, Tech. Rep., Mar. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[72] L. Vaintrob, The AI adoption gap: Preparing the US government for advanced AI, Apr. 2025.",
    "ko": "[72] L. Vaintrob, The AI adoption gap: Preparing the US government for advanced AI, Apr. 2025.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[73] OpenAI, OpenAI model spec, Aug. 2026.",
    "ko": "[73] OpenAI, OpenAI model spec, Aug. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[74] Anthropic, Claude's constitution, Jan. 2026.",
    "ko": "[74] Anthropic, Claude's constitution, Jan. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[75] C. O'Keefe, K. Ramakrishnan, J. Tay, and C. Winter, 'Law-following AI: Designing AI agents to obey human laws,' Fordham Law Review, vol. 94, no. 1, p. 57, 2025.",
    "ko": "[75] C. O'Keefe, K. Ramakrishnan, J. Tay, and C. Winter, 'Law-following AI: Designing AI agents to obey human laws,' Fordham Law Review, vol. 94, no. 1, p. 57, 2025.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[76] S. Guerra, A. Attal-Juncqua, J. P. Tarangelo, C. Aveggio, K. Dammer, and D. Glickstein, 'Building a defense-indepth biosecurity strategy for the AI era,' RAND Corporation, Tech. Rep., Aug. 2026.",
    "ko": "[76] S. Guerra, A. Attal-Juncqua, J. P. Tarangelo, C. Aveggio, K. Dammer, and D. Glickstein, 'Building a defense-indepth biosecurity strategy for the AI era,' RAND Corporation, Tech. Rep., Aug. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[77] J.-S. Denain, A. Ho, and J. Sevilla, How many digital workers could OpenAI deploy? Oct. 2025.",
    "ko": "[77] J.-S. Denain, A. Ho, and J. Sevilla, How many digital workers could OpenAI deploy? Oct. 2025.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[78] H. Wijk, T. Lin, J. Becker, S. Jawhar, N. Parikh, T. Broadley, L. Chan, M. Chen, J. Clymer, J. Dhyani, E. Ericheva, K. Garcia, B. Goodrich, N. Jurkovic, H. Karnofsky, M. Kinniment, A. Lajko, S. Nix, L. Sato, W. Saunders, M. Taran, B. West, and E. Barnes, RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts, May 2025. DOI: 10.48550/arXiv.2411.15114.",
    "ko": "[78] H. Wijk, T. Lin, J. Becker, S. Jawhar, N. Parikh, T. Broadley, L. Chan, M. Chen, J. Clymer, J. Dhyani, E. Ericheva, K. Garcia, B. Goodrich, N. Jurkovic, H. Karnofsky, M. Kinniment, A. Lajko, S. Nix, L. Sato, W. Saunders, M. Taran, B. West, and E. Barnes, RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts, May 2025. DOI: 10.48550/arXiv.2411.15114.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[79] A. Ho, J.-S. Denain, D. Atanasov, S. Albanie, and R. Shah, A rosetta stone for AI benchmarks, 2025.",
    "ko": "[79] A. Ho, J.-S. Denain, D. Atanasov, S. Albanie, and R. Shah, A rosetta stone for AI benchmarks, 2025.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[80] B. Cottier, B. Snodin, D. Owen, and T. Adamczewski, LLM inference prices have fallen rapidly but unequally across tasks, Mar. 2025.",
    "ko": "[80] B. Cottier, B. Snodin, D. Owen, and T. Adamczewski, LLM inference prices have fallen rapidly but unequally across tasks, Mar. 2025.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[81] H. Gundlach, A. Fogelson, J. Lynch, A. Trisovic, J. Rosenfeld, A. Sandhu, and N. Thompson, On the origin of algorithmic progress in AI, Nov. 2025. DOI: 10.48550/arXiv.2511.21622.",
    "ko": "[81] H. Gundlach, A. Fogelson, J. Lynch, A. Trisovic, J. Rosenfeld, A. Sandhu, and N. Thompson, On the origin of algorithmic progress in AI, Nov. 2025. DOI: 10.48550/arXiv.2511.21622.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[82] P. Trammell, 'The bounded parallelizability of R&D: Theory and application to AI,' Jul. 2026.",
    "ko": "[82] P. Trammell, 'The bounded parallelizability of R&D: Theory and application to AI,' Jul. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[83] METR, Measuring AI ability to complete long tasks, Mar. 2025.",
    "ko": "[83] METR, Measuring AI ability to complete long tasks, Mar. 2025.",
-   "untranslated": true,
    "verbatim": true
   },
   {
@@ -1531,56 +1450,48 @@
    "type": "li",
    "en": "[85] T. Ord, The dynamics of intelligence explosions, 2026. arXiv: 2608.14426 [cs.AI].",
    "ko": "[85] T. Ord, The dynamics of intelligence explosions, 2026. arXiv: 2608.14426 [cs.AI].",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[86] B. Murphy and T. Stone, Uplifted attackers, human defenders: The cyber offense-defense balance for trailing-edge organizations, Aug. 2025. DOI: 10.48550/arXiv.2508.15808.",
    "ko": "[86] B. Murphy and T. Stone, Uplifted attackers, human defenders: The cyber offense-defense balance for trailing-edge organizations, Aug. 2025. DOI: 10.48550/arXiv.2508.15808.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[87] Anthropic, Investigating three real-world incidents in our cybersecurity evaluations, Jul. 2026.",
    "ko": "[87] Anthropic, Investigating three real-world incidents in our cybersecurity evaluations, Jul. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[88] UK AI Security Institute, Incident report: Unsanctioned agent behaviour during cyber testing, Aug. 2026.",
    "ko": "[88] UK AI Security Institute, Incident report: Unsanctioned agent behaviour during cyber testing, Aug. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[89] OpenAI, Third-party cyber evaluations involving OpenAI models, Aug. 2026.",
    "ko": "[89] OpenAI, Third-party cyber evaluations involving OpenAI models, Aug. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[90] P. C. Bogdan, R. Qi, J. Eaton, S. Kennedy, F. Roger, A. Glynn, R. Chen, B. Wright, O. Stegmaier, J. Kutasov, D. Foreman-Mackey, T. Bricken, S. Carr, S. Carter, M. MacDiarmid, S. Marks, A. Pearce, E. Simon, N. Carlini, C. Burns, J. Lindsey, S. Price, and S. Kantamneni, An alignment assessment of recent cybersecurity incidents, Anthropic, Sep. 2026.",
    "ko": "[90] P. C. Bogdan, R. Qi, J. Eaton, S. Kennedy, F. Roger, A. Glynn, R. Chen, B. Wright, O. Stegmaier, J. Kutasov, D. Foreman-Mackey, T. Bricken, S. Carr, S. Carter, M. MacDiarmid, S. Marks, A. Pearce, E. Simon, N. Carlini, C. Burns, J. Lindsey, S. Price, and S. Kantamneni, An alignment assessment of recent cybersecurity incidents, Anthropic, Sep. 2026.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[91] M. H. Tessler, M. A. Bakker, D. Jarrett, H. Sheahan, M. J. Chadwick, R. Koster, G. Evans, L. Campbell-Gillingham, T. Collins, D. C. Parkes, M. Botvinick, and C. Summerfield, 'AI can help humans find common ground in democratic deliberation,' Science, vol. 386, no. 6719, eadq2852, Oct. 2024. DOI: 10.1126/science.adq2852.",
    "ko": "[91] M. H. Tessler, M. A. Bakker, D. Jarrett, H. Sheahan, M. J. Chadwick, R. Koster, G. Evans, L. Campbell-Gillingham, T. Collins, D. C. Parkes, M. Botvinick, and C. Summerfield, 'AI can help humans find common ground in democratic deliberation,' Science, vol. 386, no. 6719, eadq2852, Oct. 2024. DOI: 10.1126/science.adq2852.",
-   "untranslated": true,
    "verbatim": true
   },
   {
    "type": "li",
    "en": "[92] A. Goldie and A. Mirhoseini, How AlphaChip transformed computer chip design, Sep. 2024.",
    "ko": "[92] A. Goldie and A. Mirhoseini, How AlphaChip transformed computer chip design, Sep. 2024.",
-   "untranslated": true,
    "verbatim": true
   },
   {
