@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import talks from "../data/talks-archive.json";
+import { LoadMore, YearSelect, useLoadMore } from "../archive-controls";
 
 const filters = ["전체", "학술발표", "발표", "특강", "토론", "사회", "좌담", "포스터"];
 
@@ -22,22 +23,28 @@ function formatDate(item: { year: string; month: number | null; day: number | nu
 export default function TalksArchive() {
   const [filter, setFilter] = useState("전체");
   const [query, setQuery] = useState("");
-  const shown = useMemo(() => talks.filter((item) => {
+  const [year, setYear] = useState("");
+  const matched = useMemo(() => talks.filter((item) => {
     const typeMatch = filter === "전체" || item.kind === filter;
+    const yearMatch = !year || item.year === year;
     const haystack = [item.text, item.title, item.venue, item.authors].filter(Boolean).join(" ").toLowerCase();
     const queryMatch = haystack.includes(query.trim().toLowerCase());
-    return typeMatch && queryMatch;
-  }), [filter, query]);
+    return typeMatch && yearMatch && queryMatch;
+  }), [filter, year, query]);
+  const { limit, remaining, more } = useLoadMore(matched.length, `${filter}|${year}|${query}`);
 
   return (
     <section className="archive-block">
       <div className="archive-tools">
         <div className="filter-row" aria-label="발표 유형 필터">{filters.map((item) => <button className={filter === item ? "active" : ""} onClick={() => setFilter(item)} key={item}>{item}({counts[item]})</button>)}</div>
-        <label className="archive-search"><span className="sr-only">발표 검색</span><input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="제목, 학회, 기관 검색" /></label>
+        <div className="archive-side">
+          <YearSelect items={talks} value={year} onChange={setYear} label="연도 선택" />
+          <label className="archive-search"><span className="sr-only">발표 검색</span><input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="제목, 학회, 기관 검색" /></label>
+        </div>
       </div>
       <div className="talks-list">
-        {shown.map((item) => (
-          <article className="talk-row" key={item.slug}>
+        {matched.map((item, index) => (
+          <article className="talk-row" hidden={index >= limit} key={item.slug}>
             <time>{formatDate(item)}</time>
             <div>
               <span className="type-chip">{item.kind}{item.region ? ` · ${item.region}` : ""}</span>
@@ -47,6 +54,7 @@ export default function TalksArchive() {
           </article>
         ))}
       </div>
+      <LoadMore remaining={remaining} onClick={more} />
     </section>
   );
 }
