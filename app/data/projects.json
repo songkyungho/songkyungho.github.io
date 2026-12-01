@@ -44,6 +44,15 @@
         "#5e4a2a",
         "#73603a"
       ]
+    },
+    {
+      "title": "AI 안전 영상 아카이브",
+      "description": "AI 안전을 다룬 유튜브 영상을 골라 봅니다.",
+      "url": "https://songkyungho.github.io/ai-safety-videos/",
+      "colors": [
+        "#6a3030",
+        "#7e3f3c"
+      ]
     }
   ],
   "cards": [

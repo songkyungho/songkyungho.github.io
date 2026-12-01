@@ -40,12 +40,9 @@ test("renders the AI safety site banners from projects.json", async () => {
     assert.match(html, new RegExp(`href="${escapeRegExp(escapeHtml(link.url))}"`), `banner url: ${link.title}`);
   }
 
-  // 앞 두 배너(다이제스트·라이브러리)는 기본 크기, 나머지는 compact로 한 줄에 둔다.
+  // 여섯 배너를 같은 크기로 한 줄에 셋씩 둔다.
   const list = html.match(/<ul class="project-links">([\s\S]*?)<\/ul>/)?.[1] ?? "";
-  const fullCount = (list.match(/<li>/g) ?? []).length;
-  const compactCount = (list.match(/<li class="compact">/g) ?? []).length;
-  assert.equal(fullCount, 2);
-  assert.equal(compactCount, projects.links.length - 2);
+  assert.equal((list.match(/<li>/g) ?? []).length, projects.links.length);
 });
 
 test("exports each translation with the disclaimer and every source block paired", async () => {
