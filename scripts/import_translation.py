@@ -104,7 +104,12 @@ def link_note_marker(body: list[dict], n: int) -> bool:
     def not_a_name(i: int, m: re.Match) -> bool:
         """'Loss of Control 2', 'Cyber 2'처럼 문서에 두 번 넘게 나오는 '낱말 + 번호'는 이름이지 각주가 아니다."""
         w = re.search(r"([A-Za-z]+)\s*$", body[i]["en"][: m.start()])
-        return not w or len(re.findall(rf"\b{w.group(1)}\s+{n}\b", en_all)) < 2
+        if not w:
+            return True
+        # 같은 블록에 같은 낱말 + 다른 번호가 있으면 번호 붙인 이름이다(표 머리글 'Run 1 | Run 2 | Run 3', 2026-12-02 ReproBAIT).
+        if re.search(rf"\b{w.group(1)}\s+(?!{n}\b)\d{{1,3}}\b", body[i]["en"]):
+            return False
+        return len(re.findall(rf"\b{w.group(1)}\s+{n}\b", en_all)) < 2
 
     pair = re.compile(rf"(?<=\d)\s{n}(?=\s[A-Za-z])")  # 숫자 바로 뒤의 각주 번호: 'Security level 4 13 for' → 13
     # 문장 가운데: 'misuse risk 2 as well', 'out of control, 2 we', "awareness' 6 selectively" (번호 매기는 낱말 뒤는 제외)
@@ -114,7 +119,10 @@ def link_note_marker(body: list[dict], n: int) -> bool:
         [(i, m) for i, b in texts for m in spaced.finditer(b["en"]) if not_a_name(i, m)],
         [(i, m) for i, b in texts for m in pair.finditer(b["en"])],
         [(i, m) for i, b in texts if b["type"] in ("p", "li") for m in mid.finditer(b["en"]) if not_a_name(i, m)],
-        [(i, m) for i, b in texts if b["type"] == "table" for m in loose.finditer(b["en"]) if not_a_name(i, m)],
+        # 낱말에 바로 붙은 숫자는 표 안의 모델·도구 이름이다('Kimi K3', 'RFD3', 'RFdiffusion3', 2026-12-02 ReproBAIT).
+        # 표 안의 각주 번호는 띄어 쓴 꼴('company 3 |')로 추출된다.
+        [(i, m) for i, b in texts if b["type"] == "table" for m in loose.finditer(b["en"])
+         if not_a_name(i, m) and not (m.group(0)[:1].isdigit() and b["en"][m.start() - 1: m.start()].isalpha())],
     ]
     # 앞 단계에서 찾았지만 하나도 잇지 못하면(같은 블록에 둘 이상 등) 다음 단계로 넘어간다
     for hits in passes:
