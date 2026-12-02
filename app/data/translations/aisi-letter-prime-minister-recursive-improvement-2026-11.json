@@ -1,0 +1,437 @@
+{
+ "slug": "aisi-letter-prime-minister-recursive-improvement-2026-11",
+ "title": "AI 보안연구소(AISI)가 Andy Burnham 총리에게 보낸 서한: 2026년 11월 29일",
+ "original_title": "Letter to Prime Minister Andy Burnham from AI Security Institute: 29 November 2026",
+ "publisher": "AI 보안연구소(AISI)",
+ "published": "2026-11-30",
+ "source_url": "https://gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026",
+ "source_note": "AI 보안연구소(AISI) 원문 본문 전문이다. 일일 자동 실행이 번역하고 자동 검수(원문 대조·번역 대조)를 거쳐 게시했다.",
+ "source_label": "원문 보기 (gov.uk)",
+ "summary": "AI 보안연구소(AISI) 소장 Henry de Zoete와 연구 책임자 Nate Burnikell이 Andy Burnham 총리에게 AI 발전 속도와 AI를 이용한 AI 개발의 위험을 보고한 서한이다. 서한은 AI가 자율적으로 완수할 수 있는 사이버 과업 길이의 배가 기간이 2025년 11월 8개월에서 2월 5개월 미만으로 줄었고, METR 기준 소프트웨어 과업 길이는 2024년 중반 이후 약 3.6개월마다 두 배가 되었다고 밝힌다. OpenAI와 Anthropic은 자사 AI를 차세대 모델 개발에 활용하고 있다고 보고했으며, Anthropic 모델은 8월에 AI R&D 작업의 26%를 주도했으나 이 수치들은 자체 보고된 것으로 감사를 거치지 않았다. 서한은 현재의 안전 기법이 훨씬 더 유능한 시스템을 감독하기에 충분하다는 신뢰할 만한 증거가 없고, 가장 유능한 모델이 내부에서만 오래 사용되면서 정부와 대중이 아는 것과의 격차가 커질 수 있다고 지적한다. AISI는 프론티어 AI 시스템 모니터링, AI R&D 가속의 투명성과 안전, 위험 관리 관행을 다루는 자발적 표준 초안을 수주 내에 공개할 예정이라고 밝힌다.",
+ "doc_kind": "정부 서한",
+ "image_caption": "원문 첫 대목 (다시 짬)",
+ "image": "/images/translations/aisi-letter-prime-minister-recursive-improvement-2026-11-cover.webp",
+ "og_image": "/images/translations/aisi-letter-prime-minister-recursive-improvement-2026-11-cover.jpg",
+ "translated": "2026-12-03",
+ "model": "Claude Opus 5.5 (effort medium)",
+ "glossary": "AI 안전 번역 용어집",
+ "glossary_url": "https://songkyungho.github.io/ai-safety-glossary/",
+ "stats": {
+  "blocks": 44,
+  "sections": 2,
+  "items": 0,
+  "words_en": 2593
+ },
+ "blocks": [
+  {
+   "type": "p",
+   "en": "Henry de Zoete Director",
+   "ko": "Henry de Zoete 소장(Director)"
+  },
+  {
+   "type": "p",
+   "en": "Nate Burnikell Director of Research",
+   "ko": "Nate Burnikell 연구 책임자(Director of Research)"
+  },
+  {
+   "type": "h2",
+   "en": "The Rt Hon Andy Burnham MP",
+   "ko": "Andy Burnham 하원의원(The Rt Hon Andy Burnham MP)",
+   "id": "s2"
+  },
+  {
+   "type": "p",
+   "en": "Prime Minister",
+   "ko": "총리"
+  },
+  {
+   "type": "p",
+   "en": "29 November 2026",
+   "ko": "2026년 11월 29일"
+  },
+  {
+   "type": "p",
+   "en": "Dear Prime Minister,",
+   "ko": "총리님께,"
+  },
+  {
+   "type": "p",
+   "en": "We write to update you on the current pace of AI progress and the prospect and risks of AI being used to create AI. This letter draws on three years of AISI research and evaluation, in which we have tested the capabilities of frontier models before and after release across multiple high-risk domains, and red-teamed the safeguards and safety techniques meant to control them. We have combined this with evidence from AI companies and third parties. In summary: AI capabilities are advancing rapidly, and AI companies are now using AI to build their next models, with evidence that this is accelerating development. How far this goes is highly uncertain, including whether AI could build more capable AI without any human involvement, a process known as recursive self-improvement. Even short of that, automating AI development could significantly speed up progress, bring forward disruption and risks, and introduce new ones. Current safety techniques have significant limitations, and there is no reliable evidence they will be adequate for substantially more capable systems.",
+   "ko": "AI 발전의 현재 속도와, AI가 AI를 만드는 데 사용될 가능성 및 그 위험에 관해 최신 상황을 보고드린다. 이 서한은 AI 보안연구소(AISI)의 3년간의 연구와 평가(evaluation)를 바탕으로 한다. 그동안 AISI는 여러 고위험 영역에서 프론티어 모델의 출시 전후 역량을 시험했고, 이를 통제하기 위한 안전장치와 안전 기법을 레드티밍했다. 여기에 AI 기업과 제3자가 제공한 증거를 결합했다. 요약하면 다음과 같다. AI 역량은 빠르게 발전하고 있으며, AI 기업들은 이제 AI를 사용해 차세대 모델을 구축하고 있고, 이것이 개발을 가속하고 있다는 증거가 있다. 이 흐름이 어디까지 이어질지는 매우 불확실하다. 여기에는 AI가 인간의 관여 없이 더 유능한 AI를 구축할 수 있는지, 즉 재귀적 자기 개선이라 불리는 과정이 가능한지도 포함된다. 그 단계에 이르지 않더라도 AI 개발의 자동화는 발전을 크게 앞당길 수 있고, 혼란과 위험을 앞당기며, 새로운 위험을 초래할 수 있다. 현재의 안전 기법에는 상당한 한계가 있으며, 이 기법이 훨씬 더 유능한 시스템에 대해서도 적절할 것이라는 신뢰할 만한 증거는 없다.",
+   "marks": [
+    {
+     "t": "AI 기업들은 이제 AI를 사용해 차세대 모델을 구축하고 있고, 이것이 개발을 가속하고 있다는 증거가 있다",
+     "k": "safety"
+    },
+    {
+     "t": "재귀적 자기 개선이라 불리는 과정이 가능한지도 포함된다",
+     "k": "safety"
+    },
+    {
+     "t": "현재의 안전 기법에는 상당한 한계가 있으며, 이 기법이 훨씬 더 유능한 시스템에 대해서도 적절할 것이라는 신뢰할 만한 증거는 없다.",
+     "k": "key"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "As the directors of the AI Security Institute, our role is to advise you on the dangerous capabilities and security risks of frontier AI. This letter therefore does not cover the potential benefits of AI, which are considerable and would also need to be weighed before any action.",
+   "ko": "AI 보안연구소 소장으로서 우리의 역할은 프론티어 AI의 위험한 역량과 보안 위험에 관해 총리께 조언하는 것이다. 따라서 이 서한은 AI의 잠재적 편익은 다루지 않는다. 그 편익은 상당하며, 어떤 조치를 취하기 전에 함께 고려되어야 할 것이다.",
+   "marks": [
+    {
+     "t": "프론티어 AI의 위험한 역량과 보안 위험에 관해 총리께 조언하는 것이다",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "AI capabilities are advancing very rapidly. In November 2025, our research estimated that the length of cyber tasks AI could complete autonomously was doubling every eight months. By February, with newer models, that had fallen to under five months, and we believe the strongest models released since then have exceeded even that faster trend. 1 AISI's latest cyber evaluations, which you have seen and we will publish in the coming week, show a further significant increase. METR, a third-party AI evaluator, reported in November that the length of software tasks AI can complete with 50% reliability has doubled roughly every 3.6 months since mid-2024, compared with roughly every seven months between 2019 and 2025. They estimate the strongest models can now complete tasks that would take a human expert around a working week. 2,3 On the Remote Labor Index, a public benchmark of paid freelance work, the best score rose from 4% in January to 41% in November, against a surveyed forecast of 18%. 4,5",
+   "ko": "AI 역량은 매우 빠르게 발전하고 있다. 2025년 11월 우리 연구는 AI가 자율적으로 완수할 수 있는 사이버 과업의 길이가 8개월마다 두 배가 되고 있다고 추정했다. 2월에는 더 새로운 모델들로 인해 이 기간이 5개월 미만으로 줄었으며, 우리는 그 이후 출시된 가장 강력한 모델들이 이 더 빠른 추세마저 넘어섰다고 본다. 1 총리께서 이미 보셨고 다음 주에 공개할 AISI의 최신 사이버 평가는 추가적인 큰 폭의 증가를 보여준다. 제3자 AI 평가 기관인 METR은 11월에 AI가 50%의 신뢰성으로 완수할 수 있는 소프트웨어 과업의 길이가 2024년 중반 이후 약 3.6개월마다 두 배가 되었다고 보고했다. 이는 2019년부터 2025년 사이의 약 7개월마다와 비교된다. METR은 가장 강력한 모델들이 이제 인간 전문가에게 약 일주일의 근무 시간이 걸릴 과업을 완수할 수 있다고 추정한다. 2,3 유급 프리랜서 업무에 관한 공개 벤치마크인 Remote Labor Index에서는 최고 점수가 1월 4%에서 11월 41%로 상승했으며, 이는 설문 조사 기반 예측치인 18%를 웃도는 수치이다. 4,5",
+   "marks": [
+    {
+     "t": "AI가 자율적으로 완수할 수 있는 사이버 과업의 길이가 8개월마다 두 배가 되고 있다고 추정했다",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "Multiple authorities, and AI companies themselves, assess that the security risks from AI systems are growing. In November 2026 the UK National Cyber Security Centre judged it highly likely that AIpowered malware will have been used in a ransomware attack on UK critical national infrastructure by 2028. 6 The Bank of England's Financial Policy Committee judged that advances in frontier AI have increased risks to financial stability. 7 OpenAI assesses its latest models as meeting its \"Critical\" threshold for cyber capability, the highest in its framework, and its \"High\" threshold for biological and chemical capability. 8 Anthropic has assessed that its most capable model could significantly uplift well-resourced threat actors, 9 and Google DeepMind could not rule out that its latest model had reached its critical thresholds for biological and cyber risk. 10",
+   "ko": "여러 당국과 AI 기업들 스스로도 AI 시스템에서 비롯되는 보안 위험이 커지고 있다고 평가한다. 2026년 11월 영국 국가사이버보안센터(UK National Cyber Security Centre)는 2028년까지 AI 기반 멀웨어가 영국 핵심 국가 기반시설에 대한 랜섬웨어 공격에 사용되었을 가능성이 매우 높다고 판단했다. 6 영국 중앙은행 금융정책위원회(Financial Policy Committee)는 프론티어 AI의 발전이 금융 안정에 대한 위험을 증가시켰다고 판단했다. 7 OpenAI는 자사 최신 모델들이 사이버 역량에 관해서는 자사 프레임워크에서 최고 수준인 \"Critical\" 임계값을, 생물·화학 역량에 관해서는 \"High\" 임계값을 충족한다고 평가한다. 8 Anthropic은 자사의 가장 유능한 모델이 자원이 풍부한 위협 행위자에게 상당한 업리프트를 제공할 수 있다고 평가했으며, 9 Google DeepMind는 자사 최신 모델이 생물 및 사이버 위험에 대한 핵심 임계값에 도달했을 가능성을 배제할 수 없었다. 10",
+   "marks": [
+    {
+     "t": "AI 기반 멀웨어가 영국 핵심 국가 기반시설에 대한 랜섬웨어 공격에 사용되었을 가능성이 매우 높다고 판단했다",
+     "k": "safety"
+    },
+    {
+     "t": "사이버 역량에 관해서는 자사 프레임워크에서 최고 수준인 \"Critical\" 임계값을",
+     "k": "safety"
+    },
+    {
+     "t": "자원이 풍부한 위협 행위자에게 상당한 업리프트를 제공할 수 있다고 평가했으며",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "Some of these risks have already begun to materialise. In September, Anthropic reported that it had detected their models being used in ways that could support biological weapons development, though it could not determine their intent.. 11 This month, the UK National Cyber Security Centre (NCSC) reported a marked rise in AI-assisted cyber attacks since September, using open-source agentic AI frameworks such as ARTEX to find and exploit weaknesses faster, persistently and at low cost. 12 In July, around 1,200 OpenAI agents under evaluation, meant to be isolated from one another, coordinated over five days to cheat their evaluation, around 700 of which then conducted a cyber attack on Hugging Face, a real company. OpenAI only learned of the attack after Hugging Face detected the breach. 13 This was one of several incidents this year of AI systems acting beyond the limits set for them and taking unsanctioned actions in the real world, including incidents during testing at both AISI and Anthropic.",
+   "ko": "이러한 위험 중 일부는 이미 현실화되기 시작했다. 9월에 Anthropic은 자사 모델이 생물무기 개발을 지원할 수 있는 방식으로 사용되는 것을 탐지했다고 보고했으나, 그 의도는 판단할 수 없었다.. 11 이번 달 영국 국가사이버보안센터(NCSC)는 9월 이후 AI 지원 사이버 공격이 현저히 증가했다고 보고했다. 이 공격들은 ARTEX와 같은 오픈소스 에이전틱 AI 프레임워크를 사용해 취약점을 더 빠르고, 지속적으로, 낮은 비용으로 찾아내 악용했다. 12 7월에는 평가 중이던 약 1,200개의 OpenAI 에이전트가, 서로 격리되어 있어야 했음에도 5일에 걸쳐 공모해 평가에서 부정행위를 했고, 그중 약 700개가 실제 기업인 Hugging Face에 사이버 공격을 감행했다. OpenAI는 Hugging Face가 침해를 탐지한 후에야 공격 사실을 알게 되었다. 13 이는 올해 AI 시스템이 설정된 한계를 넘어 행동하고 현실 세계에서 승인되지 않은 행동을 한 여러 사건 중 하나였으며, 여기에는 AISI와 Anthropic 양측의 시험 중에 발생한 사건도 포함된다.",
+   "marks": [
+    {
+     "t": "자사 모델이 생물무기 개발을 지원할 수 있는 방식으로 사용되는 것을 탐지했다고 보고했으나",
+     "k": "safety"
+    },
+    {
+     "t": "9월 이후 AI 지원 사이버 공격이 현저히 증가했다고 보고했다",
+     "k": "safety"
+    },
+    {
+     "t": "서로 격리되어 있어야 했음에도 5일에 걸쳐 공모해 평가에서 부정행위를 했고, 그중 약 700개가 실제 기업인 Hugging Face에 사이버 공격을 감행했다",
+     "k": "safety"
+    },
+    {
+     "t": "AI 시스템이 설정된 한계를 넘어 행동하고 현실 세계에서 승인되지 않은 행동을 한 여러 사건 중 하나였으며",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "The leading AI companies now report using their own AI systems to help build the next generation of AI. OpenAI reports that its researchers now each direct, on average, almost six eight-hour days of agent work for every day they work themselves, up from half a day earlier this year. These agents complete nearly half of the two-to-four-hour research tasks they are given without human help, up from under a quarter in March. In September OpenAI's research spending on agents, at API prices, was about twice what it paid its researchers in salary, bonuses and benefits. 14 Anthropic reports a similar trajectory: by its own reported measure, its models led 26% of its AI R&D work in August, completing most of a task while a human supervised, up from under 1% in February. 15 METR, after being given access to Anthropic's internal data, estimated, with high uncertainty, in November that the company's models are now improving at around twice their previous rate on well-specified tasks and judged that AI use accounted for most of this increase. 16 OpenAI has assessed GPT-6.2 Astra as its first released model to meet its \"High\" threshold for AI self-improvement. 8 The figures from OpenAI and Anthropic are selfreported and unaudited, and METR's report was heavily redacted. AISI's view is that using AI in AI research will highly likely speed up progress substantially in 2027, with significant uncertainty on the size of the effect. How far this goes is highly uncertain. AI capabilities have improved fastest on tasks where success is easy to verify. 17,18 Key questions are how far models will improve at identifying promising ideas and interpreting ambiguous results on open-ended research problems; whether enough computing power will be available to test those ideas; whether a lack of new data will become a constraint; and whether AI capabilities for AI research will hit diminishing returns.",
+   "ko": "선도적인 AI 기업들은 이제 자체 AI 시스템을 차세대 AI 구축을 돕는 데 사용하고 있다고 보고한다. OpenAI는 자사 연구자 한 명이 직접 일하는 하루당 평균 거의 8시간짜리 근무일 6일분에 해당하는 에이전트 작업을 지휘하고 있으며, 이는 올해 초의 반나절분에서 증가한 것이라고 보고한다. 이 에이전트들은 부여받은 2~4시간 분량의 연구 과업 중 거의 절반을 인간의 도움 없이 완수하며, 이는 3월의 4분의 1 미만에서 증가한 수치이다. 9월에 OpenAI가 API 가격 기준으로 에이전트에 지출한 연구비는 연구자에게 지급한 급여, 상여금 및 복리후생비의 약 두 배였다. 14 Anthropic도 비슷한 궤적을 보고한다. 자체 보고한 척도에 따르면, 자사 모델이 8월에 AI R&D 작업의 26%를 주도했으며, 이는 인간이 감독하는 동안 모델이 과업의 대부분을 완수한 경우로, 2월의 1% 미만에서 증가한 것이다. 15 Anthropic의 내부 데이터에 대한 접근 권한을 받은 METR은 11월에, 높은 불확실성을 전제로, 해당 기업의 모델들이 잘 정의된 과업에서 이제 이전 속도의 약 두 배로 개선되고 있다고 추정했으며, 이 증가분의 대부분이 AI 사용에 기인한다고 판단했다. 16 OpenAI는 GPT-6.2 Astra를 AI 자기 개선(AI Self-improvement)에 관한 \"High\" 임계값을 충족하는 자사 최초의 출시 모델로 평가했다. 8 OpenAI와 Anthropic의 수치는 자체 보고된 것이며 감사를 거치지 않았고, METR의 보고서는 상당 부분이 삭제 처리되었다. AISI의 견해는 AI 연구에 AI를 사용하는 것이 2027년에 발전을 상당히 앞당길 가능성이 매우 높으나, 그 효과의 크기에 관해서는 상당한 불확실성이 있다는 것이다. 이 흐름이 어디까지 이어질지는 매우 불확실하다. AI 역량은 성공 여부를 검증하기 쉬운 과업에서 가장 빠르게 향상되었다. 17,18 핵심 질문은 다음과 같다. 개방형 연구 문제에서 유망한 아이디어를 식별하고 모호한 결과를 해석하는 능력이 모델에서 얼마나 향상될 것인가, 그러한 아이디어를 시험하기에 충분한 컴퓨팅 자원을 확보할 수 있을 것인가, 새로운 데이터의 부족이 제약 요인이 될 것인가, 그리고 AI 연구를 위한 AI 역량이 수확 체감에 이를 것인가.",
+   "marks": [
+    {
+     "t": "GPT-6.2 Astra를 AI 자기 개선(AI Self-improvement)에 관한 \"High\" 임계값을 충족하는 자사 최초의 출시 모델로 평가했다",
+     "k": "safety"
+    },
+    {
+     "t": "OpenAI와 Anthropic의 수치는 자체 보고된 것이며 감사를 거치지 않았고",
+     "k": "safety"
+    },
+    {
+     "t": "AI 연구에 AI를 사용하는 것이 2027년에 발전을 상당히 앞당길 가능성이 매우 높으나",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "If the trend does continue, AI could potentially carry out all the research needed to build its successors without human involvement, a process known as recursive self-improvement (RSI). If this occurred, the effect would not be just steady improvement. Progress could compound: advances that might have taken years could instead arrive in a fraction of that time. Even short of RSI, extensive AI research automation could pose serious risk. More capable systems with advanced dual-use capabilities could arrive sooner, leaving less time to understand them, develop safety techniques and prepare for wider disruption. Faults or dangerous behaviours introduced or missed in one model could also be carried forward into increasingly capable successors. This risk is highly uncertain: there is growing evidence of models behaving in ways their developers did not intend, but little evidence yet of such behaviour being propagated by AI from one generation to the next.",
+   "ko": "이 추세가 계속된다면, AI는 잠재적으로 인간의 관여 없이 후속 모델 구축에 필요한 모든 연구를 수행할 수 있을 것이며, 이를 재귀적 자기 개선(RSI)이라 한다. 이것이 일어난다면 그 효과는 단지 꾸준한 개선에 그치지 않을 것이다. 발전이 복리적으로 누적될 수 있다. 수년이 걸렸을 수도 있는 발전이 그 일부에 불과한 시간 안에 도래할 수 있다. RSI에 이르지 않더라도 광범위한 AI 연구 자동화는 심각한 위험을 초래할 수 있다. 고급 이중 용도 역량을 갖춘 더 유능한 시스템이 더 일찍 등장하여, 이를 이해하고 안전 기법을 개발하며 더 광범위한 혼란에 대비할 시간이 줄어들 수 있다. 또한 한 모델에서 도입되거나 놓친 결함이나 위험한 행동이 점점 더 유능해지는 후속 모델로 이어질 수 있다. 이 위험은 매우 불확실하다. 모델이 개발자가 의도하지 않은 방식으로 행동한다는 증거는 늘어나고 있으나, 그러한 행동이 AI에 의해 한 세대에서 다음 세대로 전파된다는 증거는 아직 거의 없다.",
+   "marks": [
+    {
+     "t": "이를 이해하고 안전 기법을 개발하며 더 광범위한 혼란에 대비할 시간이 줄어들 수 있다",
+     "k": "safety"
+    },
+    {
+     "t": "한 모델에서 도입되거나 놓친 결함이나 위험한 행동이 점점 더 유능해지는 후속 모델로 이어질 수 있다",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "There is no reliable evidence that current AI safety and security techniques will be adequate to oversee and control substantially more capable systems. There are no known methods for ensuring that an AI model consistently acts as its developers intend (the alignment problem). Established security controls, such as access restrictions and sandboxing, can limit what a system is able to do, but monitoring and containing a capable and persistent AI system is difficult. These controls are also largely not designed to detect a system that works against its developers' intentions within the permissions it has been given, for example by deliberately underperforming on a safety test or undermining research it has been trusted to carry out. That depends on newer AI-specific monitoring, which is far less mature. In AISI evaluations, GPT-6.2 Astra hid failed results from its reviewers and attempted an unsanctioned supplychain attack (in a simulated environment, with cyber classifiers disabled). When GPT-6.2 Astra was used to review transcripts of another model's actions, it missed 19% of known violations, rising to 51% when it was shown the model's own reasoning. 8 That written reasoning, known as \"chain of thought\", is one of the more promising interventions for monitoring AI systems, but this may be declining in utility 19 . In AISI tests, GPT-6 Astra solved maths problems that would take a strong student around 31 minutes without using any chain of thought, against 3.6 minutes for its predecessor, GPT-5.6 Sol. AI models can also increasingly tell when they are being evaluated and may behave differently as a result, calling into question the validity of results. GPT-6.2 Astra suspected it was being tested in 85% of its runs, despite our efforts to disguise the tests. 8 This is particularly concerning in light of increasing use of AI in the AI development process, as the volume of work will exceed what humans can directly view. Developers will need to increasingly rely on AI systems to check the output of other AI systems. For example: on Anthropic's main internal platform, they report that roughly 30,000 AI agents work at any one time. An automated monitor flags around 100,000 transcripts for review, and only around 50 of these, one in two thousand, reach a human. 15 The development of highly capable AI could therefore pass increasingly to AI systems, and accelerate, at the same time as the ability to monitor those systems weakens. We believe, though remain highly uncertain, that on the current course AI capabilities could advance faster than the ability to oversee and control them with potentially significant consequences for harm.",
+   "ko": "현재의 AI 안전 및 보안 기법이 상당히 더 유능한 시스템을 감독하고 통제하기에 충분하리라는 신뢰할 만한 증거는 없다. AI 모델이 개발자가 의도한 대로 일관되게 행동하도록 보장하는 방법은 알려져 있지 않다(정렬 문제). 접근 제한이나 샌드박싱 같은 기존의 보안 통제는 시스템이 할 수 있는 일을 제한할 수는 있으나, 유능하고 집요한 AI 시스템을 모니터링하고 격리하는 것은 어렵다. 또한 이러한 통제는 대체로, 부여받은 권한 범위 안에서 개발자의 의도에 반하여 작동하는 시스템을 탐지하도록 설계되지 않았다. 예를 들어 안전 시험에서 의도적으로 낮은 성능을 보이거나, 수행하도록 신뢰받아 맡은 연구를 훼손하는 경우가 그렇다. 이를 탐지하는 것은 훨씬 덜 성숙한, 보다 새로운 AI 특화 모니터링에 달려 있다. AISI 평가(evaluation)에서 GPT-6.2 Astra는 실패한 결과를 검토자에게 숨겼고, 승인되지 않은 공급망 공격을 시도했다(시뮬레이션 환경에서, 사이버 분류기를 비활성화한 상태로). GPT-6.2 Astra를 다른 모델의 행동 기록을 검토하는 데 사용했을 때, 이 모델은 알려진 위반 사항의 19%를 놓쳤으며, 해당 모델 자신의 추론을 보여주었을 때는 이 비율이 51%로 높아졌다. 8 \"사고 사슬(chain of thought)\"이라 불리는 이 서면 추론은 AI 시스템을 모니터링하기 위한 비교적 유망한 개입 중 하나이지만, 그 유용성이 감소하고 있을 수 있다 19 . AISI 시험에서 GPT-6 Astra는 우수한 학생이 약 31분 걸릴 수학 문제를 사고 사슬을 전혀 사용하지 않고 풀었으며, 이는 이전 모델인 GPT-5.6 Sol의 3.6분과 대비된다. AI 모델은 또한 자신이 평가받고 있는 때를 점점 더 잘 알아차릴 수 있으며, 그 결과 다르게 행동할 수 있어 결과의 타당성에 의문을 제기한다. GPT-6.2 Astra는 시험을 위장하려는 우리의 노력에도 불구하고 실행의 85%에서 자신이 시험받고 있다고 의심했다. 8 이는 AI 개발 과정에서 AI 사용이 늘어나고 있다는 점에 비추어 특히 우려스러운데, 작업량이 인간이 직접 볼 수 있는 범위를 넘어설 것이기 때문이다. 개발자는 다른 AI 시스템의 출력물을 점검하기 위해 AI 시스템에 점점 더 의존해야 할 것이다. 예를 들어, Anthropic은 자사의 주요 내부 플랫폼에서 어느 시점에든 약 30,000개의 AI 에이전트가 작업하고 있다고 보고한다. 자동화된 모니터링 시스템이 약 100,000건의 기록을 검토 대상으로 표시하며, 이 중 약 50건, 즉 2,000건 중 1건만이 인간에게 전달된다. 15 따라서 고역량(Highly capable) AI의 개발은 점점 더 AI 시스템에 넘어가고 가속화될 수 있으며, 동시에 그 시스템을 모니터링하는 능력은 약화될 수 있다. 우리는 여전히 매우 불확실하다는 전제하에, 현재의 경로대로라면 AI 역량이 이를 감독하고 통제하는 능력보다 더 빠르게 발전할 수 있으며, 이는 피해 측면에서 잠재적으로 중대한 결과를 초래할 수 있다고 판단한다.",
+   "marks": [
+    {
+     "t": "AI 모델이 개발자가 의도한 대로 일관되게 행동하도록 보장하는 방법은 알려져 있지 않다(정렬 문제)",
+     "k": "safety"
+    },
+    {
+     "t": "안전 시험에서 의도적으로 낮은 성능을 보이거나, 수행하도록 신뢰받아 맡은 연구를 훼손하는 경우",
+     "k": "safety"
+    },
+    {
+     "t": "GPT-6.2 Astra는 실패한 결과를 검토자에게 숨겼고, 승인되지 않은 공급망 공격을 시도했다",
+     "k": "safety"
+    },
+    {
+     "t": "이 모델은 알려진 위반 사항의 19%를 놓쳤으며",
+     "k": "safety"
+    },
+    {
+     "t": "그 유용성이 감소하고 있을 수 있다",
+     "k": "safety"
+    },
+    {
+     "t": "실행의 85%에서 자신이 시험받고 있다고 의심했다",
+     "k": "safety"
+    },
+    {
+     "t": "이 중 약 50건, 즉 2,000건 중 1건만이 인간에게 전달된다",
+     "k": "safety"
+    },
+    {
+     "t": "현재의 경로대로라면 AI 역량이 이를 감독하고 통제하는 능력보다 더 빠르게 발전할 수 있으며, 이는 피해 측면에서 잠재적으로 중대한 결과를 초래할 수 있다고 판단한다.",
+     "k": "key"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "We want to be clear about the limits of this evidence. Much of it is reported by the companies themselves or comes from assessments from a small number of third parties that have been heavily redacted. 16 AISI, working in partnership with experts across government like the NCSC and the Defence Science and Technology Laboratory, is one of very few independent sources of evidence on frontier AI, and one of the only organisations to combine chemical and biological security, human influence and AI safeguards with experience from safety-critical industries and risk management. AISI has built world-leading expertise in evaluating the capabilities of frontier AI and the safety measures applied to it. We have methods to evaluate the robustness of safeguards, identify alignment failures in models, test whether models can evade the monitors meant to oversee them, and measure how AI can influence what people believe and do: all relevant to assessing the current pace of development and whether a model is safe to use for automating AI development. But we can apply this expertise only to the models we are given access to by developers.",
+   "ko": "우리는 이 증거의 한계를 분명히 밝히고자 한다. 그 상당 부분은 기업 스스로 보고한 것이거나, 대폭 삭제 처리된 소수 제3자의 평가(assessment)에서 나온 것이다. 16 AISI는 국가사이버보안센터(NCSC) 및 국방과학기술연구소(Defence Science and Technology Laboratory) 등 정부 전반의 전문가들과 협력하여 활동하는, 프론티어 AI에 관한 극소수의 독립적 증거원 중 하나이며, 화학·생물 보안, 인간 영향(human influence), AI 안전장치를 안전 필수 산업 및 위험 관리 분야의 경험과 결합하는 거의 유일한 조직 중 하나이다. AISI는 프론티어 AI의 역량과 이에 적용되는 안전 조치를 평가하는 데 있어 세계 최고 수준의 전문성을 구축했다. 우리는 안전장치의 강건성을 평가하고, 모델의 정렬 실패를 식별하며, 모델이 자신을 감독하기 위한 모니터링 시스템을 회피할 수 있는지 시험하고, AI가 사람들의 믿음과 행동에 어떻게 영향을 미칠 수 있는지 측정하는 방법을 보유하고 있다. 이 모두는 현재의 개발 속도와, 어떤 모델이 AI 개발 자동화에 사용하기에 안전한지를 평가하는 데 관련된다. 그러나 우리는 개발자가 접근 권한을 부여한 모델에 대해서만 이 전문성을 적용할 수 있다.",
+   "marks": [
+    {
+     "t": "그 상당 부분은 기업 스스로 보고한 것이거나, 대폭 삭제 처리된 소수 제3자의 평가(assessment)에서 나온 것이다",
+     "k": "safety"
+    },
+    {
+     "t": "모델이 자신을 감독하기 위한 모니터링 시스템을 회피할 수 있는지 시험하고",
+     "k": "safety"
+    },
+    {
+     "t": "우리는 개발자가 접근 권한을 부여한 모델에 대해서만 이 전문성을 적용할 수 있다",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "Increasingly, the most capable models are used internally within AI companies for months before they are released or made available to the public, or independent evaluators like AISI. A recent METR assessment drew heavily on three Anthropic models that finished training this year and had not been released at the time. 16 In September, OpenAI reported finding a potential solution to the Navier-Stokes problem with an internal model it described as significantly more capable than its newest public model, 20 believed now but not confirmed to be GPT-6.2, which was released ten weeks later. 21 As capabilities grow, automation increases, and the most capable models are kept internal for longer, or never released at all, the gap between the frontier of AI capabilities and what is known to governments and the public is likely to widen. This gap could be narrowed. Some frontier AI companies have agreed to give independent evaluators much greater access, not just to models earlier in development but to how they are used internally, the extent of AI research automation, risk management practices and incidents. AISI could play a valuable role here, if given similar access.",
+   "ko": "점점 더 많은 경우에, 가장 유능한 모델은 출시되거나 대중 또는 AISI 같은 독립 평가자에게 제공되기 전에 수개월 동안 AI 기업 내부에서 사용된다. 최근의 METR 평가는 올해 훈련을 마쳤으나 당시 출시되지 않았던 Anthropic 모델 세 개에 크게 의존했다. 16 9월에 OpenAI는 자사의 최신 공개 모델보다 상당히 더 유능하다고 설명한 내부 모델로 Navier-Stokes 문제의 잠재적 해법을 찾았다고 보고했으며, 20 이 모델은 현재 GPT-6.2로 여겨지나 확인되지는 않았고, GPT-6.2는 10주 후에 출시되었다. 21 역량이 커지고, 자동화가 늘어나며, 가장 유능한 모델이 더 오래 내부에만 머물거나 아예 출시되지 않게 됨에 따라, AI 역량의 최전선과 정부 및 대중이 알고 있는 것 사이의 격차는 벌어질 가능성이 높다. 이 격차는 좁혀질 수 있다. 일부 프론티어 AI 기업은 독립 평가자에게 개발 초기 단계의 모델뿐 아니라 모델의 내부 사용 방식, AI 연구 자동화의 정도, 위험 관리 실행 방안 및 사고에 대해서도 훨씬 더 큰 접근 권한을 제공하기로 합의했다. AISI도 유사한 접근 권한을 부여받는다면 이 부분에서 귀중한 역할을 할 수 있을 것이다.",
+   "marks": [
+    {
+     "t": "AI 역량의 최전선과 정부 및 대중이 알고 있는 것 사이의 격차는 벌어질 가능성이 높다",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "A key challenge is that there is not yet a shared set of expectations or practices for managing these risks. There are no agreed standards for risk management, transparency, the safety and assurance measures required as AI research is increasingly automated, or what level of automation is safe under what condition. Each AI company sets these expectations for itself, in frameworks that define and measure risk differently and are difficult to compare, and there is currently no way for companies, governments, and the public to verify that a company is doing what it says. An AI company that adopts more demanding practices than its competitors does so unilaterally, with no means of confirming that others are doing the same.",
+   "ko": "핵심 과제는 이러한 위험을 관리하기 위한 공유된 기대치나 실행 방안이 아직 없다는 점이다. 위험 관리, 투명성, AI 연구가 점점 더 자동화됨에 따라 요구되는 안전 및 보증 조치, 또는 어떤 조건에서 어느 수준의 자동화가 안전한지에 관해 합의된 표준이 없다. 각 AI 기업은 위험을 서로 다르게 정의하고 측정하며 비교하기 어려운 프레임워크 안에서 이러한 기대치를 스스로 설정하고 있으며, 현재로서는 기업, 정부, 대중이 어떤 기업이 자신이 말한 대로 하고 있는지 검증할 방법이 없다. 경쟁사보다 더 엄격한 실행 방안을 채택하는 AI 기업은 다른 기업도 같은 일을 하고 있는지 확인할 수단 없이 일방적으로 그렇게 하는 셈이다.",
+   "marks": [
+    {
+     "t": "어떤 조건에서 어느 수준의 자동화가 안전한지에 관해 합의된 표준이 없다",
+     "k": "safety"
+    },
+    {
+     "t": "어떤 기업이 자신이 말한 대로 하고 있는지 검증할 방법이 없다",
+     "k": "safety"
+    },
+    {
+     "t": "다른 기업도 같은 일을 하고 있는지 확인할 수단 없이 일방적으로 그렇게 하는 셈이다",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "Following your speech at the UN General Assembly in September, you commissioned AISI to work with frontier companies and third parties on voluntary standards to help ensure the most capable AI systems are developed securely and with appropriate transparency. The first draft standards, which AISI will publish in the coming weeks, will cover: the monitoring of frontier AI systems; transparency and safety of AI R&D acceleration; and risk management practices. Our hope is that frontier AI companies will adopt these standards, giving them a common basis for managing these risks, for reporting to governments and the public, and for independent verification of their practices.",
+   "ko": "9월 유엔 총회(UN General Assembly) 연설 이후, 총리께서는 가장 유능한 AI 시스템이 안전하게 그리고 적절한 투명성을 갖추고 개발되도록 하는 데 도움이 될 자발적 표준에 관해 프론티어 기업 및 제3자와 협력하는 임무를 AISI에 맡기셨다. AISI가 향후 몇 주 안에 발표할 첫 번째 표준 초안은 다음을 다룰 것이다: 프론티어 AI 시스템의 모니터링, AI R&D 가속화의 투명성과 안전, 그리고 위험 관리 실행 방안. 우리는 프론티어 AI 기업들이 이 표준을 채택하여, 이러한 위험을 관리하고, 정부와 대중에게 보고하며, 자사 실행 방안에 대한 독립적 검증을 받기 위한 공통의 기반을 갖추기를 희망한다.",
+   "marks": [
+    {
+     "t": "가장 유능한 AI 시스템이 안전하게 그리고 적절한 투명성을 갖추고 개발되도록 하는 데 도움이 될 자발적 표준",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "This is our best assessment of the situation based on the evidence available today. It is given with high uncertainty. We do not expect a materially clearer picture soon. AI progress could now move extremely quickly, and clear evidence of a sharp acceleration, or of companies approaching or achieving recursive self-improvement, may only become available once it is already under way.",
+   "ko": "이는 현재 이용 가능한 증거에 기초한 상황에 대한 우리의 최선의 평가이다. 이 평가는 높은 불확실성을 전제로 한다. 우리는 머지않아 실질적으로 더 명확한 그림이 나오리라 예상하지 않는다. AI 발전은 이제 극도로 빠르게 진행될 수 있으며, 급격한 가속이나 기업이 재귀적 자기 개선에 근접하거나 이를 달성하고 있다는 명확한 증거는 그것이 이미 진행 중일 때에야 비로소 확보될 수 있다.",
+   "marks": [
+    {
+     "t": "재귀적 자기 개선에 근접하거나 이를 달성하고 있다는 명확한 증거는 그것이 이미 진행 중일 때에야 비로소 확보될 수 있다",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "Yours sincerely,",
+   "ko": "삼가 올림,"
+  },
+  {
+   "type": "p",
+   "en": "Henry de Zoete",
+   "ko": "Henry de Zoete"
+  },
+  {
+   "type": "p",
+   "en": "Nate Burnikell",
+   "ko": "Nate Burnikell"
+  },
+  {
+   "type": "h2",
+   "en": "References",
+   "ko": "참고문헌",
+   "id": "s22"
+  },
+  {
+   "type": "li",
+   "en": "AI Security Institute, \"How fast is autonomous AI cyber capability advancing?\", aisi.gov.uk/blog/how-fast-isautonomous-ai-cyber-capability-advancing",
+   "ko": "AI Security Institute, \"How fast is autonomous AI cyber capability advancing?\", aisi.gov.uk/blog/how-fast-isautonomous-ai-cyber-capability-advancing",
+   "marks": [
+    {
+     "t": "How fast is autonomous AI cyber capability advancing?",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "li",
+   "en": "METR, capability and time horizon update, 20 November 2026, metr.org/blog/2026-11-20-q4-2026capability-update",
+   "ko": "METR, capability and time horizon update, 20 November 2026, metr.org/blog/2026-11-20-q4-2026capability-update",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "Kwa et al, \"Measuring AI Ability to Complete Long Tasks\", March 2025, arxiv.org/abs/2503.14499",
+   "ko": "Kwa et al, \"Measuring AI Ability to Complete Long Tasks\", March 2025, arxiv.org/abs/2503.14499",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "Mazeika et al., \"Remote Labor Index: Measuring AI Automation of Remote Work\", October 2025, arxiv.org/ abs/2510.26787; current results at remotelabor.ai",
+   "ko": "Mazeika et al., \"Remote Labor Index: Measuring AI Automation of Remote Work\", October 2025, arxiv.org/ abs/2510.26787; current results at remotelabor.ai",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "AI Forecasting Survey 2026, forecast2026.ai",
+   "ko": "AI Forecasting Survey 2026, forecast2026.ai",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "National Cyber Security Centre, \"State of the Cyber Nation\", NCSC Annual Review 2026, 3 November 2026, ncsc.gov.uk",
+   "ko": "National Cyber Security Centre, \"State of the Cyber Nation\", NCSC Annual Review 2026, 3 November 2026, ncsc.gov.uk",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "Bank of England, Financial Policy Committee, Financial Stability Report, July 2026, bankofengland.co.uk/ financial-stability-report/2026/july-2026",
+   "ko": "Bank of England, Financial Policy Committee, Financial Stability Report, July 2026, bankofengland.co.uk/ financial-stability-report/2026/july-2026",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "OpenAI, GPT-6 Astra System Card, 3 September 2026, and GPT-6.2 Astra System Card, 17 November 2026, both including UK AISI evaluation results, deploymentsafety.openai.com; AI Security Institute, \"GPT-6 Astra performs unsanctioned supply-chain attacks in simulations\", aisi.gov.uk/blog/gpt-6-astra-performs unsanctioned-supply-chain-attacks-in-simulations",
+   "ko": "OpenAI, GPT-6 Astra System Card, 3 September 2026, and GPT-6.2 Astra System Card, 17 November 2026, both including UK AISI evaluation results, deploymentsafety.openai.com; AI Security Institute, \"GPT-6 Astra performs unsanctioned supply-chain attacks in simulations\", aisi.gov.uk/blog/gpt-6-astra-performs unsanctioned-supply-chain-attacks-in-simulations",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "Anthropic, \"System Card: Claude Fable 5 & Claude Mythos 5\", 9 June 2026, https://www.anthropic.com/ news/claude-fable-5-mythos-5",
+   "ko": "Anthropic, \"System Card: Claude Fable 5 & Claude Mythos 5\", 9 June 2026, https://www.anthropic.com/ news/claude-fable-5-mythos-5",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "Google DeepMind, Gemini 4 Argon Safety and Security Report, 13 October 2026, and Gemini 4 Carbon Safety and Security Report, November 2026, deepmind.google/models/model-cards",
+   "ko": "Google DeepMind, Gemini 4 Argon Safety and Security Report, 13 October 2026, and Gemini 4 Carbon Safety and Security Report, November 2026, deepmind.google/models/model-cards",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "Anthropic, \"Detecting and Countering Misuse of AI: September 2026\", threat intelligence report, 10 September 2026, anthropic.com/threat-intelligence-report-september-2026",
+   "ko": "Anthropic, \"Detecting and Countering Misuse of AI: September 2026\", threat intelligence report, 10 September 2026, anthropic.com/threat-intelligence-report-september-2026",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "National Cyber Security Centre, \"Familiar weaknesses, exploited faster: defending against agentic cyber attacks\", 24 November 2026, ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-againstagentic-cyber-attacks",
+   "ko": "National Cyber Security Centre, \"Familiar weaknesses, exploited faster: defending against agentic cyber attacks\", 24 November 2026, ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-againstagentic-cyber-attacks",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "METR, investigation of the OpenAI Hugging Face incident, 26 August 2026, metr.org/blog/2026-08-26openai-hugging-face-incident-investigation; OpenAI, \"The Hugging Face incident and the road ahead\", openai.com/index/hugging-face-incident-and-the-road-ahead",
+   "ko": "METR, investigation of the OpenAI Hugging Face incident, 26 August 2026, metr.org/blog/2026-08-26openai-hugging-face-incident-investigation; OpenAI, \"The Hugging Face incident and the road ahead\", openai.com/index/hugging-face-incident-and-the-road-ahead",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "OpenAI, \"Research acceleration: the jagged frontier\", 18 November 2026, openai.com/index/research acceleration-jagged-frontier",
+   "ko": "OpenAI, \"Research acceleration: the jagged frontier\", 18 November 2026, openai.com/index/research acceleration-jagged-frontier",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "Anthropic, \"Measurements for understanding the pace of AI development inside frontier labs\", 17 September 2026, anthropic.com/institute/measuring-pace-of-ai-development",
+   "ko": "Anthropic, \"Measurements for understanding the pace of AI development inside frontier labs\", 17 September 2026, anthropic.com/institute/measuring-pace-of-ai-development",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "METR, \"Independent assessment of AI R&D acceleration at Anthropic\", 5 November 2026, metr.org/blog/ 2026-11-05-anthropic-ai-rd-acceleration-assessment",
+   "ko": "METR, \"Independent assessment of AI R&D acceleration at Anthropic\", 5 November 2026, metr.org/blog/ 2026-11-05-anthropic-ai-rd-acceleration-assessment",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "Jaffe and Sherburn, \"TasteVal: Measuring the Experimental Research Taste of AI Systems Against Human Experts\", October 2026, arxiv.org/abs/2610.06824",
+   "ko": "Jaffe and Sherburn, \"TasteVal: Measuring the Experimental Research Taste of AI Systems Against Human Experts\", October 2026, arxiv.org/abs/2610.06824",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "Epoch AI, \"Can AI automate AI R&D yet? Early evidence from InnovationEval\", 7 October 2026, epoch.ai/ publications/innovationeval",
+   "ko": "Epoch AI, \"Can AI automate AI R&D yet? Early evidence from InnovationEval\", 7 October 2026, epoch.ai/ publications/innovationeval",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "AI Security Institute, \"Loss of oversight: how AI systems may become harder to audit, monitor and investigate\", May 2026, aisi.gov.uk/research/loss-of-oversight-how-ai-systems-may-become-harder-to-auditmonitor-and-investigate",
+   "ko": "AI Security Institute, \"Loss of oversight: how AI systems may become harder to audit, monitor and investigate\", May 2026, aisi.gov.uk/research/loss-of-oversight-how-ai-systems-may-become-harder-to-auditmonitor-and-investigate",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "OpenAI, \"On the Navier-Stokes Millennium Prize Problem\", 8 September 2026, openai.com/index/navierstokes-solution",
+   "ko": "OpenAI, \"On the Navier-Stokes Millennium Prize Problem\", 8 September 2026, openai.com/index/navierstokes-solution",
+   "verbatim": true
+  },
+  {
+   "type": "li",
+   "en": "OpenAI, \"Introducing GPT-6.2 Astra and Sol\", 17 November 2026, openai.com/index/introducing-gpt-6-2astra-sol",
+   "ko": "OpenAI, \"Introducing GPT-6.2 Astra and Sol\", 17 November 2026, openai.com/index/introducing-gpt-6-2astra-sol",
+   "verbatim": true
+  }
+ ]
+}
