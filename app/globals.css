@@ -132,8 +132,8 @@ main { min-height: calc(100vh - 68px); }
 .filter-row button.active, .filter-row button:hover { border-color: var(--accent); color: var(--accent); }
 .archive-search input { width: 230px; padding: 7px 0; border: 0; border-bottom: 1px solid var(--line); outline: 0; background: transparent; color: var(--ink); font: inherit; font-size: .76rem; }
 .archive-side { display: flex; align-items: end; gap: 18px; }
-.archive-year select { padding: 7px 0; border: 0; border-bottom: 1px solid var(--line); outline: 0; background: transparent; color: var(--muted); font: inherit; font-size: .76rem; cursor: pointer; }
-.archive-year select:hover, .archive-year select:focus { color: var(--accent); }
+.archive-year-select select { padding: 7px 0; border: 0; border-bottom: 1px solid var(--line); outline: 0; background: transparent; color: var(--muted); font: inherit; font-size: .76rem; cursor: pointer; }
+.archive-year-select select:hover, .archive-year-select select:focus { color: var(--accent); }
 .load-more { display: flex; justify-content: center; padding: 26px 0 42px; }
 .load-more button { padding: 9px 22px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--muted); font: inherit; font-size: .76rem; cursor: pointer; }
 .load-more button:hover { border-color: var(--accent); color: var(--accent); }
@@ -481,7 +481,7 @@ footer p { margin: 4px 0 0; color: var(--muted); font-size: .66rem; }
   .archive-tools { align-items: stretch; flex-direction: column; }
   .archive-search input { width: 100%; border-bottom: 0; }
   .archive-side { flex-direction: column; align-items: stretch; gap: 8px; }
-  .archive-year select { width: 100%; }
+  .archive-year-select select { width: 100%; }
   .filter-row { gap: 14px; }
   .archive-row { grid-template-columns: 56px minmax(0, 1fr); gap: 12px; }
   .archive-row .arrow { display: none; }

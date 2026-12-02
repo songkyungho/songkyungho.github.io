@@ -30,7 +30,7 @@ export function YearSelect({ items, value, onChange, label }: { items: { year: s
   for (const item of items) if (item.year) counts.set(item.year, (counts.get(item.year) ?? 0) + 1);
   const years = [...counts.keys()].sort().reverse();
   return (
-    <label className="archive-year">
+    <label className="archive-year-select">
       <span className="sr-only">{label}</span>
       <select value={value} onChange={(event) => onChange(event.target.value)}>
         <option value="">전체 연도</option>
