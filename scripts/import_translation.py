@@ -131,6 +131,8 @@ def link_note_marker(body: list[dict], n: int) -> bool:
     return False
 
 
+# 원문 숫자 뒤에 단위·수량 낱말이 오면 수량이다('around 3 million people', 'over 70 pieces of written evidence').
+QUANTITY_AFTER = re.compile(r"\s+(?:million|billion|trillion|thousand|hundred|per\s?cent|percent|pieces?|people|members|organisations|organizations|countries|companies|times)\b")
 MONTH_AFTER = re.compile(r"\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\b")
 
 
@@ -139,17 +141,17 @@ def _link_hits(body: list[dict], n: int, hits: list) -> bool:
     for i in sorted({i for i, _ in hits}):
         ms = [m for j, m in hits if j == i]
         b = body[i]
-        ko_hits = list(re.finditer(rf"(?<=[\s,.가-힣])(?<!제)(?<!\d\.){n}(?!\d|\.\d|[배개명년월일회%절주쪽차단장종]|\s+(?:%|[배개명년월일회절주쪽](?![가-힣])))", b["ko"]))
+        ko_hits = list(re.finditer(rf"(?<=[\s,.가-힣])(?<!제)(?<!\d\.){n}(?!\d|\.\d|[배개명년월일회%절주쪽차단장종건곳만억천]|\s+(?:%|[배개명년월일회절주쪽건곳](?![가-힣])))", b["ko"]))
         if len(ms) != 1 or len(ko_hits) > 1:
             continue
         mark = f"[^{n}]" if not linked else f"[^{n}:{linked + 1}]"
         m = ms[0]
         # 원문 숫자 뒤에 달 이름이 오면 날짜다('accessed on 13 April 2026', 'resolution of 13 March 2024').
-        if MONTH_AFTER.match(b["en"][m.end():]):
+        if MONTH_AFTER.match(b["en"][m.end():]) or QUANTITY_AFTER.match(b["en"][m.end():]):
             continue
         # 번역문에 같은 숫자가 단위와 함께 있으면 원문의 그 숫자는 수량이다('by 17 German founding members' → '17개',
         # 'by 14 Japanese manufacturers' → '14개사'). 각주 번호를 빠뜨린 것으로 보고 잇지 않는다(2026-12-02 OECD 데이터 스페이스).
-        if not ko_hits and re.search(rf"(?<![\d.]){n}\s?(?:[배개명년월일회%절주쪽차단장종곳건위]|퍼센트)", b["ko"]):
+        if not ko_hits and re.search(rf"(?<![\d.]){n}(?:0*)\s?(?:[배개명년월일회%절주쪽차단장종곳건위만억천]|퍼센트)", b["ko"]):
             continue
         if not ko_hits:
             # 번역문이 각주 번호를 빠뜨렸으면 원문 표시와 같은 비율 자리 뒤의 첫 문장 끝에 단다.
