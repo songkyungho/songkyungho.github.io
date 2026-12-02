@@ -123,6 +123,9 @@ def link_note_marker(body: list[dict], n: int) -> bool:
     return False
 
 
+MONTH_AFTER = re.compile(r"\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\b")
+
+
 def _link_hits(body: list[dict], n: int, hits: list) -> bool:
     linked = 0
     for i in sorted({i for i, _ in hits}):
@@ -133,6 +136,13 @@ def _link_hits(body: list[dict], n: int, hits: list) -> bool:
             continue
         mark = f"[^{n}]" if not linked else f"[^{n}:{linked + 1}]"
         m = ms[0]
+        # 원문 숫자 뒤에 달 이름이 오면 날짜다('accessed on 13 April 2026', 'resolution of 13 March 2024').
+        if MONTH_AFTER.match(b["en"][m.end():]):
+            continue
+        # 번역문에 같은 숫자가 단위와 함께 있으면 원문의 그 숫자는 수량이다('by 17 German founding members' → '17개',
+        # 'by 14 Japanese manufacturers' → '14개사'). 각주 번호를 빠뜨린 것으로 보고 잇지 않는다(2026-12-02 OECD 데이터 스페이스).
+        if not ko_hits and re.search(rf"(?<![\d.]){n}\s?(?:[배개명년월일회%절주쪽차단장종곳건위]|퍼센트)", b["ko"]):
+            continue
         if not ko_hits:
             # 번역문이 각주 번호를 빠뜨렸으면 원문 표시와 같은 비율 자리 뒤의 첫 문장 끝에 단다.
             en_text = b["en"]

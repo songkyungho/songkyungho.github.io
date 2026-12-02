@@ -17,6 +17,24 @@ function escapeHtml(text) {
   return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;");
 }
 
+// 번역문 한 문단에서 '옮기지 않은 영어 문장'으로 볼 {latin: 라틴 글자 수, words: 영어 낱말 수}. 일부러 영어로 두는 것은 세지 않는다.
+// - 코드 덩어리(```로 시작), 따옴표 안의 영어 이름('"Advanced AI Scaling Framework"에서 …로 변경')
+// - 기관·사람 이름처럼 대문자로 시작하는 낱말이 이어지는 고유명사('OWASP Top 10 for …', 'Olli Järviniemi Alexandra …')
+// - 경로·파일 이름·명령 인자·버전처럼 기호나 숫자가 섞인 낱말('status_poll.sh', '/api/v1', '--max-time', 'python3')과 약어('UDP')
+// - 쉼표로 이어진 도구 이름 목록('strings, file, xxd, binwalk') — 영어 문장은 접속사 없이 셋 넘게 잇지 않는다
+// 모델이 영어 문장을 그대로 남긴 경우('We build this evaluation from partial, de-identified Codex conversations …')는 그대로 센다.
+function proseLatin(part) {
+  if (part.trim().startsWith("```")) return { latin: 0, words: 0 };
+  const text = part
+    .replace(/["“'‘][^"”'’]*["”'’]/g, " ")
+    .replace(/(?<![\p{L}\p{N}])\p{Lu}[\p{L}'’]*\.?(?:[,\s]+(?:\p{Lu}[\p{L}'’]*\.?|\d+|&|for|and|of|the))+/gu, " ")
+    .split(/\s+/)
+    .filter((token) => !/[\d_/\\{}[\]<>=|#$@`~*]|^[-.]|\.\w/.test(token) && !/^\p{Lu}{2,}\p{P}*$/u.test(token))
+    .join(" ")
+    .replace(/(?:[a-z][\w.+-]*,\s+){2,}[a-z][\w.+-]*/g, " ");
+  return { latin: (text.match(/[A-Za-z]/g) ?? []).length, words: (text.match(/[A-Za-z]{2,}/g) ?? []).length };
+}
+
 test("exports the home page", async () => {
   const html = await render();
   assert.match(html, /^<!DOCTYPE html>/i);
@@ -69,15 +87,9 @@ test("exports each translation with the disclaimer and every source block paired
       // verbatim: 참고문헌·기여자 이름처럼 일부러 옮기지 않은 블록
       if (!["p", "li"].includes(block.type) || block.untranslated || block.verbatim) continue;
       for (const part of block.ko.split("\n\n")) {
-        // 따옴표 안의 영어 이름('"Advanced AI Scaling Framework"에서 …로 변경')은 일부러 남긴 것이라 세지 않는다.
-        // 기관 이름('OWASP Top 10 for …')과 사람 이름 목록('Dr. Andrew Jackson, Prof. …')처럼
-        // 대문자로 시작하는 낱말이 이어지는 고유명사도 옮기지 않고 두므로 세지 않는다.
-        const latin = (part
-          .replace(/["“'‘][^"”'’]*["”'’]/g, "")
-          .replace(/\b[A-Z][A-Za-z]*\.?(?:[,\s]+(?:[A-Z][A-Za-z]*\.?|\d+|&|for|and|of|the))+/g, "")
-          .match(/[A-Za-z]/g) ?? []).length;
+        // 남은 영어가 문장이라 할 만큼(8낱말 이상) 되고, 한글보다 훨씬 많으면 옮기지 않은 것으로 본다.
+        const { latin, words } = proseLatin(part);
         const hangul = (part.match(/[가-힣]/g) ?? []).length;
-        const words = part.trim().split(/\s+/).length;
         assert.ok(!(words >= 8 && latin > 3 * hangul), `untranslated English in block ${n}: ${doc.slug}`);
         assert.ok(!/다시 쓴다|다시 쓰겠다|번역하면 다음과 같다/.test(part), `model note left in block ${n}: ${doc.slug}`);
       }
