@@ -64,7 +64,8 @@ def merge_continuation_rows(block: dict) -> dict:
     return {**block, "en": fmt(keep_en), "ko": fmt(keep_ko)}
 
 
-NOTE_BODY = re.compile(r"^(\d{1,2})\s{2,}")
+# Docling 꼴 '2  Note that …'과 EU 관보 꼴 '( 2 ) Article 34(1)(c) …'(괄호 안 숫자 양옆 공백, 2026-12-07 DSA 선거 지침)
+NOTE_BODY = re.compile(r"^(\d{1,2})\s{2,}|^\(\s(\d{1,3})\s\)\s")
 
 
 def extract_footnotes(blocks: list[dict]) -> tuple[list[dict], list[dict]]:
@@ -76,8 +77,8 @@ def extract_footnotes(blocks: list[dict]) -> tuple[list[dict], list[dict]]:
     for b in blocks:
         m = NOTE_BODY.match(b["en"]) if b["type"] == "p" else None
         if m:
-            notes.append({"n": int(m.group(1)), "en": b["en"][m.end():].strip(),
-                          "ko": re.sub(r"^\d{1,2}\s*", "", b["ko"]).strip()})
+            notes.append({"n": int(m.group(1) or m.group(2)), "en": b["en"][m.end():].strip(),
+                          "ko": re.sub(r"^(?:\d{1,2}\s*|\(\s?\d{1,3}\s?\)\s*)", "", b["ko"]).strip()})
         else:
             body.append(b)
     for note in notes:
@@ -95,6 +96,8 @@ def link_note_marker(body: list[dict], n: int) -> bool:
     그래도 없으면 표 안의 낱말 사이 숫자를 찾는다('just 4 weeks'와 헷갈리기 쉬워 마지막).
     번역문: 같은 블록에서 앞이 띄어쓰기·쉼표·한글이고 뒤에 단위가 붙지 않는 숫자('고역량13 모델', ',11 당사는')
     — 'ASL-3', '제3자', 'SL4', '5배', '3.6절'은 제외."""
+    if link_paren_marker(body, n):
+        return True
     strict = re.compile(rf"(?<=[^\d\s])(\s?){n}(?=\s{{2}})")
     loose = re.compile(rf"(?<=[A-Za-z.,)”’:;])(?<!\d\.)\s?{n}(?=\s|$)")
     spaced = re.compile(rf"(?<=[A-Za-z.,:;)”’])\s{n}(?=\s(?:[,.:;)]|[A-Z])|$)|(?<=[a-z]\.)\s{n}(?=\s[a-z])")
@@ -129,6 +132,24 @@ def link_note_marker(body: list[dict], n: int) -> bool:
         if hits and _link_hits(body, n, hits):
             return True
     return False
+
+
+def link_paren_marker(body: list[dict], n: int) -> bool:
+    """EU 관보 꼴 각주 표시 '… VLOSEs ( 1 ) to carry out'. 괄호 안 숫자 양옆에 공백이 있는 꼴은 본문의 다른 괄호
+    숫자('Article 34(1)')와 헷갈리지 않는다. 원문·번역문에서 꼭 한 번씩 찾은 블록만 바꾼다."""
+    linked = 0
+    for b in body:
+        if b["type"] not in ("p", "li", "table"):
+            continue
+        en = list(re.finditer(rf"\s?\(\s{n}\s\)", b["en"]))
+        ko = list(re.finditer(rf"\s?\(\s?{n}\s?\)", b["ko"]))
+        if len(en) != 1 or len(ko) != 1:
+            continue
+        mark = f"[^{n}]" if not linked else f"[^{n}:{linked + 1}]"
+        b["en"] = b["en"][: en[0].start()] + mark + b["en"][en[0].end():]
+        b["ko"] = b["ko"][: ko[0].start()] + mark + b["ko"][ko[0].end():]
+        linked += 1
+    return linked > 0
 
 
 # 원문 숫자 뒤에 단위·수량 낱말이 오면 수량이다('around 3 million people', 'over 70 pieces of written evidence').
