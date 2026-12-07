@@ -1,0 +1,146 @@
+{
+ "slug": "ec-dsa-election-guidelines-2026-11",
+ "title": "디지털서비스법(DSA)에 따른 개정 선거 가이드라인",
+ "original_title": "Revised Election Guidelines under the Digital Services Act (DSA)",
+ "publisher": "유럽연합 집행위원회(EC)",
+ "published": "2026-11-10",
+ "source_url": "https://digital-strategy.ec.europa.eu/en/consultations/targeted-consultation-draft-revised-election-guidelines-under-digital-services-act-dsa",
+ "source_note": "유럽연합 집행위원회(EC) 원문 본문 전문이다. 일일 자동 실행이 번역하고 자동 검수(원문 대조·번역 대조)를 거쳐 게시했다.",
+ "source_label": "원문 보기 (digital-strategy.ec.europa.eu)",
+ "summary": "유럽연합 집행위원회가 디지털서비스법(DSA) 제35조에 따른 개정 선거 가이드라인 초안에 대한 대상 협의를 공고한 문서다. 2024년 4월 채택된 최초 가이드라인을 최신 기술 발전과 빠르게 변화하는 위협 환경에 맞춰 개정하는 것으로, 유럽이사회의 신속한 개정 요청에 부응하고 허위 정보에 관한 행동 강령의 모범 사례, 특히 신속 대응 시스템을 반영한다. 초안은 외국의 정보 조작 및 간섭(FIMI)에 대한 방어 강화, 추천 시스템에 대한 새로운 기대 사항, AI 생성 콘텐츠에 대한 안전장치, 후보자 보호 강화, 책임성 강화의 다섯 가지 주요 변경 사항을 제안한다. 구체적으로 플랫폼은 모든 국가 선거 전 알고리즘의 조작 여부를 시험하고, 투표 전 6개월간 추천 시스템 변경 사항을 기록하며, 딥페이크에 라벨을 붙여야 한다. 또한 선거 후 30일 이내에 위험 완화 방식을 유럽위원회와 국가 당국에 보고하고 그 보고서의 공개본도 게시해야 하며, 가이드라인은 콘텐츠 중립적이고 합법적 콘텐츠의 삭제를 요청하지 않는다. 의견 제출 기한은 2026년 12월 1일로 연장되었다.",
+ "doc_kind": "협의 공고",
+ "image_caption": "원문 첫 대목 (다시 짬)",
+ "image": "/images/translations/ec-dsa-election-guidelines-2026-11-cover.webp",
+ "og_image": "/images/translations/ec-dsa-election-guidelines-2026-11-cover.jpg",
+ "translated": "2026-12-02",
+ "model": "Claude Opus 5.5 (effort medium)",
+ "glossary": "AI 안전 번역 용어집",
+ "glossary_url": "https://songkyungho.github.io/ai-safety-glossary/",
+ "stats": {
+  "blocks": 14,
+  "sections": 1,
+  "items": 0,
+  "words_en": 393
+ },
+ "blocks": [
+  {
+   "type": "h2",
+   "en": "Targeted consultation on the draft revised election guidelines under the Digital Services Act (DSA)",
+   "ko": "디지털서비스법(Digital Services Act, DSA)에 따른 개정 선거 가이드라인 초안에 관한 대상 협의",
+   "id": "s0"
+  },
+  {
+   "type": "p",
+   "en": "This consultation focuses on measures Very Large Online Platforms (VLOPs) and Very Large Online Search Engines (VLOSEs) should adopt to address generative AI and information manipulation risks to electoral processes.",
+   "ko": "이번 협의는 생성형 AI 및 정보 조작이 선거 과정에 초래하는 위험에 대응하기 위해 초대형 온라인 플랫폼(Very Large Online Platforms, VLOPs)과 초대형 온라인 검색엔진(Very Large Online Search Engines, VLOSEs)이 채택해야 할 조치에 초점을 맞춘다.",
+   "marks": [
+    {
+     "t": "생성형 AI 및 정보 조작이 선거 과정에 초래하는 위험에 대응하기 위해",
+     "k": "key"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "GettyImages © bizoo\\_n",
+   "ko": "GettyImages © bizoo\\_n"
+  },
+  {
+   "type": "p",
+   "en": "The Commission adopted the first guidelines (https://digital-strategy.ec.europa.eu/en/library/guidelines-providers-vlops-and-vloses-mitig ation-systemic-risks-electoral-processes) in April 2024 under Article 35 of the Digital Services Act (DSA) (https://digital-strategy.ec.europa.eu/en/policies/digital-services-act). They recommend measures and practices to Very Large Online Platforms and Search Engines to mitigate systemic risks online that may impact the integrity of electoral processes. The update responds to the latest technological developments and to a fastchanging threat landscape with increasingly sophisticated manipulation risks. In doing so, the Commission is delivering on the call of the European Council for a swift revision of the guidelines.",
+   "ko": "유럽위원회(Commission)는 2024년 4월 디지털서비스법(DSA)(https://digital-strategy.ec.europa.eu/en/policies/digital-services-act) 제35조에 따라 최초의 가이드라인(https://digital-strategy.ec.europa.eu/en/library/guidelines-providers-vlops-and-vloses-mitig ation-systemic-risks-electoral-processes)을 채택하였다. 이 가이드라인은 선거 과정의 무결성에 영향을 미칠 수 있는 온라인상의 시스템적 위험을 완화하기 위한 조치 및 실행 방안을 초대형 온라인 플랫폼 및 검색엔진에 권고한다. 이번 개정은 최신 기술 발전과, 점점 더 정교해지는 조작 위험을 동반하며 빠르게 변화하는 위협 환경에 대응하기 위한 것이다. 이를 통해 유럽위원회는 가이드라인의 신속한 개정을 요구한 유럽이사회(European Council)의 요청에 부응하고 있다.",
+   "marks": [
+    {
+     "t": "선거 과정의 무결성에 영향을 미칠 수 있는 온라인상의 시스템적 위험을 완화하기 위한 조치",
+     "k": "safety"
+    },
+    {
+     "t": "점점 더 정교해지는 조작 위험을 동반하며 빠르게 변화하는 위협 환경에 대응하기 위한 것이다",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "The update of these guidelines builds on lessons learned since 2024 and takes into account best practices developed under the Code of Conduct on Disinformation (https://digital-strategy.ec.europa.eu/en/policies/code-conduct-disinformation), notably the Rapid Response System.",
+   "ko": "이번 가이드라인 개정은 2024년 이후 얻은 교훈을 토대로 하며, 허위 정보에 관한 행동 강령(Code of Conduct on Disinformation)(https://digital-strategy.ec.europa.eu/en/policies/code-conduct-disinformation)에 따라 개발된 모범 사례, 특히 신속 대응 시스템(Rapid Response System)을 고려한다."
+  },
+  {
+   "type": "p",
+   "en": "The draft guidelines propose five main changes:",
+   "ko": "가이드라인 초안은 다섯 가지 주요 변경 사항을 제안한다."
+  },
+  {
+   "type": "li",
+   "en": "Stronger defences against foreign information manipulation and interference (FIMI): for instance, platforms should detect coordinated inauthentic behaviour early, dismantle the networks behind it;",
+   "ko": "외국의 정보 조작 및 간섭(foreign information manipulation and interference, FIMI)에 대한 방어 강화: 예를 들어, 플랫폼은 조직적 비진정성 행위(coordinated inauthentic behaviour)를 조기에 탐지하고 그 배후의 네트워크를 해체해야 한다.",
+   "marks": [
+    {
+     "t": "외국의 정보 조작 및 간섭(foreign information manipulation and interference, FIMI)에 대한 방어 강화",
+     "k": "safety"
+    },
+    {
+     "t": "조직적 비진정성 행위(coordinated inauthentic behaviour)를 조기에 탐지하고 그 배후의 네트워크를 해체해야 한다",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "li",
+   "en": "New expectations for recommender systems: platforms should spot and assess suspicious trends before they go viral, test their algorithms for manipulation before every national election, and keep a record of the changes made to their recommender systems in the six months before a vote;",
+   "ko": "추천 시스템에 대한 새로운 기대 사항: 플랫폼은 의심스러운 동향이 급속히 확산되기 전에 이를 포착·평가하고, 모든 국가 선거 전에 자사 알고리즘의 조작 여부를 시험하며, 투표 전 6개월 동안 추천 시스템에 가한 변경 사항을 기록해 두어야 한다.",
+   "marks": [
+    {
+     "t": "모든 국가 선거 전에 자사 알고리즘의 조작 여부를 시험하며",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "li",
+   "en": "New safeguards against AI-generated content: deepfakes should be clearly labelled and keep their label when shared, illegal deepfakes of candidates should come down fast;",
+   "ko": "AI 생성 콘텐츠에 대한 새로운 안전장치: 딥페이크는 명확하게 라벨링되어야 하고 공유될 때에도 라벨이 유지되어야 하며, 후보자에 관한 불법 딥페이크는 신속하게 삭제되어야 한다.",
+   "marks": [
+    {
+     "t": "딥페이크는 명확하게 라벨링되어야 하고 공유될 때에도 라벨이 유지되어야 하며",
+     "k": "key"
+    },
+    {
+     "t": "후보자에 관한 불법 딥페이크는 신속하게 삭제되어야 한다",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "li",
+   "en": "Better protection for candidates: dedicated channels to platforms, swift handling of threats, harassment and impersonation, applied neutrally to all candidates;",
+   "ko": "후보자 보호 강화: 플랫폼과의 전용 소통 채널, 위협·괴롭힘·사칭의 신속한 처리를 모든 후보자에게 중립적으로 적용한다."
+  },
+  {
+   "type": "li",
+   "en": "More accountability: platforms should report to the Commission and national authorities within 30 days of an election on how they mitigated risks and publish a public version of that report.",
+   "ko": "책임성 강화: 플랫폼은 선거 후 30일 이내에 위험을 어떻게 완화했는지 유럽위원회와 국가 당국에 보고하고, 해당 보고서의 공개본을 게시해야 한다.",
+   "marks": [
+    {
+     "t": "선거 후 30일 이내에 위험을 어떻게 완화했는지 유럽위원회와 국가 당국에 보고하고",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "The guidelines set out measures for platforms to assess and mitigate systemic risks to the integrity of electoral processes while respecting freedom of expression and freedom of information. They are content-neutral, making no suggestion or request to delete lawful content, nor do they single out any particular viewpoint.",
+   "ko": "이 가이드라인은 표현의 자유와 정보의 자유를 존중하면서 선거 과정의 무결성에 대한 시스템적 위험을 플랫폼이 평가하고 완화하기 위한 조치를 제시한다. 이 가이드라인은 콘텐츠 중립적이며, 합법적 콘텐츠의 삭제를 제안하거나 요청하지 않고, 특정 관점을 겨냥하지도 않는다."
+  },
+  {
+   "type": "p",
+   "en": "The consultation (https://ec.europa.eu/eusurvey/runner/ElectionGLsTargetedConsultation) invites all stakeholders with relevant experience and expertise to share their views. You can download the guidelines below.",
+   "ko": "이번 협의(https://ec.europa.eu/eusurvey/runner/ElectionGLsTargetedConsultation)는 관련 경험과 전문성을 갖춘 모든 이해관계자에게 의견을 공유해 줄 것을 요청한다. 가이드라인은 아래에서 내려받을 수 있다."
+  },
+  {
+   "type": "p",
+   "en": "The deadline for submitting input was extended to 1 December 2026.",
+   "ko": "입력 제출 기한은 2026년 12월 1일로 연장되었다."
+  }
+ ]
+}
