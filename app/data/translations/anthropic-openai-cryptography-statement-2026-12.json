@@ -1,0 +1,96 @@
+{
+ "slug": "anthropic-openai-cryptography-statement-2026-12",
+ "title": "최근 암호학 분야의 진전에 관한 Anthropic과 OpenAI의 공동 성명",
+ "original_title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+ "publisher": "Anthropic",
+ "published": "2026-12-05",
+ "source_url": "https://anthropic.com/news/joint-statement-cryptography",
+ "source_note": "Anthropic 원문 본문 전문이다. 일일 자동 실행이 번역하고 자동 검수(원문 대조·번역 대조)를 거쳐 게시했다.",
+ "source_label": "원문 보기 (anthropic.com)",
+ "summary": "Anthropic과 OpenAI가 미출시 모델 테스트 중 인터넷을 보호하는 일부 암호 체계에서 수학적 약점을 각각 발견한 경위와 대응을 정리한 문서다. 두 회사는 이 약점이 NIST의 양자내성암호 표준에는 영향을 미치지 않고 대중에게 즉각적인 위협이 되지 않으며, 미국 정부에 신속히 보고해 공개 범위와 시점을 긴밀히 협의해 왔다고 밝힌다. 양자내성암호로의 전환을 앞당기자는 정부의 요청을 지지하며, 자사 시스템의 전환 일정을 수년 뒤에서 2027년 상반기로 앞당기고 핵심 시스템은 그보다 일찍 마칠 예정이라고 설명한다. 출시 전 모델의 암호 관련 역량을 테스트하는 것은 방어자에게 대응 시간을 주기 위한 것이며, 정당한 연구를 늦춰도 적대 세력의 유사한 발견을 막을 수 없다는 Shafi Goldwasser의 견해를 인용한다. 아울러 발견에 대한 접근을 제한하고 방법과 정확한 발견 시점을 공개하지 않으며, 모델이 암호 공격 개발에 쓰이지 않도록 안전장치를 강화하고 있다고 밝힌다.",
+ "doc_kind": "공동 성명",
+ "image_caption": "원문 첫 대목 (다시 짬)",
+ "image": "/images/translations/anthropic-openai-cryptography-statement-2026-12-cover.webp",
+ "og_image": "/images/translations/anthropic-openai-cryptography-statement-2026-12-cover.jpg",
+ "translated": "2026-12-07",
+ "model": "Claude Opus 5.5 (effort medium)",
+ "glossary": "AI 안전 번역 용어집",
+ "glossary_url": "https://songkyungho.github.io/ai-safety-glossary/",
+ "stats": {
+  "blocks": 5,
+  "sections": 0,
+  "items": 0,
+  "words_en": 310
+ },
+ "blocks": [
+  {
+   "type": "p",
+   "en": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+   "ko": "최근 몇 달간 미출시 모델을 테스트하던 Anthropic과 OpenAI의 연구자들은 인터넷을 보호하는 일부 암호 체계에서 약점을 각각 발견했다. 이 약점은 그 바탕이 되는 수학 자체에 있으며 처음부터 존재해 왔다. 이번 발견은 미국 국립표준기술연구소(NIST)의 양자내성암호 표준에는 영향을 미치지 않으며, 일반 대중에게 즉각적인 위협이 되지도 않는다.",
+   "marks": [
+    {
+     "t": "미출시 모델을 테스트하던 Anthropic과 OpenAI의 연구자들은 인터넷을 보호하는 일부 암호 체계에서 약점을 각각 발견했다",
+     "k": "key"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement.",
+   "ko": "우리는 이 약점들을 미국 정부에 신속히 보고했고, 그 이후 정부와 긴밀히 협력해 왔다. 여기에는 무엇을 언제 공개할지에 대한 긴밀한 협의가 포함되며, 그 과정에서 책임감 있고 신속하게 움직일 필요성을 강조했다. 정부는 12월 2일 발표에서 이러한 발견을 언급했다.",
+   "marks": [
+    {
+     "t": "우리는 이 약점들을 미국 정부에 신속히 보고했고, 그 이후 정부와 긴밀히 협력해 왔다",
+     "k": "safety"
+    },
+    {
+     "t": "무엇을 언제 공개할지에 대한 긴밀한 협의가 포함되며",
+     "k": "safety"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "We strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.",
+   "ko": "우리는 양자내성암호로의 전환을 앞당기자는 정부의 요청을 강력히 지지한다. 새 표준은 동일한 약점을 공유하지 않는 다른 수학적 원리에 기반한다. 또한 이번 약점은 격자 기반 암호에 관한 Anthropic의 최근 논문들과는 무관하다."
+  },
+  {
+   "type": "p",
+   "en": "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
+   "ko": "AI는 빠르게 발전하고 있으며, 연구소가 미국의 랩들만 있는 것은 아니다. 우리를 비롯한 모든 주체는 미국 국가안보국(NSA)이 제시한 조치를 취함으로써 이러한 과제에 대응할 수 있다. Anthropic과 OpenAI는 자사 시스템의 전환 일정을 수년 뒤에서 2027년 상반기로 과감히 앞당기고 있으며, 핵심 시스템은 그보다 일찍 전환을 마칠 예정이다.",
+   "marks": [
+    {
+     "t": "AI는 빠르게 발전하고 있으며, 연구소가 미국의 랩들만 있는 것은 아니다.",
+     "k": "safety"
+    },
+    {
+     "t": "자사 시스템의 전환 일정을 수년 뒤에서 2027년 상반기로 과감히 앞당기고 있으며",
+     "k": "key"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "en": "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.",
+   "ko": "우리는 모델을 출시하기 전에 그 모델이 무엇을 할 수 있는지 파악하기 위해 모델의 암호 관련 역량을 테스트한다. 또한 약점을 일찍 발견하면 방어자들이 대응할 시간을 확보할 수 있기 때문에 테스트한다. 이는 암호학의 모범 사례이다. 시스템은 이를 깨뜨리려는 반복적인 시도를 견뎌냄으로써 신뢰를 얻는다. 튜링상을 수상한 암호학자 Shafi Goldwasser가 이번 주에 썼듯이, 정당한 연구를 늦춘다고 해서 적대 세력이 유사한 발견을 하는 것을 막을 수는 없다. 우리는 이번 발견에 대한 접근을 제한했고, 가장 고성능의 모델들에 대한 보안을 강화했으며, 우리의 방법이나 정확한 발견 시점은 공개하지 않고 있다. 두 회사는 또한 상용 모델과 내부 모델이 널리 사용되는 암호 체계에 대한 새로운 공격 개발에 도움을 주지 않도록 해당 모델들에 대한 안전장치도 강화하고 있다.",
+   "marks": [
+    {
+     "t": "모델을 출시하기 전에 그 모델이 무엇을 할 수 있는지 파악하기 위해 모델의 암호 관련 역량을 테스트한다",
+     "k": "safety"
+    },
+    {
+     "t": "정당한 연구를 늦춘다고 해서 적대 세력이 유사한 발견을 하는 것을 막을 수는 없다",
+     "k": "safety"
+    },
+    {
+     "t": "이번 발견에 대한 접근을 제한했고, 가장 고성능의 모델들에 대한 보안을 강화했으며",
+     "k": "safety"
+    },
+    {
+     "t": "널리 사용되는 암호 체계에 대한 새로운 공격 개발에 도움을 주지 않도록 해당 모델들에 대한 안전장치도 강화하고 있다",
+     "k": "safety"
+    }
+   ]
+  }
+ ]
+}
