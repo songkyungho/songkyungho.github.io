@@ -100,7 +100,9 @@ def link_note_marker(body: list[dict], n: int) -> bool:
         return True
     strict = re.compile(rf"(?<=[^\d\s])(\s?){n}(?=\s{{2}})")
     loose = re.compile(rf"(?<=[A-Za-z.,)”’:;])(?<!\d\.)\s?{n}(?=\s|$)")
-    spaced = re.compile(rf"(?<=[A-Za-z.,:;)”’])\s{n}(?=\s(?:[,.:;)]|[A-Z])|$)|(?<=[a-z]\.)\s{n}(?=\s[a-z])")
+    # 동사·전치사 바로 뒤의 숫자는 수량이다('which is 5 ECI points', 'about 1 in 4 attempts', 2026-12-07 Monitorability)
+    not_after = r"(?<!\bis)(?<!\bare)(?<!\bwas)(?<!\bwere)(?<!\bin)(?<!\bof)(?<!\bby)(?<!\bthan)(?<!\babout)(?<!\bover)(?<!\bat)(?<!\bwith)(?<!\bfor)(?<!\bfrom)(?<!\bon)(?<!\bonly)(?<!\bjust)(?<!\ball)"
+    spaced = re.compile(rf"(?<=[A-Za-z.,:;)”’]){not_after}\s{n}(?=\s(?:[,.:;)]|[A-Z])|$)|(?<=[a-z]\.)\s{n}(?=\s[a-z])")
     texts = [(i, b) for i, b in enumerate(body) if b["type"] in ("p", "li", "table")]
     en_all = "\n".join(b["en"] for _, b in texts)
 
@@ -116,7 +118,7 @@ def link_note_marker(body: list[dict], n: int) -> bool:
 
     pair = re.compile(rf"(?<=\d)\s{n}(?=\s[A-Za-z])")  # 숫자 바로 뒤의 각주 번호: 'Security level 4 13 for' → 13
     # 문장 가운데: 'misuse risk 2 as well', 'out of control, 2 we', "awareness' 6 selectively" (번호 매기는 낱말 뒤는 제외)
-    mid = re.compile(rf"(?<=[a-z,'’])(?<!g\.,)(?<!e\.,)(?<!\bto)(?<!\band)(?<!\bor)(?<!level)(?<!Level)(?<!ection)(?<!ersion)(?<!step)(?<!phase)(?<!tier)(?<!able)\s{n}(?=\s[a-z])")
+    mid = re.compile(rf"(?<=[a-z,'’]){not_after}(?<!g\.,)(?<!e\.,)(?<!\bto)(?<!\band)(?<!\bor)(?<!level)(?<!Level)(?<!ection)(?<!ersion)(?<!step)(?<!phase)(?<!tier)(?<!able)\s{n}(?=\s[a-z])")
     passes = [
         [(i, m) for i, b in texts for m in strict.finditer(b["en"])],
         [(i, m) for i, b in texts for m in spaced.finditer(b["en"]) if not_a_name(i, m)],
