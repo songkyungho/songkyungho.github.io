@@ -25,9 +25,9 @@ function formatDate(item: { year: string | null; month: string | null; day: stri
   return item.year;
 }
 
-const filters = ["전체", "이슈브리프", "칼럼", "에세이", "블로그", "번역"];
-// 주소 끝(#blog, #translation)으로 탭을 바로 연다 — 홈 ARCHIVE의 '전체 보기'가 쓴다
-const HASH_FILTERS: Record<string, string> = { "#blog": "블로그", "#translation": "번역" };
+const filters = ["전체", "이슈브리프", "칼럼", "에세이", "블로그"];
+// 주소 끝(#blog)으로 탭을 바로 연다
+const HASH_FILTERS: Record<string, string> = { "#blog": "블로그" };
 
 export default function WritingArchive({ archive }: { archive: WritingSummary[] }) {
   const [filter, setFilter] = useState("전체");

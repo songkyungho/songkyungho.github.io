@@ -53,6 +53,15 @@
         "#6a3030",
         "#7e3f3c"
       ]
+    },
+    {
+      "title": "AI 안전 번역",
+      "description": "AI 안전·거버넌스 주요 문서를 한국어로 옮겼습니다.",
+      "url": "https://songkyungho.github.io/ai-safety-translations/",
+      "colors": [
+        "#2f4f6b",
+        "#3f627f"
+      ]
     }
   ],
   "cards": [

@@ -3,7 +3,6 @@ import talks from "./data/talks-archive.json";
 import writing from "./data/writing-archive.json";
 import media from "./data/media.json";
 import projects from "./data/projects.json";
-import { listTitle, translations } from "./translations/registry";
 
 type RecentItem = {
   dateKey: number;
@@ -51,13 +50,7 @@ const writingItems: RecentItem[] = writing.filter((item) => item.section !== "�
   href: item.migrationStatus === "상세 페이지 완료" ? `/writing/archive/${item.slug}` : (item.sourceUrl ?? "/writing"),
 }));
 
-// 번역 문건: 글 페이지의 '번역' 카테고리, 홈에서는 ARCHIVE에 나온다.
-const translationEntries = translations.map((doc) => {
-  const [year, month, day] = doc.translated.split("-");
-  return { doc, year, month: Number(month), day: Number(day), href: `/translations/${doc.slug}` };
-});
-
-// 최근 기록: 위의 MEDIA(블로그·미디어 출연)와 ARCHIVE(번역)에 나오는 갈래, 미디어 페이지에 있는 언론 보도는 빼고 싣는다.
+// 최근 기록: 위의 MEDIA(블로그·미디어 출연)에 나오는 갈래, 미디어 페이지에 있는 언론 보도는 빼고 싣는다.
 const recent = [...researchItems, ...talksItems, ...writingItems]
   .sort((a, b) => b.dateKey - a.dateKey)
   .slice(0, 8);
@@ -69,7 +62,7 @@ function youtubeId(url: string) {
 
 type LatestCard = { key: number; date: string; outlet: string; title: string; href: string; thumb: string | null; placeholder: string };
 
-// MEDIA: 미디어 출연과 직접 쓴 블로그 글만 합쳐 가장 최근 3개 (번역은 ARCHIVE로)
+// MEDIA: 미디어 출연과 직접 쓴 블로그 글만 합쳐 가장 최근 3개 (번역은 따로 낸 사이트 AI 안전 번역에 있다)
 const latest: LatestCard[] = [
   ...writing
     .filter((item) => item.kind === "post" && item.section === "블로그" && item.year)
@@ -97,20 +90,6 @@ const latest: LatestCard[] = [
       };
     }),
 ]
-  .sort((a, b) => b.key - a.key)
-  .slice(0, 3);
-
-// ARCHIVE: 자동 번역 문건 가운데 가장 최근 3개
-const latestTranslations: LatestCard[] = translationEntries
-  .map(({ doc, year, month, day, href }) => ({
-    key: dateKey(year, month, day),
-    date: formatDate(year, month, null),
-    outlet: "번역",
-    title: listTitle(doc),
-    href,
-    thumb: doc.image ?? null,
-    placeholder: "번역",
-  }))
   .sort((a, b) => b.key - a.key)
   .slice(0, 3);
 
@@ -184,25 +163,6 @@ export default function Home() {
                 key={item.title}
                 {...(item.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
               >
-                {item.thumb ? <img src={item.thumb} alt="" /> : <div className="placeholder-thumb">{item.placeholder}</div>}
-                <div className="video-meta">
-                  <time>{item.date}</time>
-                  <span>{item.outlet}</span>
-                </div>
-                <h3>{item.title}</h3>
-              </a>
-            ))}
-          </div>
-        </div>
-
-        <div className="home-block">
-          <div className="home-block-head">
-            <p className="eyebrow">ARCHIVE</p>
-            <a href="/writing#translation">전체 보기</a>
-          </div>
-          <div className="video-grid">
-            {latestTranslations.map((item) => (
-              <a className="video-card" href={item.href} key={item.href}>
                 {item.thumb ? <img src={item.thumb} alt="" /> : <div className="placeholder-thumb">{item.placeholder}</div>}
                 <div className="video-meta">
                   <time>{item.date}</time>
