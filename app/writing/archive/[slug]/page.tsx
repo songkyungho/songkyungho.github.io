@@ -234,6 +234,17 @@ function BlogBody({ post }: { post: BlogPost }) {
   );
 }
 
+function DiscussionBody({ paragraphs }: { paragraphs: string[] }) {
+  return (
+    <>
+      {paragraphs.map((paragraph, index) => {
+        if (paragraph.startsWith("## ")) return <h2 key={index}>{paragraph.slice(3)}</h2>;
+        return <p key={index}><Inline text={paragraph} /></p>;
+      })}
+    </>
+  );
+}
+
 export function generateStaticParams() {
   return records.map((item) => ({ slug: item.slug }));
 }
@@ -243,7 +254,9 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const item = records.find((record) => record.slug === slug);
   if (!item) return { title: "글을 찾을 수 없습니다 | 송경호" };
   const post = blogPosts[slug];
-  const description = post ? plain(post.intro.join(" ")) : `${item.publication}${item.issue ? ` ${item.issue}호` : ""}에 실린 송경호의 글, 「${item.title}」.`;
+  const description = post ? plain(post.intro.join(" "))
+    : item.section === "토론문" ? `${item.publication}에서 발표한 송경호의 토론문.`
+    : `${item.publication}${item.issue ? ` ${item.issue}호` : ""}에 실린 송경호의 글, 「${item.title}」.`;
   const image = item.image ? `${SITE_URL}${item.image}` : undefined;
   return {
     title: `${item.title} | 송경호`,
@@ -258,6 +271,8 @@ export default async function ArchivedWritingPage({ params }: { params: Promise<
   const item = records.find((record) => record.slug === slug);
   if (!item) return <main className="article-page"><p>글을 찾을 수 없습니다.</p></main>;
   const post = blogPosts[item.slug];
+  // 토론문: 원문을 문단 그대로 싣는다. '## '는 소제목.
+  const isDiscussion = item.section === "토론문";
 
   return (
     <main className="article-page">
@@ -266,19 +281,20 @@ export default async function ArchivedWritingPage({ params }: { params: Promise<
           <p className="eyebrow">{item.kind === "press" ? "보도" : item.section.toUpperCase()}</p>
           <h1>{item.title}</h1>
           <dl className="article-meta">
-            <div><dt>매체</dt><dd>{item.publication}</dd></div>
+            <div><dt>{isDiscussion ? "행사" : "매체"}</dt><dd>{item.publication}</dd></div>
             {item.issue && <div><dt>호수</dt><dd>{item.issue}호</dd></div>}
             {item.year && (
               <div>
-                <dt>발행</dt>
+                <dt>{isDiscussion ? "일시" : "발행"}</dt>
                 <dd>{item.month && item.day ? `${item.year}.${String(item.month).padStart(2, "0")}.${String(item.day).padStart(2, "0")}` : item.month ? `${item.year}.${String(item.month).padStart(2, "0")}` : item.year}</dd>
               </div>
             )}
+            {isDiscussion && item.note && <div><dt>{item.note.text.split(": ")[0]}</dt><dd>{item.note.text.split(": ").slice(1).join(": ")}</dd></div>}
           </dl>
         </header>
         {item.image && <figure className="article-hero"><img alt={`「${item.title}」 대표 이미지`} src={item.image} /><figcaption>{item.section === "블로그" ? "AI로 생성한 대표 이미지" : "당시 게재 이미지"}</figcaption></figure>}
         <div className={post ? "article-body blog-body" : "article-body"}>
-          {post ? <BlogBody post={post} /> : item.body.map((paragraph, index) => /^#\d+\.?$/.test(paragraph) ? <h2 key={`${paragraph}-${index}`}>{paragraph}</h2> : <p key={`${paragraph.slice(0, 24)}-${index}`}>{paragraph}</p>)}
+          {post ? <BlogBody post={post} /> : isDiscussion ? <DiscussionBody paragraphs={item.body} /> : item.body.map((paragraph, index) => /^#\d+\.?$/.test(paragraph) ? <h2 key={`${paragraph}-${index}`}>{paragraph}</h2> : <p key={`${paragraph.slice(0, 24)}-${index}`}>{paragraph}</p>)}
         </div>
         {item.sourceUrl && item.migrationStatus !== "상세 페이지 완료" && (
           <p className="article-source">

@@ -53,7 +53,8 @@
     "kind": "토론",
     "region": "국내",
     "venue": "<2026 IT정책대학원 세미나: AI 시대, 어디로 갈 것인가? New Renaissance 혹은 Upcoming Inferno> 서울과학기술대학교 IT정책전문대학원 (한국프레스센터)",
-    "slug": "2026-044"
+    "slug": "2026-044",
+    "link": "/writing/archive/discussion-seoultech-itpolicy-2026-12"
   },
   {
     "tag": "국제/발표",
@@ -319,7 +320,8 @@
     "kind": "토론",
     "region": "국내",
     "venue": "<2026 AI 연구기관 성과공유 심포지엄> 한국법제연구원·정보통신정책연구원·한국행정연구원·ETRI 인공지능안전연구소 (SKY31 컨벤션 오디토리움)",
-    "slug": "2026-029"
+    "slug": "2026-029",
+    "link": "/writing/archive/discussion-ai-institutes-symposium-2026-09"
   },
   {
     "tag": "특강",

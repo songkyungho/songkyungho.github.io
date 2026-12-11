@@ -50,6 +50,7 @@ export default function TalksArchive() {
               <span className="type-chip">{item.kind}{item.region ? ` · ${item.region}` : ""}</span>
               <h2>{item.authors ? `${item.authors}, ` : ""}{item.title ? (item.title === "(제목)" || item.rawTitle ? item.title : `“${item.title}”`) : item.venue}{item.titleSuffix ? ` (${item.titleSuffix})` : ""}</h2>
               {item.title && item.venue && <p className="venue">{item.venue}</p>}
+              {item.link && <p className="talk-link"><a href={item.link}>토론문 읽기 →</a></p>}
             </div>
           </article>
         ))}
