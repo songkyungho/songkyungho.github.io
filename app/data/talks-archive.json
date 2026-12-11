@@ -1,5 +1,19 @@
 [
   {
+    "tag": "국내/발표",
+    "year": "2027",
+    "detail": "[국내] 송경호. “생성형 AI는 한일관계를 어떻게 말하는가: 다국어 질의 실험으로 본 언어 효과와 여론과의 간극,” <제113회 한국일본학회 국제학술대회: AI시대와 공생하는 일본연구> 기조세션 2부 「AI시대에 있어서 한일관계와 시민교육」 (상명대학교)",
+    "month": 2,
+    "day": 13,
+    "title": "생성형 AI는 한일관계를 어떻게 말하는가: 다국어 질의 실험으로 본 언어 효과와 여론과의 간극",
+    "authors": "송경호",
+    "text": "송경호. 2027. 2. 13. “생성형 AI는 한일관계를 어떻게 말하는가: 다국어 질의 실험으로 본 언어 효과와 여론과의 간극,” <제113회 한국일본학회 국제학술대회: AI시대와 공생하는 일본연구> 기조세션 2부 「AI시대에 있어서 한일관계와 시민교육」 (상명대학교)",
+    "kind": "학술발표",
+    "region": "국내",
+    "venue": "<제113회 한국일본학회 국제학술대회: AI시대와 공생하는 일본연구> 기조세션 2부 「AI시대에 있어서 한일관계와 시민교육」 (상명대학교)",
+    "slug": "2027-001"
+  },
+  {
     "tag": "특강",
     "year": "2026",
     "detail": "\"AI 시대의 민주주의: 민주적 AI 거버넌스가 지금 왜 필요한가,\" <2026학년도 콜로키움: AI 규제와 민주주의, AI 거버넌스 시대> 경희사이버대학교 대학원 미래시민리더십·거버넌스학과 (경희대 서울캠퍼스)",
@@ -14,6 +28,20 @@
     "slug": "2026-040"
   },
   {
+    "tag": "국내/발표",
+    "year": "2026",
+    "detail": "[국내] 송경호. “AI 시대, 민주주의의 위험: 2030년 한국에 대한 호라이즌 스캔,” <한국사회과학협의회 창립 50주년 기념 컨퍼런스: AI와 미래> 패럴렐 세션 II 한국정치학회·국가AI전략위원회 세션 「AI와 민주주의·거버넌스」 (서울대학교 우석경제관)",
+    "month": 12,
+    "day": 17,
+    "title": "AI 시대, 민주주의의 위험: 2030년 한국에 대한 호라이즌 스캔",
+    "authors": "송경호",
+    "text": "송경호. 2026. 12. 17. “AI 시대, 민주주의의 위험: 2030년 한국에 대한 호라이즌 스캔,” <한국사회과학협의회 창립 50주년 기념 컨퍼런스: AI와 미래> 패럴렐 세션 II 한국정치학회·국가AI전략위원회 세션 「AI와 민주주의·거버넌스」 (서울대학교 우석경제관)",
+    "kind": "학술발표",
+    "region": "국내",
+    "venue": "<한국사회과학협의회 창립 50주년 기념 컨퍼런스: AI와 미래> 패럴렐 세션 II 한국정치학회·국가AI전략위원회 세션 「AI와 민주주의·거버넌스」 (서울대학교 우석경제관)",
+    "slug": "2026-047"
+  },
+  {
     "tag": "국내/토론",
     "year": "2026",
     "detail": "“종합토론 토론자,” <2026 IT정책대학원 세미나: AI 시대, 어디로 갈 것인가? New Renaissance 혹은 Upcoming Inferno> 서울과학기술대학교 IT정책전문대학원 (한국프레스센터)",
@@ -26,6 +54,20 @@
     "region": "국내",
     "venue": "<2026 IT정책대학원 세미나: AI 시대, 어디로 갈 것인가? New Renaissance 혹은 Upcoming Inferno> 서울과학기술대학교 IT정책전문대학원 (한국프레스센터)",
     "slug": "2026-044"
+  },
+  {
+    "tag": "국제/발표",
+    "year": "2026",
+    "detail": "[국제] Kyungho Song. “Testing Together, Verifying Together: What We Have Built, What Remains Hard, and What We Can Verify and Share,” <Expert Workshop: Roundtable on AI Assurance> 제6차 GPAI 총회 계기 전문가 워크숍, OECD (파리 OECD 콘퍼런스 센터, 온라인 참석)",
+    "month": 12,
+    "day": 8,
+    "title": "Testing Together, Verifying Together: What We Have Built, What Remains Hard, and What We Can Verify and Share",
+    "authors": "Kyungho Song",
+    "text": "Kyungho Song. 2026. 12. 8. “Testing Together, Verifying Together: What We Have Built, What Remains Hard, and What We Can Verify and Share,” <Expert Workshop: Roundtable on AI Assurance> 제6차 GPAI 총회 계기 전문가 워크숍, OECD (파리 OECD 콘퍼런스 센터, 온라인 참석)",
+    "kind": "발표",
+    "region": "국제",
+    "venue": "<Expert Workshop: Roundtable on AI Assurance> 제6차 GPAI 총회 계기 전문가 워크숍, OECD (파리 OECD 콘퍼런스 센터, 온라인 참석)",
+    "slug": "2026-048"
   },
   {
     "tag": "국내/토론",
