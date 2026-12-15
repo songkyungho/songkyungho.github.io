@@ -93,24 +93,8 @@ const latest: LatestCard[] = [
   .sort((a, b) => b.key - a.key)
   .slice(0, 3);
 
-// 피쳐드 세 번째 칸: 카드에 이미 없는 가장 최근 연구·보고서
-const cardUrls = new Set(projects.cards.map((card) => card.url));
-const latestResearch = [...research]
-  .filter((item) => ["논문", "컨퍼런스 페이퍼", "보고서"].includes(item.kind) && item.image && item.url && !cardUrls.has(item.url))
-  .sort((a, b) => dateKey(b.year, b.month, b.day) - dateKey(a.year, a.month, a.day))[0];
-
-const featuredCards = [
-  ...projects.cards,
-  ...(latestResearch
-    ? [{
-        title: latestResearch.title,
-        outlet: `최신 ${latestResearch.kind} · ${formatDate(latestResearch.year, latestResearch.month, null)}`,
-        description: latestResearch.org ?? "",
-        image: latestResearch.image as string,
-        url: latestResearch.url as string,
-      }]
-    : []),
-];
+// 피쳐드: 책 웹판을 맨 앞에, 그 뒤로 프로젝트 카드
+const featuredCards = projects.cards;
 
 export default function Home() {
   return (
@@ -140,7 +124,7 @@ export default function Home() {
           <p className="eyebrow">FEATURED</p>
           <div className="video-grid">
             {featuredCards.map((item) => (
-              <a className="video-card featured-card" href={item.url} target="_blank" rel="noopener noreferrer" key={item.title}>
+              <a className="video-card featured-card" href={item.url} key={item.title} {...(item.url.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
                 <img src={item.image} alt="" />
                 <span>{item.outlet}</span>
                 <h3>{item.title}</h3>

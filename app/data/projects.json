@@ -66,6 +66,13 @@
   ],
   "cards": [
     {
+      "title": "『AI 안전』 무료 웹판",
+      "outlet": "교양서 · 2026",
+      "description": "『국제 AI 안전 보고서』를 따라 읽으며 AI 안전을 이해하는 데 필요한 최소한의 지식을 정리했습니다.",
+      "image": "/images/projects/ai-safety-book.webp",
+      "url": "/book"
+    },
+    {
       "title": "Korea AI Basic Act Explorer",
       "outlet": "K-AISI x Future of Life Institute",
       "description": "AI 기본법과 EU AI Act를 조문 단위로 잇습니다.",
