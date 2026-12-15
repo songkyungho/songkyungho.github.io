@@ -32,7 +32,7 @@
 .book-cards-small .book-card { flex-direction: row; align-items: baseline; gap: 10px; }
 
 .book-notes { padding: 36px 0 0; border-top: 1px solid var(--line); }
-.book-notes ol { margin: 0; padding-left: 1.2em; color: var(--muted); font-size: .78rem; line-height: 1.85; }
+.book-notes ol { margin: 0; padding-left: 1.4em; list-style: decimal; color: var(--muted); font-size: .78rem; line-height: 1.85; }
 
 /* 읽기 화면 */
 .book-reader { display: grid; grid-template-columns: 340px minmax(0, 1fr); max-width: 1240px; margin: 0 auto; }
