@@ -2,8 +2,9 @@
 import data from "../data/book.json";
 
 export type Figure = { type: "figure"; src: string; width: number; height: number; label: string; caption: string; sources: string[] };
-export type Box = { type: "box"; title: string; paragraphs: string[] };
-export type Para = { type: "p" | "lead" | "epigraph" | "sign"; text: string };
+export type Run = { t: string; ref?: string };
+export type Box = { type: "box"; title: string; paragraphs: string[]; runs?: Run[][] };
+export type Para = { type: "p" | "lead" | "epigraph" | "sign"; text: string; runs?: Run[] };
 export type Block = Figure | Box | Para;
 export type Section = { slug: string; num: string; title: string; summary: string; blocks: Block[] };
 export type Chapter = { label: string; title: string; slug: string; sections: Section[] };
@@ -16,7 +17,7 @@ type BookData = {
   front: Group[];
   parts: Group[];
   back: Group[];
-  bibliography: { heading: string; items: string[] }[];
+  bibliography: { heading: string; items: { id: string; text: string }[] }[];
   timeline: { when: string; what: string; where: string }[];
   timelineHead: string[];
   timelineTitle: string;

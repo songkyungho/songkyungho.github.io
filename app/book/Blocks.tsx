@@ -1,4 +1,10 @@
-import type { Block } from "./book";
+import { BOOK_PATH, type Block, type Run } from "./book";
+
+// 내주를 누르면 참고문헌의 해당 항목으로 간다
+function Runs({ runs, text }: { runs?: Run[]; text: string }) {
+  if (!runs) return <>{text}</>;
+  return <>{runs.map((r, i) => (r.ref ? <a key={i} className="book-cite" href={`${BOOK_PATH}/references#${r.ref}`}>{r.t}</a> : <span key={i}>{r.t}</span>))}</>;
+}
 
 function host(url: string) {
   try {
@@ -33,15 +39,15 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
         }
         if (b.type === "box") {
           return (
-            <details className="book-box" key={i}>
+            <details className="book-box" key={i} open>
               <summary><span>참고</span> {b.title}</summary>
-              {b.paragraphs.map((p, k) => <p key={k}>{p}</p>)}
+              {b.paragraphs.map((p, k) => <p key={k}><Runs runs={b.runs?.[k]} text={p} /></p>)}
             </details>
           );
         }
         if (b.type === "epigraph") return <blockquote className="book-epigraph" key={i}>{b.text}</blockquote>;
         if (b.type === "sign") return <p className="book-sign" key={i}>{b.text}</p>;
-        return <p className={b.type === "lead" ? "book-lead" : undefined} key={i}>{b.text}</p>;
+        return <p className={b.type === "lead" ? "book-lead" : undefined} key={i}><Runs runs={b.runs} text={b.text} /></p>;
       })}
     </>
   );

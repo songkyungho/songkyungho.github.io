@@ -19,6 +19,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent.parent
 OUT_JSON = ROOT / "app" / "data" / "book.json"
 OUT_IMG = ROOT / "public" / "book" / "img"
+PLACES = ROOT / "scripts" / "book_figure_places.json"
 MAX_W = 1600
 
 P = re.compile(r"<hp:p\b[^>]*>(?:(?!<hp:p\b).)*?</hp:p>", re.S)
@@ -67,6 +68,182 @@ def save_image(z: zipfile.ZipFile, item: str, manifest: dict) -> str:
         im = im.convert("RGBA" if "transparency" in im.info else "RGB")
     im.save(OUT_IMG / name, "WEBP", quality=86, method=6)
     return f"/book/img/{name}", im.width, im.height
+
+
+# ---------- 그림 자리 옮기기 ----------
+def place_figures(section, places):
+    figs = [b for b in section["blocks"] if b["type"] == "figure"]
+    rest = [b for b in section["blocks"] if b["type"] != "figure"]
+    out, left = list(rest), []
+    for f in figs:
+        rule = places.get(f["label"])
+        if not rule:
+            left.append(f); continue
+        key, pre = ("box", rule["afterBox"]) if "afterBox" in rule else ("p", rule["after"])
+        idx = None
+        for i, b in enumerate(out):
+            if key == "box" and b["type"] == "box" and b["title"].startswith(pre):
+                idx = i
+            elif key == "p" and b["type"] in ("p", "lead") and b["text"].startswith(pre):
+                idx = i
+        if idx is None:
+            raise SystemExit(f"그림 자리를 못 찾음: {f['label']} → {pre}")
+        j = idx + 1
+        while j < len(out) and out[j]["type"] == "figure":  # 같은 자리에 앞서 놓은 그림 뒤로
+            j += 1
+        out.insert(j, f)
+    section["blocks"] = out + left
+
+
+# ---------- 내주 → 참고문헌 링크 ----------
+ALIAS = {
+    "EU 집행위": "European Commission", "EU 규정": "European Union", "백악관": "백악관", "G7": "G7",
+    "UK AISI": "UK AI", "일본 AISI": "AI Safety Institute(Japan)", "AISI Japan": "AI Safety Institute(Japan)",
+    "캐나다 정부": "캐나다 혁신", "교황청": "Pope Leo", "The Elders": "Global Nobel", "뉴욕주지사실": "State of New York",
+    "Nobel Prize": "The Nobel Foundation", "SCMP": "South China Morning Post", "ABC17": "ABC17", "정책브리핑": "대한민국 정책브리핑",
+    "Singapore Consensus": "「Singapore Consensus", "red-lines.ai": "「AI 레드라인", "UK Government": "UK Government",
+    "gov.uk": "UK Government", "TechPolicy": "TechPolicy", "Washington Post": "The Washington Post", "젠슨 황": "젠슨 황",
+    "METR": "METR", "유엔 총회 결의 A/RES/79/325": "United Nations General Assembly", "유엔": "Independent International Scientific Panel",
+    "핀란드 대통령실": "핀란드 대통령실", "프랑스 외교부": "프랑스 외교부", "인도 정부 PIB": "인도 정부 PIB",
+    "AI 윤리 레터": "민기", "Fox 8": "Fox 8", "CWA": "Communications Workers", "FBI": "FBI", "국회입법조사처": "국회입법조사처",
+    "Hassabis": "Hassabis", "Amodei": "Amodei", "Coeckelbergh": "Coeckelbergh",
+}
+DATE = re.compile(r"((?:19|20)\d\d)\.\s?(\d{1,2})\.(?:\s?(\d{1,2}))?")
+UNIT = re.compile(r"^(?P<names>.*?)\s*(?P<y>(?:19|20)\d\d)(?:\.(?P<m>\d{1,2})(?:\.(?P<d>\d{1,2}))?)?(?P<l>[a-z])?(?:[·.][\d.·]+)?(?:,.*)?$")
+
+
+# UK AISI 글은 참고문헌에 내주 기호가 적혀 있지 않아 본문의 쓰임으로 짝지었다
+UK_AISI_TAGS = {
+    "How fast is autonomous AI cyber capability advancing": "UK AISI 2026a",
+    "Incident Report: unsanctioned agent behaviour": "UK AISI 2026b",
+    "Our evaluation of Claude Mythos Preview": "UK AISI 2026c",
+    "What can sandboxed AI agents learn": "UK AISI 2026d",
+    "Evaluating whether AI models would sabotage": "UK AISI 2026e",
+    "Ask Don't Tell": "UK AISI 2026f",
+}
+STOPW = set("the and for with from that this into over about https www com org 보도 2024 2025 2026 2027".split())
+
+
+def words(t):
+    return {w.lower() for w in re.findall(r"[A-Za-z]{3,}|[가-힣]{2,}|\d{3,}", t)} - STOPW
+
+
+def bib_keys(items):
+    keys = []
+    for it in items:
+        t = it["text"]
+        tags = re.findall(r"(?:내주|약물)\s*'([^']+)'", t) + re.findall(r"(?:내주|약물) '[^']+', '([^']+)'", t)
+        head = re.split(r"[,(「『]", t, 1)[0].strip()
+        dates = {f"{a}.{int(b)}" + (f".{int(c)}" if c else "") for a, b, c in DATE.findall(t)}
+        dates |= {f"{a}.{int(b)}" for a, b, c in DATE.findall(t)}
+        ym = re.search(r"(?<!\d)((?:19|20)\d\d)(?!\d)", t)
+        fd = DATE.search(t)
+        first = (f"{fd.group(1)}.{int(fd.group(2))}" + (f".{int(fd.group(3))}" if fd.group(3) else "")) if fd else ""
+        tags += [tag for title, tag in UK_AISI_TAGS.items() if title in t]
+        keys.append({"id": it["id"], "tags": tags, "head": head, "full": t, "dates": dates, "first": first, "year": ym.group(1) if ym else "", "words": words(t)})
+    return keys
+
+
+def pick(cand, ctx, name):
+    """후보가 여럿이면 문단 낱말과 겹치는 정도로 고른다. 가리지 못하면 연결하지 않는다."""
+    if len(cand) == 1:
+        return cand[0]["id"]
+    nm = words(name)
+    sc = sorted(((len((k["words"] - nm) & ctx), i, k) for i, k in enumerate(cand)), key=lambda x: (-x[0], x[1]))
+    if sc[0][0] >= 2 and (len(sc) == 1 or sc[0][0] > sc[1][0]):
+        return sc[0][2]["id"]
+    if len({k["first"] for k in cand}) == 1 and cand[0]["first"].count(".") == 2:  # 같은 날 같은 매체의 기사 둘: 앞의 것
+        return cand[0]["id"]
+    return None
+
+
+def match_unit(u, keys, prev=None, ctx=frozenset()):
+    u = u.strip()
+    if prev and re.fullmatch(r"(?:19|20)\d\d[a-z]", u):  # '과학기술정보통신부 2026a; 2026b'의 2026b
+        u = f"{prev} {u}"
+    if re.match(r"^한 \d", u):
+        return next((k["id"] for k in keys if "한국어판" in k["full"]), None)
+    for k in keys:  # 내주 기호가 참고문헌에 그대로 적힌 경우
+        if any(u == tag or u.startswith(tag + ",") for tag in k["tags"]):
+            return k["id"]
+    m = UNIT.match(u)
+    if not m:
+        return None
+    names = [n.strip() for n in m.group("names").split(",") if n.strip()]
+    if not names:
+        return None
+    name = re.sub(r"\s*외$", "", names[0]).split("·")[0].strip()
+    want = ALIAS.get(name, name)
+    y, mo, d = m.group("y"), m.group("m"), m.group("d")
+    cand = [k for k in keys if (k["head"].startswith(want) or k["full"].startswith(want)) and (k["year"] == y or y in k["full"])]
+    if not cand:  # 묶음 항목 안에 이름이 들어 있는 경우(예: '보도: Guardian 2025. 6. 25')
+        nm = re.sub(r"\s*외$", "", names[0]).strip()
+        cand = [k for k in keys if re.search(r"(?<![가-힣A-Za-z])" + re.escape(ALIAS.get(nm, nm)), k["full"]) and y in k["full"]]
+    if not cand:
+        return None
+    if mo:
+        ds = f"{y}.{int(mo)}" + (f".{int(d)}" if d else "")
+        cand = [k for k in cand if k["first"] == ds] or [k for k in cand if ds in k["dates"]] or cand
+    if " 외" in names[0] or "·" in names[0]:  # 공저 표기는 공저 항목을 앞세운다
+        cand = [k for k in cand if "외" in k["head"] or "·" in k["head"]] or cand
+    return pick(cand, ctx, " ".join(names))
+
+
+PAREN = re.compile(r"\(([^()]*(?:\([^()]*\)[^()]*)*)\)")
+
+
+# 자동으로 가리지 못하거나 잘못 가리는 내주. (절, 내주) → 그 절에서 나오는 순서대로 항목 본문의 일부(None이면 연결하지 않음)
+OVERRIDE = {
+    ("1-3", "Google DeepMind 2026"): [None],  # 에르되시 문제 사례: 참고문헌에 항목이 없다
+    ("5-6", "과학기술정보통신부 2026"): ["인공지능 데이터센터 산업 진흥", "공정이용"],
+    ("7-2", "과학기술정보통신부 2026"): [None],
+}
+
+
+def link_citations(text, keys, stats, slug=None, seen=None):
+    """문장을 [{t}, {t, ref}] 조각으로 나눈다. 괄호 안 내주 단위마다 참고문헌 id를 단다."""
+    out, last = [], 0
+    ctx = words(text)
+    for m in PAREN.finditer(text):
+        inner = m.group(1)
+        if not re.search(r"(?:19|20)\d\d|^한 \d", inner):
+            continue
+        units = re.split(r"(;\s*)", inner)
+        pieces, hit, prev = [], False, None
+        for u in units:
+            if re.fullmatch(r";\s*", u):
+                pieces.append({"t": u}); continue
+            ov = OVERRIDE.get((slug, u.strip()))
+            if ov is not None:
+                k_ = (slug, u.strip()); n_ = seen.get(k_, 0); seen[k_] = n_ + 1
+                want_ = ov[min(n_, len(ov) - 1)]
+                ref = next((k["id"] for k in keys if want_ and want_ in k["full"]), None)
+            else:
+                ref = match_unit(u, keys, prev, ctx)
+            mm = re.match(r"^(.*?)\s*(?:19|20)\d\d", u.strip())
+            if mm and mm.group(1):
+                prev = mm.group(1)
+            stats["units"] += 1
+            if ref:
+                hit = True; stats["linked"] += 1
+                pieces.append({"t": u, "ref": ref})
+            else:
+                stats["miss"].append(u.strip())
+                pieces.append({"t": u})
+        if not hit:
+            continue
+        out.append({"t": text[last:m.start()] + "("})
+        out += pieces
+        out.append({"t": ")"})
+        last = m.end()
+    out.append({"t": text[last:]})
+    merged = []
+    for p in out:
+        if merged and "ref" not in p and "ref" not in merged[-1]:
+            merged[-1]["t"] += p["t"]
+        elif p["t"]:
+            merged.append(p)
+    return merged
 
 
 def main(src: str):
@@ -160,7 +337,8 @@ def main(src: str):
             if pp == BIB_HEAD:
                 book["bibliography"].append({"heading": t, "items": []})
             elif pp == BIB and t:
-                book["bibliography"][-1]["items"].append(t)
+                n = sum(len(g["items"]) for g in book["bibliography"]) + 1
+                book["bibliography"][-1]["items"].append({"id": f"ref-{n}", "text": t})
             continue
         if zone == "timeline":
             if pp == CELL:
@@ -207,6 +385,23 @@ def main(src: str):
     for group in book.get("front", []) + book["parts"] + book.get("back", []):
         for ch in group["chapters"]:
             ch["sections"] = [sec for sec in ch["sections"] if sec["blocks"]]
+
+    places = {k: v for k, v in json.loads(PLACES.read_text(encoding="utf-8")).items() if not k.startswith("_")}
+    keys = bib_keys([it for g in book["bibliography"] for it in g["items"]])
+    stats = {"units": 0, "linked": 0, "miss": []}
+    for group in book.get("front", []) + book["parts"] + book.get("back", []):
+        for ch in group["chapters"]:
+            for sec in ch["sections"]:
+                place_figures(sec, places)
+                seen = {}
+                for b in sec["blocks"]:
+                    if b["type"] in ("p", "lead"):
+                        b["runs"] = link_citations(b["text"], keys, stats, sec["slug"], seen)
+                    elif b["type"] == "box":
+                        b["runs"] = [link_citations(p, keys, stats, sec["slug"], seen) for p in b["paragraphs"]]
+    print(f"내주 {stats['units']}개 가운데 {stats['linked']}개 연결")
+    if stats["miss"]:
+        print("연결 못 한 내주:", "; ".join(sorted(set(stats["miss"]))))
 
     # 절마다 요지 한 줄(나중에 저자가 쓴다). 지금은 비워 둔다.
     for group in book.get("front", []) + book["parts"] + book.get("back", []):

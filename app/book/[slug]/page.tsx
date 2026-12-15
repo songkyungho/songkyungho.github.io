@@ -53,7 +53,7 @@ export default async function BookSection({ params }: { params: Promise<Params> 
         {book.bibliography.map((g) => (
           <section className="book-bib" key={g.heading}>
             <h2>{g.heading}</h2>
-            <ul>{g.items.map((it, i) => <li key={i}><Linked text={it} /></li>)}</ul>
+            <ul>{g.items.map((it) => <li key={it.id} id={it.id}><Linked text={it.text} /></li>)}</ul>
           </section>
         ))}
       </Shell>
