@@ -79,6 +79,23 @@ test("redirects every old /translations/<slug> address to the translation site",
   assert.doesNotMatch(writing, /href="\/translations\//, "writing page no longer lists translations");
 });
 
+test("lists writing newest first by date, not by the order in the data file", async () => {
+  // 토론문을 새로 더하면 JSON 맨 앞에 붙어 '전체' 탭 위쪽을 차지하던 일이 있었다. 목록은 날짜로 정렬한다.
+  const archive = JSON.parse(
+    await readFile(new URL("../app/data/writing-archive.json", import.meta.url), "utf8"),
+  );
+  const key = (item) => Number(item.year ?? 0) * 10000 + Number(item.month ?? 0) * 100 + Number(item.day ?? 0);
+  const expected = archive
+    .filter((item) => item.section !== "보도")
+    .map((item, index) => ({ item, index }))
+    .sort((a, b) => key(b.item) - key(a.item) || a.index - b.index)
+    .map(({ item }) => escapeHtml(item.title));
+  const html = await render("/writing");
+  const list = html.match(/<div class="writing-list archive-writing-list">([\s\S]*?)<\/section>/)?.[1] ?? "";
+  const titles = [...list.matchAll(/<h3>([\s\S]*?)<\/h3>/g)].map((match) => match[1]);
+  assert.deepEqual(titles, expected);
+});
+
 test("exports every writing archive entry as a flat .html page", async () => {
   const archive = JSON.parse(
     await readFile(new URL("../app/data/writing-archive.json", import.meta.url), "utf8"),
