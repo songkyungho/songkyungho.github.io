@@ -35,7 +35,7 @@
 .book-notes ol { margin: 0; padding-left: 1.4em; list-style: decimal; color: var(--muted); font-size: .78rem; line-height: 1.85; }
 
 /* 읽기 화면 */
-.book-reader { display: grid; grid-template-columns: 340px minmax(0, 1fr); max-width: 1240px; margin: 0 auto; }
+.book-reader { display: grid; grid-template-columns: 340px minmax(0, 1fr); max-width: 1120px; margin: 0 auto; }  /* 위 메뉴(.masthead)의 선과 폭을 맞춘다 */
 .book-rail { position: sticky; top: 0; align-self: start; height: 100vh; overflow-y: auto; padding: 28px 18px 60px 24px; border-right: 1px solid var(--line); background: var(--soft); }
 .book-toc { font-size: .8rem; line-height: 1.5; }
 .book-toc ul { margin: 0; padding: 0; list-style: none; }
