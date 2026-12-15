@@ -194,8 +194,15 @@ PAREN = re.compile(r"\(([^()]*(?:\([^()]*\)[^()]*)*)\)")
 
 # 자동으로 가리지 못하거나 잘못 가리는 내주. (절, 내주) → 그 절에서 나오는 순서대로 항목 본문의 일부(None이면 연결하지 않음)
 OVERRIDE = {
-    ("5-6", "과학기술정보통신부 2026"): ["인공지능 데이터센터 산업 진흥", "공정이용"],
-    ("7-2", "과학기술정보통신부 2026"): [None],
+}
+
+
+# 묶음 항목('CNN(2026. 3. 9·3. 26), CNBC(2026. 4. 8): …')처럼 이름·날짜로 가릴 수 없는 내주
+GLOBAL = {
+    "CNN 2026.3.26": "공급망 위험' 소송", "CNBC 2026.4.8": "공급망 위험' 소송",
+    "US News 2026.3.28": "중간선거 AI 딥페이크", "유엔 2026, GA/12751": "GA/12751",
+    "The Register 2026.7.16": "OpenAI admits GPT-5.6", "과학기술정보통신부 2026.5.7": "데이터센터 산업 진흥",
+    "OpenAI 2026.9": "Navier–Stokes",
 }
 
 
@@ -213,7 +220,9 @@ def link_citations(text, keys, stats, slug=None, seen=None):
             if re.fullmatch(r";\s*", u):
                 pieces.append({"t": u}); continue
             ov = OVERRIDE.get((slug, u.strip()))
-            if ov is not None:
+            if u.strip() in GLOBAL:
+                ref = next(k["id"] for k in keys if GLOBAL[u.strip()] in k["full"])
+            elif ov is not None:
                 k_ = (slug, u.strip()); n_ = seen.get(k_, 0); seen[k_] = n_ + 1
                 want_ = ov[min(n_, len(ov) - 1)]
                 ref = next((k["id"] for k in keys if want_ and want_ in k["full"]), None)
