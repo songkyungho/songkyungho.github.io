@@ -48,4 +48,5 @@ export function chapterHeading(chapter: Chapter) {
   return chapter.label === chapter.title ? chapter.label : `${chapter.label} ${chapter.title}`;
 }
 
-export const BOOK_PATH = "/book";
+export const BOOK_PATH = "/book/ai-safety";
+export const BOOK_COVER = "/book/ai-safety-cover.webp";

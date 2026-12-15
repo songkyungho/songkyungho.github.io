@@ -2,7 +2,24 @@
 
 /* 표지 페이지 */
 .book-home { max-width: 1050px; margin: 0 auto; padding: 0 24px 100px; }
-.book-cover { padding: 84px 0 64px; border-bottom: 2px solid var(--ink); }
+.book-cover { display: grid; grid-template-columns: 220px 1fr; gap: 48px; align-items: end; padding: 40px 0 64px; border-bottom: 2px solid var(--ink); }
+.book-cover-img { display: block; width: 100%; height: auto; box-shadow: var(--shadow-img); }
+.book-back { margin: 28px 0 0; font-size: .74rem; }
+.book-back a, .book-toc-shelf { color: var(--muted); }
+.book-back a:hover, .book-toc-shelf:hover { color: var(--accent); }
+.book-toc-shelf { display: block; margin: 0 0 10px; font-size: .7rem; }
+
+/* 책 목록 */
+.book-shelf { max-width: 1050px; margin: 0 auto; padding: 56px 24px 100px; }
+.book-shelf-head h1 { margin: 6px 0 36px; font-size: 1.8rem; letter-spacing: -.04em; }
+.book-shelf-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 44px 36px; margin: 0; padding: 0; list-style: none; }
+.book-shelf-list a { display: flex; flex-direction: column; gap: 4px; }
+.book-shelf-list img { display: block; width: 100%; height: auto; margin-bottom: 14px; box-shadow: var(--shadow-img); transition: transform .3s cubic-bezier(.2,.7,.2,1); }
+.book-shelf-list a:hover img { transform: translateY(-4px); }
+.book-shelf-meta { color: var(--accent); font-size: .66rem; }
+.book-shelf-list strong { font-size: 1.05rem; letter-spacing: -.03em; }
+.book-shelf-sub { font-size: .8rem; font-weight: 560; }
+.book-shelf-desc { margin-top: 6px; color: var(--muted); font-size: .72rem; line-height: 1.6; }
 .book-kicker { margin: 0 0 18px; color: var(--muted); font-size: .86rem; letter-spacing: -.01em; }
 .book-cover h1 { margin: 0; font-size: clamp(2.8rem, 9vw, 4.6rem); font-weight: 760; line-height: 1.02; letter-spacing: -.06em; }
 .book-subtitle { margin: 14px 0 0; font-size: clamp(1.05rem, 3vw, 1.35rem); font-weight: 560; letter-spacing: -.03em; }
@@ -108,9 +125,10 @@
   .book-toc-mobile { display: block; margin-bottom: 26px; border: 1px solid var(--line); border-radius: 12px; background: var(--soft); }
   .book-toc-mobile summary { cursor: pointer; padding: 12px 16px; font-size: .84rem; font-weight: 680; }
   .book-toc-mobile .book-toc { padding: 0 10px 12px; max-height: 70vh; overflow-y: auto; }
-  .book-toc-mobile .book-toc-title { display: none; }
+  .book-toc-mobile .book-toc-title, .book-toc-mobile .book-toc-shelf { display: none; }
   .book-about { grid-template-columns: 1fr; gap: 28px; }
-  .book-cover { padding: 52px 0 44px; }
+  .book-cover { grid-template-columns: 1fr; gap: 28px; padding: 28px 0 44px; }
+  .book-cover-img { width: 150px; }
   .book-body p { font-size: 1.02rem; line-height: 1.95; }
   .book-pager { grid-template-columns: 1fr; }
   .book-pager .next { text-align: left; }

@@ -4,6 +4,7 @@ import { BOOK_PATH, chapterHeading, groups } from "./book";
 export function BookToc({ current }: { current?: string }) {
   return (
     <nav className="book-toc" aria-label="차례">
+      <a className="book-toc-shelf" href="/book">← 책 목록</a>
       <a className="book-toc-title" href={BOOK_PATH}>AI 안전</a>
       {groups.map((group, gi) => (
         <div className="book-toc-group" key={gi}>

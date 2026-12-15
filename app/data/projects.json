@@ -70,7 +70,7 @@
       "outlet": "교양서 · 2026",
       "description": "『국제 AI 안전 보고서』를 따라 읽으며 AI 안전을 이해하는 데 필요한 최소한의 지식을 정리했습니다.",
       "image": "/images/projects/ai-safety-book.webp",
-      "url": "/book"
+      "url": "/book/ai-safety"
     },
     {
       "title": "Korea AI Basic Act Explorer",
