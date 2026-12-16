@@ -49,6 +49,7 @@ test("renders the AI safety site banners from projects.json", async () => {
   const projects = JSON.parse(
     await readFile(new URL("../app/data/projects.json", import.meta.url), "utf8"),
   );
+  const sites = JSON.parse(await readFile(new URL("../app/data/sites.json", import.meta.url), "utf8"));
   const html = await render();
 
   assert.match(html, /<ul class="project-links">/);
@@ -56,6 +57,11 @@ test("renders the AI safety site banners from projects.json", async () => {
     assert.match(html, new RegExp(escapeRegExp(escapeHtml(link.title))), `banner title: ${link.title}`);
     assert.match(html, new RegExp(escapeRegExp(escapeHtml(link.description))), `banner description: ${link.title}`);
     assert.match(html, new RegExp(`href="${escapeRegExp(escapeHtml(link.url))}"`), `banner url: ${link.title}`);
+    // 배너 섬네일은 프로젝트 페이지(sites.json)의 같은 사이트 이미지를 쓴다.
+    await readFile(new URL(`../public${link.image}`, import.meta.url));
+    assert.match(html, new RegExp(`src="${escapeRegExp(link.image)}"`), `banner image: ${link.title}`);
+    const site = sites.find((item) => item.url === link.url);
+    assert.equal(site?.image, link.image, `same thumbnail as /projects: ${link.title}`);
   }
 
   // 여섯 배너를 같은 크기로 한 줄에 셋씩 둔다.
@@ -122,8 +128,14 @@ test("lists every site from sites.json on /projects and links it from the menu",
   }
   // 비공개 상황실(작업실)은 싣지 않는다.
   assert.doesNotMatch(html, /상황실|127\.0\.0\.1|localhost/);
-  // 운영 중 묶음이 종료 묶음보다 앞에 온다.
-  assert.ok(html.indexOf("<h2>운영 중</h2>") < html.indexOf("<h2>종료</h2>"));
+  // 운영 중 묶음이 종료 묶음보다 앞에 온다. 종료된 사이트가 없으면 종료 묶음을 두지 않는다.
+  if (sites.some((site) => site.status === "종료")) {
+    assert.ok(html.indexOf("<h2>운영 중</h2>") < html.indexOf("<h2>종료</h2>"));
+  } else {
+    assert.doesNotMatch(html, /<h2>종료<\/h2>/);
+  }
+  // KILLER CODE는 프로젝트 페이지에서 뺐다(미디어 페이지에는 남긴다).
+  assert.doesNotMatch(html, /KILLER CODE/);
   const home = await render();
   assert.match(home, /<a href="\/projects">프로젝트<\/a>/);
 });

@@ -7,7 +7,8 @@
       "colors": [
         "#474284",
         "#565193"
-      ]
+      ],
+      "image": "/images/sites/digest.webp"
     },
     {
       "title": "AI 안전 라이브러리",
@@ -16,7 +17,8 @@
       "colors": [
         "#3a5270",
         "#4a6584"
-      ]
+      ],
+      "image": "/images/sites/library.webp"
     },
     {
       "title": "AI 안전 연구",
@@ -25,7 +27,8 @@
       "colors": [
         "#5a3550",
         "#6c4562"
-      ]
+      ],
+      "image": "/images/sites/research.webp"
     },
     {
       "title": "AI 안전 용어집",
@@ -34,7 +37,8 @@
       "colors": [
         "#2f5951",
         "#3e6f64"
-      ]
+      ],
+      "image": "/images/sites/glossary.webp"
     },
     {
       "title": "AI 안전 알림판",
@@ -43,7 +47,8 @@
       "colors": [
         "#5e4a2a",
         "#73603a"
-      ]
+      ],
+      "image": "/images/sites/board.webp"
     },
     {
       "title": "AI 안전 영상 아카이브",
@@ -52,7 +57,8 @@
       "colors": [
         "#6a3030",
         "#7e3f3c"
-      ]
+      ],
+      "image": "/images/sites/videos.webp"
     },
     {
       "title": "AI 안전 번역",
@@ -61,7 +67,8 @@
       "colors": [
         "#2f4f6b",
         "#3f627f"
-      ]
+      ],
+      "image": "/images/sites/translations.webp"
     }
   ],
   "cards": [

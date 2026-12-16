@@ -71,13 +71,5 @@
     "status": "운영 중",
     "url": "https://aibasicact.kr/",
     "image": "/images/sites/basicact.webp"
-  },
-  {
-    "name": "KILLER CODE",
-    "description": "친구들과 함께 운영한 칼럼·팟캐스트 미디어 사이트로, 발행인을 맡았습니다.",
-    "since": 2013,
-    "status": "종료",
-    "url": "https://www.facebook.com/killercodeKR/",
-    "image": "/images/sites/killercode.webp"
   }
 ]
