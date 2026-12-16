@@ -500,7 +500,7 @@ footer p { margin: 4px 0 0; color: var(--muted); font-size: .66rem; }
   .project-links li { grid-column: auto; }
   /* 좁은 화면: 섬네일을 왼쪽에, 글자를 오른쪽에 두어 배너 일곱 개가 길게 늘어지지 않게 한다 */
   .project-links a { display: grid; grid-template-columns: 44% minmax(0, 1fr); grid-template-rows: 1fr 1fr; padding: 0; }
-  .project-links img { grid-row: 1 / 3; height: 100%; }
+  .project-links img { grid-row: 1 / 3; height: 100%; object-position: left center; }
   .project-links strong { grid-column: 2; align-self: end; padding: 0 14px; }
   .project-links a > span { grid-column: 2; align-self: start; padding: 0 14px; }
   .source-note, footer { align-items: flex-start; flex-direction: column; }

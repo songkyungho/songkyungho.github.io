@@ -64,9 +64,20 @@ test("renders the AI safety site banners from projects.json", async () => {
     assert.equal(site?.image, link.image, `same thumbnail as /projects: ${link.title}`);
   }
 
-  // 여섯 배너를 같은 크기로 한 줄에 셋씩 둔다.
+  // 프로젝트 페이지의 운영 중 사이트를 모두 배너로 두고, 같은 크기로 한 줄에 셋씩 둔다.
   const list = html.match(/<ul class="project-links">([\s\S]*?)<\/ul>/)?.[1] ?? "";
   assert.equal((list.match(/<li>/g) ?? []).length, projects.links.length);
+  for (const site of sites.filter((item) => item.status === "운영 중")) {
+    assert.ok(projects.links.some((link) => link.url === site.url), `banner for site: ${site.name}`);
+  }
+
+  // FEATURED: 책 웹판과 프로젝트 카드 뒤에 최신 연구·보고서 한 칸. 배너에 있는 사이트는 다시 싣지 않는다.
+  const featured = html.match(/FEATURED<\/p>([\s\S]*?)<\/section>/)?.[1] ?? "";
+  assert.equal((featured.match(/class="video-card featured-card"/g) ?? []).length, projects.cards.length + 1);
+  assert.match(featured, /최신 (논문|컨퍼런스 페이퍼|보고서)/);
+  for (const link of projects.links) {
+    assert.doesNotMatch(featured, new RegExp(`href="${escapeRegExp(escapeHtml(link.url))}"`), `not featured twice: ${link.title}`);
+  }
 });
 
 test("redirects every old /translations/<slug> address to the translation site", async () => {

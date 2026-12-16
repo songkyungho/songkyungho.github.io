@@ -69,6 +69,26 @@
         "#3f627f"
       ],
       "image": "/images/sites/translations.webp"
+    },
+    {
+      "title": "AI 시대, 민주주의의 위험 · 온라인 부록",
+      "description": "보고서 「AI 시대, 민주주의의 위험」의 온라인 부록입니다. 안내받은 비밀번호로 열람합니다.",
+      "url": "https://songkyungho.github.io/democracy_risk_appendix/",
+      "colors": [
+        "#434280",
+        "#535290"
+      ],
+      "image": "/images/sites/appendix.webp"
+    },
+    {
+      "title": "Korea AI Basic Act Explorer",
+      "description": "AI 기본법과 EU AI Act를 조문 단위로 잇습니다. (K-AISI x Future of Life Institute)",
+      "url": "https://aibasicact.kr/",
+      "colors": [
+        "#1f2024",
+        "#303238"
+      ],
+      "image": "/images/sites/basicact.webp"
     }
   ],
   "cards": [
@@ -78,13 +98,6 @@
       "description": "『국제 AI 안전 보고서』를 따라 읽으며 AI 안전을 이해하는 데 필요한 최소한의 지식을 정리했습니다.",
       "image": "/images/projects/ai-safety-book.webp",
       "url": "/book/ai-safety"
-    },
-    {
-      "title": "Korea AI Basic Act Explorer",
-      "outlet": "K-AISI x Future of Life Institute",
-      "description": "AI 기본법과 EU AI Act를 조문 단위로 잇습니다.",
-      "image": "/images/projects/korea-ai-basic-act.webp",
-      "url": "https://aibasicact.kr/"
     },
     {
       "title": "ROK-FORTRESS 벤치마크",
