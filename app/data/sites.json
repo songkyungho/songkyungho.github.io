@@ -49,6 +49,13 @@
     "url": "https://songkyungho.github.io/ai-safety-translations/"
   },
   {
+    "name": "AI 시대, 민주주의의 위험 · 온라인 부록",
+    "description": "보고서 「AI 시대, 민주주의의 위험」의 온라인 부록입니다. 안내받은 비밀번호로 열람합니다.",
+    "since": 2026,
+    "status": "운영 중",
+    "url": "https://songkyungho.github.io/democracy_risk_appendix/"
+  },
+  {
     "name": "Korea AI Basic Act Explorer",
     "description": "AI 기본법과 EU AI Act를 조문 단위로 잇습니다.",
     "with": "K-AISI x Future of Life Institute",
