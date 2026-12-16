@@ -116,6 +116,9 @@ test("lists every site from sites.json on /projects and links it from the menu",
     assert.match(html, new RegExp(escapeRegExp(escapeHtml(site.name))), `name: ${site.name}`);
     assert.match(html, new RegExp(escapeRegExp(escapeHtml(site.description))), `description: ${site.name}`);
     assert.match(html, new RegExp(`href="${escapeRegExp(escapeHtml(site.url))}"`), `url: ${site.name}`);
+    // 섬네일: public/ 아래 파일이 있고 카드에 걸려 있다.
+    await readFile(new URL(`../public${site.image}`, import.meta.url));
+    assert.match(html, new RegExp(`src="${escapeRegExp(site.image)}"`), `image: ${site.name}`);
   }
   // 비공개 상황실(작업실)은 싣지 않는다.
   assert.doesNotMatch(html, /상황실|127\.0\.0\.1|localhost/);

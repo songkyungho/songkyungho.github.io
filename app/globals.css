@@ -288,6 +288,7 @@ a.source-title:hover { text-decoration: underline; text-underline-offset: 3px; }
 .video-card { padding-bottom: 16px; border-bottom: 1px solid var(--line); overflow: hidden; }
 .video-card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; filter: saturate(.78); transition: transform .4s cubic-bezier(.2,.7,.2,1); }
 .video-card:hover img { transform: scale(1.02); }
+.site-grid .video-card img { filter: none; }
 .placeholder-thumb { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 16 / 9; background: var(--line); color: var(--muted); font-size: .72rem; }
 .video-card > span, .video-meta span { color: var(--accent); font-size: .66rem; }
 .video-card > span { display: block; margin-top: 12px; }

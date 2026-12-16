@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/projects" },
 };
 
-type Site = { name: string; description: string; with?: string; since: number; status: string; url: string };
+type Site = { name: string; description: string; with?: string; since: number; status: string; url: string; image: string };
 
 // 운영 중인 것을 먼저, 같은 묶음 안에서는 시작 연도가 늦은 것부터. 같은 해는 데이터 순서대로.
 const groups = ["운영 중", "종료"].map((status) => ({
@@ -27,15 +27,17 @@ export default function ProjectsPage() {
       {groups.filter((group) => group.items.length > 0).map((group) => (
         <section className="about-section" key={group.status}>
           <div className="about-section-title"><p className="eyebrow">{group.status === "운영 중" ? "ACTIVE" : "ARCHIVED"}</p><h2>{group.status}</h2></div>
-          <div className="timeline site-list">
+          <div className="video-grid site-grid">
             {group.items.map((site) => (
-              <div className="timeline-row" key={site.url}>
-                <time>{site.since}년 시작</time>
-                <div>
-                  <strong><a href={site.url} target="_blank" rel="noopener noreferrer">{site.name}</a></strong>
-                  <p>{site.description}{site.with ? ` (${site.with})` : ""}</p>
+              <a className="video-card" href={site.url} target="_blank" rel="noopener noreferrer" key={site.url}>
+                <img src={site.image} alt="" width={960} height={536} loading="lazy" />
+                <div className="video-meta">
+                  <span>{site.status}</span>
+                  <time>{site.since}년 시작</time>
                 </div>
-              </div>
+                <h3>{site.name}</h3>
+                <p>{site.description}{site.with ? ` (${site.with})` : ""}</p>
+              </a>
             ))}
           </div>
         </section>

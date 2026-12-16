@@ -4,56 +4,64 @@
     "description": "AI 안전·거버넌스 동향을 매일 모아 정리합니다.",
     "since": 2026,
     "status": "운영 중",
-    "url": "https://songkyungho.github.io/ai-safety-digest/"
+    "url": "https://songkyungho.github.io/ai-safety-digest/",
+    "image": "/images/sites/digest.webp"
   },
   {
     "name": "AI 안전 라이브러리",
     "description": "세계 각국의 AI 법·가이드라인·정책 문서를 모았습니다.",
     "since": 2026,
     "status": "운영 중",
-    "url": "https://songkyungho.github.io/ai-safety-library/"
+    "url": "https://songkyungho.github.io/ai-safety-library/",
+    "image": "/images/sites/library.webp"
   },
   {
     "name": "AI 안전 연구",
     "description": "AI 안전 논문·벤치마크·연구 해설을 주제별로 정리합니다.",
     "since": 2026,
     "status": "운영 중",
-    "url": "https://songkyungho.github.io/ai-safety-research/"
+    "url": "https://songkyungho.github.io/ai-safety-research/",
+    "image": "/images/sites/research.webp"
   },
   {
     "name": "AI 안전 용어집",
     "description": "AI 안전 관점으로 풀어 쓴 핵심 용어를 모았습니다.",
     "since": 2026,
     "status": "운영 중",
-    "url": "https://songkyungho.github.io/ai-safety-glossary/"
+    "url": "https://songkyungho.github.io/ai-safety-glossary/",
+    "image": "/images/sites/glossary.webp"
   },
   {
     "name": "AI 안전 알림판",
     "description": "AI 안전 관련 행사·학회·교육·채용·펀딩·공고를 모았습니다.",
     "since": 2026,
     "status": "운영 중",
-    "url": "https://songkyungho.github.io/ai-safety-board/"
+    "url": "https://songkyungho.github.io/ai-safety-board/",
+    "image": "/images/sites/board.webp"
   },
   {
     "name": "AI 안전 영상 아카이브",
     "description": "AI 안전을 다룬 유튜브 영상을 골라 봅니다.",
     "since": 2026,
     "status": "운영 중",
-    "url": "https://songkyungho.github.io/ai-safety-videos/"
+    "url": "https://songkyungho.github.io/ai-safety-videos/",
+    "image": "/images/sites/videos.webp"
   },
   {
     "name": "AI 안전 번역",
     "description": "AI 안전·거버넌스 주요 문서를 한국어로 옮겼습니다.",
     "since": 2026,
     "status": "운영 중",
-    "url": "https://songkyungho.github.io/ai-safety-translations/"
+    "url": "https://songkyungho.github.io/ai-safety-translations/",
+    "image": "/images/sites/translations.webp"
   },
   {
     "name": "AI 시대, 민주주의의 위험 · 온라인 부록",
     "description": "보고서 「AI 시대, 민주주의의 위험」의 온라인 부록입니다. 안내받은 비밀번호로 열람합니다.",
     "since": 2026,
     "status": "운영 중",
-    "url": "https://songkyungho.github.io/democracy_risk_appendix/"
+    "url": "https://songkyungho.github.io/democracy_risk_appendix/",
+    "image": "/images/sites/appendix.webp"
   },
   {
     "name": "Korea AI Basic Act Explorer",
@@ -61,13 +69,15 @@
     "with": "K-AISI x Future of Life Institute",
     "since": 2026,
     "status": "운영 중",
-    "url": "https://aibasicact.kr/"
+    "url": "https://aibasicact.kr/",
+    "image": "/images/sites/basicact.webp"
   },
   {
     "name": "KILLER CODE",
     "description": "친구들과 함께 운영한 칼럼·팟캐스트 미디어 사이트로, 발행인을 맡았습니다.",
     "since": 2013,
     "status": "종료",
-    "url": "https://www.facebook.com/killercodeKR/"
+    "url": "https://www.facebook.com/killercodeKR/",
+    "image": "/images/sites/killercode.webp"
   }
 ]
