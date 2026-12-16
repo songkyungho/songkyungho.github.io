@@ -71,9 +71,16 @@ test("renders the AI safety site banners from projects.json", async () => {
     assert.ok(projects.links.some((link) => link.url === site.url), `banner for site: ${site.name}`);
   }
 
-  // FEATURED: 책 웹판과 프로젝트 카드 뒤에 최신 연구·보고서 한 칸. 배너에 있는 사이트는 다시 싣지 않는다.
+  // FEATURED 여섯 칸: 책 웹판과 프로젝트 카드, 최신 연구·보고서 한 칸, 골라 둔 연구(featuredResearch). 배너에 있는 사이트는 다시 싣지 않는다.
   const featured = html.match(/FEATURED<\/p>([\s\S]*?)<\/section>/)?.[1] ?? "";
-  assert.equal((featured.match(/class="video-card featured-card"/g) ?? []).length, projects.cards.length + 1);
+  assert.equal((featured.match(/class="video-card featured-card"/g) ?? []).length, 6);
+  assert.equal(projects.cards.length + 1 + projects.featuredResearch.length, 6);
+  const research = JSON.parse(await readFile(new URL("../app/data/research-archive.json", import.meta.url), "utf8"));
+  for (const { slug } of projects.featuredResearch) {
+    const item = research.find((entry) => entry.slug === slug);
+    assert.ok(item, `featuredResearch slug: ${slug}`);
+    assert.match(featured, new RegExp(escapeRegExp(escapeHtml(item.title))), `featured research: ${slug}`);
+  }
   assert.match(featured, /최신 (논문|컨퍼런스 페이퍼|보고서)/);
   for (const link of projects.links) {
     assert.doesNotMatch(featured, new RegExp(`href="${escapeRegExp(escapeHtml(link.url))}"`), `not featured twice: ${link.title}`);

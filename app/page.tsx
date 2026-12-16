@@ -93,23 +93,34 @@ const latest: LatestCard[] = [
   .sort((a, b) => b.key - a.key)
   .slice(0, 3);
 
-// 피쳐드: 책 웹판을 맨 앞에, 그 뒤로 프로젝트 카드, 마지막 칸은 카드에 이미 없는 가장 최근 연구·보고서
-const cardUrls = new Set(projects.cards.map((card) => card.url));
+// 피쳐드 여섯 칸: 첫 줄은 책 웹판·프로젝트 카드·가장 최근 연구, 둘째 줄은 projects.json의 featuredResearch(연구 목록 slug)로 고른 연구
+type ResearchItem = (typeof research)[number];
+function researchCard(item: ResearchItem, label: string, imagePosition?: string) {
+  return {
+    imagePosition,
+    title: item.title ?? "",
+    outlet: `${label} · ${formatDate(item.year, item.month, null)}`,
+    description: [(item.authors ?? []).join(", "), item.org].filter(Boolean).join(" · "),
+    image: item.image as string,
+    url: item.url as string,
+  };
+}
+// imagePosition: 표지 위쪽이 아니라 다른 곳에 제목이 있는 세로 표지는 보여 줄 위치를 정한다(기본은 위쪽).
+const pickedResearch = projects.featuredResearch.map((pick: { slug: string; imagePosition?: string }) => {
+  const item = research.find((entry) => entry.slug === pick.slug);
+  if (!item || !item.image || !item.url) throw new Error(`featuredResearch: ${pick.slug} 항목이 없거나 이미지·주소가 없다`);
+  return { item, imagePosition: pick.imagePosition };
+});
+const cardUrls = new Set([...projects.cards.map((card) => card.url), ...pickedResearch.map(({ item }) => item.url)]);
 const latestResearch = [...research]
   .filter((item) => ["논문", "컨퍼런스 페이퍼", "보고서"].includes(item.kind) && item.image && item.url && !cardUrls.has(item.url))
   .sort((a, b) => dateKey(b.year, b.month, b.day) - dateKey(a.year, a.month, a.day))[0];
 
-const featuredCards = [
+type FeaturedCard = { title: string; outlet: string; description: string; image: string; url: string; imagePosition?: string };
+const featuredCards: FeaturedCard[] = [
   ...projects.cards,
-  ...(latestResearch
-    ? [{
-        title: latestResearch.title ?? "",
-        outlet: `최신 ${latestResearch.kind} · ${formatDate(latestResearch.year, latestResearch.month, null)}`,
-        description: latestResearch.org ?? "",
-        image: latestResearch.image as string,
-        url: latestResearch.url as string,
-      }]
-    : []),
+  ...(latestResearch ? [researchCard(latestResearch, `최신 ${latestResearch.kind}`)] : []),
+  ...pickedResearch.map(({ item, imagePosition }) => researchCard(item, item.series ?? item.kind, imagePosition)),
 ];
 
 export default function Home() {
@@ -142,7 +153,7 @@ export default function Home() {
           <div className="video-grid">
             {featuredCards.map((item) => (
               <a className="video-card featured-card" href={item.url} key={item.title} {...(item.url.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
-                <img src={item.image} alt="" />
+                <img src={item.image} alt="" style={item.imagePosition ? { objectPosition: item.imagePosition } : undefined} />
                 <span>{item.outlet}</span>
                 <h3>{item.title}</h3>
                 <p>{item.description}</p>

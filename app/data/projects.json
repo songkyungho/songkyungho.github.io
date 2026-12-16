@@ -106,5 +106,17 @@
       "image": "/images/projects/rok-fortress.png",
       "url": "https://arxiv.org/abs/2605.14152"
     }
+  ],
+  "featuredResearch": [
+    {
+      "slug": "2026-001"
+    },
+    {
+      "slug": "2026-002"
+    },
+    {
+      "slug": "2026-intl-report",
+      "imagePosition": "center"
+    }
   ]
 }
