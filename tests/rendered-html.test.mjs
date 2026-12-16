@@ -105,3 +105,22 @@ test("exports every writing archive entry as a flat .html page", async () => {
     assert.match(html, new RegExp(`<h1>${escapeRegExp(escapeHtml(item.title))}</h1>`), `archive page: ${item.slug}`);
   }
 });
+
+test("lists every site from sites.json on /projects and links it from the menu", async () => {
+  const sites = JSON.parse(await readFile(new URL("../app/data/sites.json", import.meta.url), "utf8"));
+  const html = await render("/projects");
+  assert.match(html, /<title>프로젝트 \| 송경호<\/title>/);
+  for (const site of sites) {
+    assert.ok(["운영 중", "종료"].includes(site.status), `status: ${site.name}`);
+    assert.ok(Number.isInteger(site.since) && site.since >= 2000, `since: ${site.name}`);
+    assert.match(html, new RegExp(escapeRegExp(escapeHtml(site.name))), `name: ${site.name}`);
+    assert.match(html, new RegExp(escapeRegExp(escapeHtml(site.description))), `description: ${site.name}`);
+    assert.match(html, new RegExp(`href="${escapeRegExp(escapeHtml(site.url))}"`), `url: ${site.name}`);
+  }
+  // 비공개 상황실(작업실)은 싣지 않는다.
+  assert.doesNotMatch(html, /상황실|127\.0\.0\.1|localhost/);
+  // 운영 중 묶음이 종료 묶음보다 앞에 온다.
+  assert.ok(html.indexOf("<h2>운영 중</h2>") < html.indexOf("<h2>종료</h2>"));
+  const home = await render();
+  assert.match(home, /<a href="\/projects">프로젝트<\/a>/);
+});

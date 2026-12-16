@@ -1,0 +1,66 @@
+[
+  {
+    "name": "AI 안전 다이제스트",
+    "description": "AI 안전·거버넌스 동향을 매일 모아 정리합니다.",
+    "since": 2026,
+    "status": "운영 중",
+    "url": "https://songkyungho.github.io/ai-safety-digest/"
+  },
+  {
+    "name": "AI 안전 라이브러리",
+    "description": "세계 각국의 AI 법·가이드라인·정책 문서를 모았습니다.",
+    "since": 2026,
+    "status": "운영 중",
+    "url": "https://songkyungho.github.io/ai-safety-library/"
+  },
+  {
+    "name": "AI 안전 연구",
+    "description": "AI 안전 논문·벤치마크·연구 해설을 주제별로 정리합니다.",
+    "since": 2026,
+    "status": "운영 중",
+    "url": "https://songkyungho.github.io/ai-safety-research/"
+  },
+  {
+    "name": "AI 안전 용어집",
+    "description": "AI 안전 관점으로 풀어 쓴 핵심 용어를 모았습니다.",
+    "since": 2026,
+    "status": "운영 중",
+    "url": "https://songkyungho.github.io/ai-safety-glossary/"
+  },
+  {
+    "name": "AI 안전 알림판",
+    "description": "AI 안전 관련 행사·학회·교육·채용·펀딩·공고를 모았습니다.",
+    "since": 2026,
+    "status": "운영 중",
+    "url": "https://songkyungho.github.io/ai-safety-board/"
+  },
+  {
+    "name": "AI 안전 영상 아카이브",
+    "description": "AI 안전을 다룬 유튜브 영상을 골라 봅니다.",
+    "since": 2026,
+    "status": "운영 중",
+    "url": "https://songkyungho.github.io/ai-safety-videos/"
+  },
+  {
+    "name": "AI 안전 번역",
+    "description": "AI 안전·거버넌스 주요 문서를 한국어로 옮겼습니다.",
+    "since": 2026,
+    "status": "운영 중",
+    "url": "https://songkyungho.github.io/ai-safety-translations/"
+  },
+  {
+    "name": "Korea AI Basic Act Explorer",
+    "description": "AI 기본법과 EU AI Act를 조문 단위로 잇습니다.",
+    "with": "K-AISI x Future of Life Institute",
+    "since": 2026,
+    "status": "운영 중",
+    "url": "https://aibasicact.kr/"
+  },
+  {
+    "name": "KILLER CODE",
+    "description": "친구들과 함께 운영한 칼럼·팟캐스트 미디어 사이트로, 발행인을 맡았습니다.",
+    "since": 2013,
+    "status": "종료",
+    "url": "https://www.facebook.com/killercodeKR/"
+  }
+]
