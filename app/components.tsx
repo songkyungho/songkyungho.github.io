@@ -30,7 +30,7 @@ export function SiteFooter() {
         <strong><a href="/about">송경호 · Kyungho David Song, Ph.D.</a></strong>
       </div>
       <div className="footer-links">
-        <a href="https://scholar.google.com/citations?user=AE9lR2wAAAAJ&hl=ko" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        <a href="https://scholar.google.com/citations?user=laUVqqoAAAAJ&hl=ko" target="_blank" rel="noopener noreferrer">Google Scholar</a>
         <a href="https://github.com/songkyungho" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/kyungho-song-35a79990/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://www.facebook.com/songkyungho82?locale=ko_KR" target="_blank" rel="noopener noreferrer">Facebook</a>
