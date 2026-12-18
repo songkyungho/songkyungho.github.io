@@ -1,4 +1,662 @@
 {
+  "blog-skala-joint-disclosure-2026-12": {
+    "intro": [
+      "국제 AI 안전 보고서는 AI를 이용한 영향력 행사가 실험에서는 효과를 보이지만, 실제 환경에서 널리 확산되었거나 효과적이라는 체계적 증거는 제한적이라고 평가했다. 필자가 지난 노트에서 정치 영역을 증거를 확보하기 가장 어려운 영역이라고 쓴 것도 이 평가에서 출발했다. 2026년 12월 15일 오픈AI, 앤트로픽, 메타는 모스크바의 소프트웨어 회사 SKALA Technologies가 운영한 기만적 모병 작전에 관한 보고서를 같은 날 공개했다. 이번 공개는 세 회사가 각자 확인한 조각을 맞춰 한 작전의 전모를 재구성했다는 점에서, 보고서가 지적한 증거의 공백과 직접 관련된다. 이 노트는 세 보고서를 대조해 이번 공동 공개가 그 증거 딜레마를 어디까지 메우는지 확인한다."
+    ],
+    "summary": [
+      "국제 AI 안전 보고서는 실제 환경의 AI 영향력 행사에 관한 증거가 제한적이라고 평가했고, 그 증거의 상당 부분은 AI 기업의 자체 조사에 의존한다. 이번에 세 회사는 같은 작전의 서로 다른 단면을 보았다. 메타는 광고와 계정 같은 유인의 앞단을, 오픈AI는 60개 넘는 서비스와 AI 도구 10종 안팎을 연계한 도구의 사슬을, 앤트로픽은 고객관리 시스템과 재무 기록 같은 작전의 뒷단을 확인했다.",
+      "조각을 맞추자 한 회사의 화면에서는 평범한 소프트웨어 업무로 보이던 요청들이 기만적 모병 작전으로 드러났다. 모병과 같은 서버에서 언론을 사칭한 영향력 작전이 운영되었다는 사실도, 작전의 성과가 매우 낮았다는 사실도 수치로 확인되었다. 증거의 단위가 한 서비스의 대화에서 한 작전으로 확대되었다는 점에서, 이번 공개는 정치 영역의 증거 딜레마를 메우는 실증 사례다.",
+      "다만 이 수치는 행위자를 특정할 수 있는 사건형 악용만 보여 준다. 기업 간 공유의 대상이 아닌 오픈 웨이트(open-weight) 모델의 이용과, 가짜 뉴스 사이트가 여론에 미친 영향은 여전히 측정되지 않았다."
+    ],
+    "toc": [
+      {
+        "id": "ch1",
+        "text": "1. 증거가 부족한 영역"
+      },
+      {
+        "id": "ch2",
+        "text": "2. 세 회사가 본 세 단면"
+      },
+      {
+        "id": "ch3",
+        "text": "3. 조각을 맞추자 드러난 것"
+      },
+      {
+        "id": "ch4",
+        "text": "4. 여전히 측정하지 못한 것"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "h2",
+        "id": "ch1",
+        "text": "1. 증거가 부족한 영역"
+      },
+      {
+        "type": "h3",
+        "id": "s1-1",
+        "text": "1-1. 국제 AI 안전 보고서는 실제 환경의 AI 영향력 행사에 관한 증거가 제한적이라고 평가했다"
+      },
+      {
+        "type": "p",
+        "text": "국제 AI 안전 보고서 2026년판은 AI를 이용한 영향력 행사와 조작을 악의적 사용의 한 항목으로 다룬다. 다만 조작적 콘텐츠의 확산이 시스템 수준에서는 정보 체계에 관한 대중의 신뢰를 잠식할 수 있다고 보았다.[^1]"
+      },
+      {
+        "type": "p",
+        "text": "보고서의 평가는 실험과 현실을 구분한다. 실험 환경에서는 AI가 생성한 콘텐츠가 비전문가인 사람과 같거나 그 이상으로 사람들의 신념을 변화시켰다. 반면 실제 환경에서는 AI를 이용한 영향력 행사의 사례가 기록되고 있으나 아직 널리 확산되지는 않았다고 평가했다.[^1]"
+      },
+      {
+        "type": "p",
+        "text": "보고서는 그 근거의 하나로 AI 기업의 자체 조사를 제시했다. AI 기업이 AI를 이용한 영향력 작전을 조사한 결과, 해당 콘텐츠가 널리 공유되었다는 증거는 거의 확인되지 않았다. 보고서는 콘텐츠를 사람들에게 도달시키는 비용이 생성하는 비용보다 큰 경우가 많다는 점을 실제 환경에서 조작이 더 어려운 이유의 하나로 들었다.[^1]"
+      },
+      {
+        "type": "p",
+        "text": "증거의 공백도 명시되어 있다. 보고서는 현실적인 조건에서 효과를 평가하는 연구가 더 필요하지만, 현실 환경에서의 조작 평가는 윤리적 우려 때문에 수행하기 어렵다고 밝혔다.[^1]"
+      },
+      {
+        "type": "p",
+        "text": "요컨대 이 영역에서는 실험으로 역량이 확인되는데도 현실의 증거는 기업이 공개하는 조사에 크게 의존한다. 보고서가 '증거 딜레마(evidence dilemma)'라고 부른 상황이 뚜렷하게 나타나는 영역인 셈이다. SKALA 공동 공개는 이러한 기업 조사가 한 회사의 범위를 넘어 세 회사의 대조로 확대된 사례다."
+      },
+      {
+        "type": "refs",
+        "items": [
+          {
+            "n": 1,
+            "title": "International AI Safety Report 2026",
+            "meta": "국제 AI 안전 보고서, 2026-02",
+            "note": "영향력 행사와 조작에 관한 절(2.1.2): 시스템 수준의 영향, 실험 환경의 효과, 실제 환경의 증거와 AI 기업의 조사, 증거의 공백",
+            "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026",
+            "host": "internationalaisafetyreport.org",
+            "status": null
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "ch2",
+        "text": "2. 세 회사가 본 세 단면"
+      },
+      {
+        "type": "h3",
+        "id": "s2-1",
+        "text": "2-1. 메타는 유인의 앞단을 확인했다"
+      },
+      {
+        "type": "p",
+        "text": "메타는 2026년 초부터 페이스북, 인스타그램, 왓츠앱, 스레드에서 외국인을 러시아군에 모집하려던 네트워크를 제거했다. 표적은 주로 남부 아프리카였고, 경제적으로 어려운 지역의 남성과 디아스포라, 유학생이 포함되었다.[^2]"
+      },
+      {
+        "type": "p",
+        "text": "광고의 대부분은 군 복무라는 사실을 은폐하고 민간 일자리로 위장했다. 계약금 1만~1만8천 달러, 월급 2,500~3,000달러, 항공권과 비자, 러시아 시민권 취득 경로를 약속했다.[^2]"
+      },
+      {
+        "type": "p",
+        "text": "네트워크의 페이스북 페이지는 대부분 하루나 이틀만 게시물을 올렸다. 메타는 이를 반복된 차단에도 존재를 유지하려는 '소각 후 교체(burn-and-replace)' 방식으로 보았고, 표적 지역의 변화는 새로운 모집 대상을 시험한 결과일 수 있다고 해석했다.[^2]"
+      },
+      {
+        "type": "p",
+        "text": "메타는 제거 직후 위협 지표를 외부 연구자들과 공유했다. 다만 메타의 글에는 작전을 운영한 회사의 이름도, AI의 사용도 등장하지 않는다. 메타는 자사 서비스의 계정과 게시물만 확인할 수 있었기 때문이다."
+      },
+      {
+        "type": "refs",
+        "items": [
+          {
+            "n": 2,
+            "title": "Reporting a Deceptive Recruitment Network Across Tech Platforms",
+            "meta": "메타 투명성 센터, 2026-12-15",
+            "note": "네트워크의 표적, 위장 광고의 조건, 소각 후 교체 방식, 지표 공유",
+            "url": "https://transparency.meta.com/recent-updates/reporting-deceptive-recruitment-network-across-tech-platforms",
+            "host": "transparency.meta.com",
+            "status": null
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "s2-2",
+        "text": "2-2. 오픈AI는 도구의 사슬을 확인했다"
+      },
+      {
+        "type": "p",
+        "text": "오픈AI는 앤트로픽의 제보를 받고 조사를 시작했다. 자사 서비스의 기록과 공개 출처 조사를 결합해, 작전이 60개 넘는 서비스를 연계해 운영되었다고 평가했다.[^3]"
+      },
+      {
+        "type": "p",
+        "text": "작전에 쓰인 AI 모델과 도구는 10종 안팎이다. 챗GPT는 광고 이미지 생성과 메시지 번역에, 코덱스와 클로드는 고객관리 시스템과 앱의 코드 작성에 사용되었고, 작전 측은 두 도구가 서로의 결과를 검토하게 하기도 했다. 그록은 문제 해결과 가짜 후기 영상 제작에 사용되었다.[^3]"
+      },
+      {
+        "type": "p",
+        "text": "표적과 처음 대화하는 자동 응답 봇은 중국의 오픈 웨이트 모델인 큐원을 작전 측 서버에 설치해 운영한 것으로 보인다. 작전 측이 만든 가짜 뉴스 사이트에서는 구글의 오픈 웨이트 모델인 젬마로 만든 흔적이 확인되었다.[^3]"
+      },
+      {
+        "type": "p",
+        "text": "오픈AI는 운영 주체를 모스크바에 등록된 SKALA Technologies로 특정하고, 러시아의 군 모병에 관여하는 고객을 위해 일했을 가능성이 높다고 보았다. 운영자는 세계적으로 잠재 대상 약 7만 명을 확보했다고 기록했으나, 2025년 이후 실제로 모집한 인원은 약 70명으로 보인다.[^3]"
+      },
+      {
+        "type": "refs",
+        "items": [
+          {
+            "n": 3,
+            "title": "Disrupting and warning of Russian deceptive war recruitment across the internet",
+            "meta": "오픈AI 위협 보고서, 2026-12",
+            "note": "조사의 계기(2쪽), 60개 넘는 서비스와 AI 도구별 용도(6~9쪽), 운영 주체와 성과(10~11쪽)",
+            "url": "https://disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site/OpenAI-threat-report-deceptive-recruitment.pdf",
+            "host": "disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site",
+            "status": null
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "s2-3",
+        "text": "2-3. 앤트로픽은 작전의 뒷단을 확인했다"
+      },
+      {
+        "type": "p",
+        "text": "앤트로픽은 2026년 가을 이 작전의 클로드 이용을 탐지해 차단했다. 앤트로픽의 보고서는 작전 측의 내부 문서와 기록을 검토한 결과를 담고 있어, 모집 과정과 자금 흐름을 세 보고서 가운데 가장 자세히 보여 준다.[^4]"
+      },
+      {
+        "type": "p",
+        "text": "클로드는 모집 대상을 첫 광고 노출부터 러시아 도착과 입대까지 추적하는 고객관리 시스템, 그리고 위치 추적과 사진 촬영, 통화 기록 접근 권한을 요구하는 안드로이드 앱 개발에 사용되었다. 대상자의 여권 정보를 러시아 연방보안국(FSB)의 데이터베이스와 대조하는 선별 기능, 세 언어의 모집 대본, 단속을 피할 경유 경로와 국경에서 쓸 위장 진술 연습에도 사용되었다.[^4]"
+      },
+      {
+        "type": "p",
+        "text": "앤트로픽이 검토한 기록에서는 2026년 9월 한 달 동안 약 190명이 모집 절차에 진입했다. 최소 61명이 비자 절차를 밟았고 최소 15명이 러시아에 도착했으며, 입대한 것으로 기록된 사람은 1명이었다. 작전 측은 러시아에 보낸 1인당 240만~340만 루블(약 2만9천~4만1,500달러)을 요구했는데, 앤트로픽은 이 금액이 실제로 지급되었는지는 확인하지 못했다고 밝혔다.[^4]"
+      },
+      {
+        "type": "p",
+        "text": "클로드가 거절한 요청도 있었다. 짐바브웨 은행 잔고 증명의 위조, 러시아 관광 바우처의 복제, 가짜 보증서 작성, 홍보물에 군사 내용을 넣는 요청이다.[^4]"
+      },
+      {
+        "type": "p",
+        "text": "앤트로픽은 작전 측이 러시아 군사위원부, 연방보안국 국경 업무와 빈번하게 접촉했음을 확인했으나, 정부 기관이 회사를 지시하거나 자금을 댄 증거는 찾지 못했다고 밝혔다.[^4]"
+      },
+      {
+        "type": "refs",
+        "items": [
+          {
+            "n": 4,
+            "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
+            "meta": "앤트로픽, 2026-12-15",
+            "note": "탐지 시점과 모집 단계별 인원, 1인당 수수료(3~4쪽, 지급 여부는 13쪽), 클로드의 용도와 거절한 요청(4~6쪽), 정부 기관과의 관계(14~15쪽)",
+            "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+            "host": "anthropic.com",
+            "status": null
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "ch3",
+        "text": "3. 조각을 맞추자 드러난 것"
+      },
+      {
+        "type": "h3",
+        "id": "s3-1",
+        "text": "3-1. 따로 보면 평범한 업무가 합쳐서야 작전으로 드러났다"
+      },
+      {
+        "type": "p",
+        "text": "두 AI 회사는 같은 결론을 제시했다. 오픈AI는 각 용도를 따로 보면 평범하지만 합쳐 보면 작전의 악의적 성격이 드러났다고 썼다.[^5] 앤트로픽은 작전이 작은 과업으로 나뉘면 각각은 무해해 보이며, 활동 전체를 보고서야 목적이 분명해졌다고 썼다.[^6]"
+      },
+      {
+        "type": "p",
+        "text": "실제로 작전 측이 클로드에 요청한 일의 상당수는 고객관리 시스템 구축, 안드로이드 앱 디버깅, 급여표 작성처럼 작은 소프트웨어 회사의 일상 업무에 가까웠다.[^6] 한 회사의 정책 위반 탐지만으로는 이런 요청을 식별하기 어렵다."
+      },
+      {
+        "type": "p",
+        "text": "이 점이 증거 딜레마와 관련된다. 필자가 지난 노트에서 소개한 앤트로픽의 중간선거 자료는 한 회사의 서비스 안에서 정책 위반의 비율을 집계했다.[^7] 이번 공개는 회사의 경계를 넘어 한 행위자의 활동을 추적했다. 증거의 단위가 한 서비스의 대화에서 한 작전으로 확대된 셈이다."
+      },
+      {
+        "type": "p",
+        "text": "조각이 맞춰진 경로도 확인된다. 메타가 연초에 네트워크를 제거하고 지표를 공유했고, 앤트로픽이 가을에 클로드 이용을 탐지해 오픈AI에 알렸으며, 두 회사가 각각 메타에 연락했다.[^5,8] 오픈AI는 이번 공개를 세 회사의 첫 공동 위협 공개라고 불렀다.[^5]"
+      },
+      {
+        "type": "refs",
+        "items": [
+          {
+            "n": 5,
+            "title": "Disrupting and warning of Russian deceptive war recruitment across the internet",
+            "meta": "오픈AI 위협 보고서, 2026-12",
+            "note": "첫 공동 위협 공개(1쪽), 따로 보면 평범한 용도라는 평가와 앤트로픽의 제보(2쪽)",
+            "url": "https://disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site/OpenAI-threat-report-deceptive-recruitment.pdf",
+            "host": "disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site",
+            "status": null
+          },
+          {
+            "n": 6,
+            "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
+            "meta": "앤트로픽, 2026-12-15",
+            "note": "작은 과업으로 나뉜 작전과 일상 업무에 가까운 요청(22~23쪽)",
+            "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+            "host": "anthropic.com",
+            "status": null
+          },
+          {
+            "n": 7,
+            "title": "AI와 민주주의의 증거 딜레마: 측정하지 않는 위험은 존재하지 않는 위험이 된다",
+            "meta": "송경호, 2026-12",
+            "note": "앤트로픽 중간선거 자료의 집계 방식(2-3)",
+            "url": "https://songkyungho.github.io/writing/archive/blog-democracy-evidence-dilemma-2026-12",
+            "host": "songkyungho.github.io",
+            "status": null
+          },
+          {
+            "n": 8,
+            "title": "Reporting a Deceptive Recruitment Network Across Tech Platforms",
+            "meta": "메타 투명성 센터, 2026-12-15",
+            "note": "앤트로픽과 오픈AI가 각각 연락해 온 경위",
+            "url": "https://transparency.meta.com/recent-updates/reporting-deceptive-recruitment-network-across-tech-platforms",
+            "host": "transparency.meta.com",
+            "status": null
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "s3-2",
+        "text": "3-2. 모병 작전에는 언론을 사칭한 영향력 작전이 결합되어 있었다"
+      },
+      {
+        "type": "p",
+        "text": "작전 측은 아프리카 독자를 겨냥한 뉴스 사이트 세 곳을 운영했다. 세 사이트는 모병 사이트와 같은 모스크바의 서버를 사용하고 같은 디자인 틀을 공유했으며, 일부 기사는 세 사이트에 같은 주소로 게시되었다.[^9]"
+      },
+      {
+        "type": "p",
+        "text": "기사는 대체로 러시아에 우호적이었고 짐바브웨를 비롯한 아프리카 정부에는 비판적이지 않았다. 모든 사이트가 러시아와 아프리카를 잇는 교역과 금융망을 강조하는 서사를 공유했다. 기자로 소개된 한 인물의 프로필 사진은 상업용 사진이었다.[^9]"
+      },
+      {
+        "type": "p",
+        "text": "앤트로픽은 이 사이트들을 러시아를 아프리카 정부의 친구로 그리려는 영향력 작전으로 평가했다. 사이트의 이메일 가입 양식은 이 서사에 호의적인 독자를 확보하고, 그 독자를 모병이나 모집책의 후보로 삼는 데 사용되었을 수 있다. 모병 앱을 '독립' 기사로 소개해 신뢰를 부여하는 역할도 했다.[^9]"
+      },
+      {
+        "type": "p",
+        "text": "오픈AI는 이 사이트들이 2026년 5월 사흘 사이에 만들어졌고, 젬마를 이용한 자동 게시 체계의 흔적이 있다고 보고했다.[^10]"
+      },
+      {
+        "type": "p",
+        "text": "이 수법은 낯설지 않다. 지난 노트에서 다룬 앤트로픽의 중간선거 자료에서도 차단된 악용의 첫 번째 유형은 독립 언론으로 가장한 가짜 지역 언론 사이트였다.[^11] 요컨대 여론을 겨냥한 작전과 사람을 전선으로 보내는 작전이 같은 조직, 같은 서버에서 운영되었다."
+      },
+      {
+        "type": "refs",
+        "items": [
+          {
+            "n": 9,
+            "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
+            "meta": "앤트로픽, 2026-12-15",
+            "note": "가짜 뉴스 사이트의 서사와 기자 사진, 영향력 작전 평가, 공유 서버와 디자인 틀(16~17쪽)",
+            "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+            "host": "anthropic.com",
+            "status": null
+          },
+          {
+            "n": 10,
+            "title": "Disrupting and warning of Russian deceptive war recruitment across the internet",
+            "meta": "오픈AI 위협 보고서, 2026-12",
+            "note": "사이트의 생성 시기와 젬마 자동 게시의 흔적(7, 16쪽)",
+            "url": "https://disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site/OpenAI-threat-report-deceptive-recruitment.pdf",
+            "host": "disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site",
+            "status": null
+          },
+          {
+            "n": 11,
+            "title": "AI와 민주주의의 증거 딜레마: 측정하지 않는 위험은 존재하지 않는 위험이 된다",
+            "meta": "송경호, 2026-12",
+            "note": "중간선거 기간에 차단된 네 가지 악용 유형(2-3)",
+            "url": "https://songkyungho.github.io/writing/archive/blog-democracy-evidence-dilemma-2026-12",
+            "host": "songkyungho.github.io",
+            "status": null
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "s3-3",
+        "text": "3-3. 공개된 수치는 작전의 성과가 매우 낮았음을 보여 준다"
+      },
+      {
+        "type": "p",
+        "text": "오픈AI가 인용한 운영자 기록에서 잠재 대상 약 7만 명 가운데 모집된 인원은 약 70명이었고, 핵심 표적인 짐바브웨에서 최근 기록한 성공률은 0.4%였다. 운영자 스스로도 작전의 효과가 매우 낮다고 평가했다.[^12]"
+      },
+      {
+        "type": "p",
+        "text": "앤트로픽이 검토한 9월 자료에서도 약 190명 가운데 입대로 기록된 사람은 1명이었다. 8월 27일 하루의 마케팅 보고서에서는 광고비 390달러로 잠재 대상 1,153명을 확보했으나, 수집된 여권은 16건, 앱 등록은 7건이었다.[^13]"
+      },
+      {
+        "type": "p",
+        "text": "이 결과는 AI 기업의 조사에서 영향력 작전의 콘텐츠가 널리 공유된 증거가 거의 없었다는 국제 AI 안전 보고서의 평가(1-1)와 같은 방향이다. 오픈AI는 작전이 운영한 텔레그램 채널의 구독자가 2026년 12월 7일 기준 13명이었다고 보고했다.[^12]"
+      },
+      {
+        "type": "p",
+        "text": "이 수치를 근거로 AI 악용의 위험이 과장되었다고 볼 수도 있겠으나, 이 역시 한 가지 해석에 불과하다. 오픈AI는 이 작전을 지금까지 확인한 기만 작전 가운데 기술적으로 가장 복잡한 구성으로 평가했다. 그러나 대상자를 최종적으로 설득하는 일은 사람 운영자가 담당했다고 보았다.[^12] 이 사례에서 AI는 50명 남짓한 조직이 수십 개 서비스를 연계한 기반을 운영하는 데 사용되었으나, 모집의 성과를 크게 높이지는 못했다."
+      },
+      {
+        "type": "p",
+        "text": "성과가 낮았다고 해서 피해가 작았던 것은 아니다. 대상자들은 감시 기능이 있는 앱을 설치하고 여권을 제출했으며, 기록된 소수는 실제로 러시아에 도착했다.[^13]"
+      },
+      {
+        "type": "refs",
+        "items": [
+          {
+            "n": 12,
+            "title": "Disrupting and warning of Russian deceptive war recruitment across the internet",
+            "meta": "오픈AI 위협 보고서, 2026-12",
+            "note": "가장 복잡한 교차 플랫폼 구성이라는 평가(2쪽), 사람 운영자의 설득(6쪽), 텔레그램 채널 구독자(8쪽), 잠재 대상과 모집 인원, 짐바브웨 성공률(11쪽)",
+            "url": "https://disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site/OpenAI-threat-report-deceptive-recruitment.pdf",
+            "host": "disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site",
+            "status": null
+          },
+          {
+            "n": 13,
+            "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
+            "meta": "앤트로픽, 2026-12-15",
+            "note": "9월 모집 단계별 인원(4쪽), 하루 마케팅 보고서(9쪽), 감시 기능이 있는 앱(11쪽)",
+            "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+            "host": "anthropic.com",
+            "status": null
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "s3-4",
+        "text": "3-4. 같은 작전의 수치도 보고서마다 다르다"
+      },
+      {
+        "type": "p",
+        "text": "세 보고서의 수치는 일치하지 않는다. 작전 인력은 오픈AI가 약 50명, 앤트로픽이 최소 52명으로 제시했다.[^14,15] 표적 국가는 오픈AI가 약 20개국, 앤트로픽이 짐바브웨와 에스와티니, 콩고민주공화국, 보츠와나, 에콰도르를 포함해 최소 15개국으로 제시했고, 메타는 주로 남부 아프리카라고만 밝혔다.[^14,15,16]"
+      },
+      {
+        "type": "p",
+        "text": "약속된 계약금도 다르다. 메타는 1만~1만8천 달러, 오픈AI는 최소 1만 달러로 제시했다. 앤트로픽은 도착 시 1만5천 달러가 약속되었으나 작전 측의 수수료 내역에는 1만 달러로 책정되어 있었다고 보고했다.[^14,15,16]"
+      },
+      {
+        "type": "p",
+        "text": "성과 수치의 차이는 기간과 출처의 차이에서 비롯된다. 오픈AI의 약 70명은 2025년 이후의 누적을 운영자가 주장한 수치이고, 앤트로픽의 1명은 2026년 9월에 유입된 사람에 관한 기록이다. 두 수치를 서로 충돌하는 결과로 볼 일은 아니다."
+      },
+      {
+        "type": "p",
+        "text": "국내 보도는 세 보고서의 수치를 혼합해 보도했다. 직원 최소 52명은 앤트로픽의 수치이고, 60개 넘는 플랫폼과 최소 20개국은 오픈AI의 수치다.[^17] 요컨대 세 보고서는 단일한 데이터가 아니라 서로 다른 자리에서 작성된 세 기록이므로, 수치마다 출처를 확인하며 읽어야 한다."
+      },
+      {
+        "type": "refs",
+        "items": [
+          {
+            "n": 14,
+            "title": "Disrupting and warning of Russian deceptive war recruitment across the internet",
+            "meta": "오픈AI 위협 보고서, 2026-12",
+            "note": "인력 약 50명과 약 20개국(2~3쪽), 계약금(4쪽), 2025년 이후 모집 인원(11쪽)",
+            "url": "https://disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site/OpenAI-threat-report-deceptive-recruitment.pdf",
+            "host": "disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site",
+            "status": null
+          },
+          {
+            "n": 15,
+            "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
+            "meta": "앤트로픽, 2026-12-15",
+            "note": "표적 국가(3쪽), 인력(6쪽), 약속한 계약금과 수수료 내역(12~13쪽)",
+            "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+            "host": "anthropic.com",
+            "status": null
+          },
+          {
+            "n": 16,
+            "title": "Reporting a Deceptive Recruitment Network Across Tech Platforms",
+            "meta": "메타 투명성 센터, 2026-12-15",
+            "note": "표적 지역과 광고의 계약금",
+            "url": "https://transparency.meta.com/recent-updates/reporting-deceptive-recruitment-network-across-tech-platforms",
+            "host": "transparency.meta.com",
+            "status": null
+          },
+          {
+            "n": 17,
+            "title": "\"월급 340만원\"…러시아 업체, AI로 외국인 속여 우크라전 투입 시도",
+            "meta": "동아일보, 2026-12-16",
+            "note": "세 회사의 공동 발표를 전한 국내 보도",
+            "url": "https://donga.com/news/Inter/article/all/20261216/135211397/1",
+            "host": "donga.com",
+            "status": null
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "ch4",
+        "text": "4. 여전히 측정하지 못한 것"
+      },
+      {
+        "type": "h3",
+        "id": "s4-1",
+        "text": "4-1. 기업 간 공유의 대상이 아닌 모델에는 계정 차단으로 대응할 수 없다"
+      },
+      {
+        "type": "p",
+        "text": "세 회사의 대응은 모두 자사 서비스의 계정을 차단하고 재가입을 탐지하는 방식이었다. 그런데 오픈AI는 작전의 자동 응답 봇이 작전 측 서버에 설치한 큐원으로, 가짜 뉴스 사이트가 젬마로 운영된 것으로 추정했다. 작전 측은 모델을 내려받아 직접 실행하는 도구인 올라마도 사용했다.[^18]"
+      },
+      {
+        "type": "p",
+        "text": "내려받아 직접 실행한 오픈 웨이트 모델에는 차단할 계정이 없다. 젬마를 배포한 구글과 큐원을 배포한 알리바바는 이번 공동 공개에 참여하지 않았고, 참여했더라도 이용 기록을 보유하지 않았을 공산이 크다. 오픈AI는 젬마의 사용을 작전 측 사이트에 심어진 코드에서 확인했다고 밝혔다.[^18]"
+      },
+      {
+        "type": "p",
+        "text": "오픈 웨이트 모델이 맡은 일은 자동 응답과 기사 게시처럼 비교적 단순했으니 문제가 작다고 볼 수도 있겠으나, 이 두 기능은 표적과의 첫 대화와 여론을 겨냥한 기사 게시를 담당했다. 기업 간 위협 정보 공유는 계정이 존재하는 서비스 사이에서만 작동하므로, 작전이 오픈 웨이트 모델로 이동할수록 공유로 확보할 수 있는 증거는 감소한다."
+      },
+      {
+        "type": "refs",
+        "items": [
+          {
+            "n": 18,
+            "title": "Disrupting and warning of Russian deceptive war recruitment across the internet",
+            "meta": "오픈AI 위협 보고서, 2026-12",
+            "note": "올라마를 포함한 AI 도구 목록(6쪽), 작전 측 서버에 설치한 큐원(8쪽), 젬마를 이용한 자동 게시의 흔적(7, 16쪽)",
+            "url": "https://disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site/OpenAI-threat-report-deceptive-recruitment.pdf",
+            "host": "disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site",
+            "status": null
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "s4-2",
+        "text": "4-2. 공개된 증거는 사건형 악용에 머문다"
+      },
+      {
+        "type": "p",
+        "text": "필자는 지난 노트에서 정치 영역의 AI 위험을 사건형과 누적형으로 구분했다. 사건형은 특정 시점에 발생하고 가해자를 특정할 수 있는 위험이고, 누적형은 작은 변화가 쌓여 되돌리기 어려운 상태에 이르는 위험이다.[^19]"
+      },
+      {
+        "type": "p",
+        "text": "이번 공개는 사건형의 전형이다. 두 AI 회사의 보고서는 운영 회사의 이름과 등록 번호, 서버 주소, 앱의 해시값까지 특정했다. 기업의 위협 정보 공유는 이처럼 행위자를 특정할 수 있는 악용을 대상으로 설계되어 있다."
+      },
+      {
+        "type": "p",
+        "text": "반면 가짜 뉴스 사이트가 누구에게 얼마나 읽혔고 독자의 인식을 얼마나 바꾸었는지는 어느 보고서에도 나오지 않는다. 앤트로픽은 사이트의 목적과 서사를 평가했을 뿐 도달 범위를 제시하지 않았다.[^20] 러시아와 아프리카의 관계를 우호적으로 그리는 서사가 쌓이는 효과는 누적형 위험에 해당하며, 이번 공개의 측정 대상에 포함되지 않았다."
+      },
+      {
+        "type": "p",
+        "text": "필자가 참여한 한국의 전문가 자문단 연구에서도 같은 경향이 확인되었다. 제안된 의견 105건 가운데 점진적으로 누적되는 피해를 서술한 의견은 51건, 한 번의 사건을 서술한 의견은 7건이었다.[^19] 이번 공동 공개는 증거의 공백 가운데 사건형 악용의 일부를 메웠으나, 누적되는 영향에 관한 증거는 여전히 부족하다."
+      },
+      {
+        "type": "refs",
+        "items": [
+          {
+            "n": 19,
+            "title": "AI와 민주주의의 증거 딜레마: 측정하지 않는 위험은 존재하지 않는 위험이 된다",
+            "meta": "송경호, 2026-12",
+            "note": "사건형과 누적형의 구분(1-2), 전문가 자문단 연구의 의견 분류(3-2)",
+            "url": "https://songkyungho.github.io/writing/archive/blog-democracy-evidence-dilemma-2026-12",
+            "host": "songkyungho.github.io",
+            "status": null
+          },
+          {
+            "n": 20,
+            "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
+            "meta": "앤트로픽, 2026-12-15",
+            "note": "영향력 작전에 관한 평가의 범위(16~17쪽)",
+            "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+            "host": "anthropic.com",
+            "status": null
+          }
+        ]
+      },
+      {
+        "type": "h3",
+        "id": "s4-3",
+        "text": "4-3. 공개의 범위와 시점은 기업이 결정한다"
+      },
+      {
+        "type": "p",
+        "text": "세 보고서는 기업이 자사 서비스를 분석해 자율적으로 공개한 자료다. 어떤 작전을 공개할지, 어떤 수치를 제시할지는 기업이 결정했다."
+      },
+      {
+        "type": "p",
+        "text": "물론 이번 공개는 증거를 기업 밖으로 확장했다. 두 AI 회사는 도메인과 서버 주소, 앱의 해시값과 탐지 규칙을 공개하고 정부 당국과 다른 플랫폼에도 전달했다. 다른 연구자와 플랫폼이 같은 작전을 독립적으로 추적할 수 있게 된 것이다.[^21,22]"
+      },
+      {
+        "type": "p",
+        "text": "다만 기업이 발견하지 못한 작전이나 공개하지 않기로 한 작전은 이런 형태로 남지 않는다. 필자는 지난 노트에서 유럽연합이 선거 가이드라인 개정 초안으로 기업의 자율 공개를 보고 의무로 전환하려 한다고 썼는데, 그 의무의 대상은 플랫폼이고 기간은 선거의 전후다."
+      },
+      {
+        "type": "p",
+        "text": "필자는 기업 간 위협 정보 공유가 정례화되려면 기업의 보고를 받아 대조하고 공개 수준을 결정하는 공적 창구가 필요하다고 판단한다. 같은 작전에 관한 세 회사의 수치도 기간과 기준이 달랐는데(3-4), 공통 양식으로 보고를 받아 대조하는 기관이 있었다면 수치가 혼합되어 보도되는 일도 줄었을 것이다."
+      },
+      {
+        "type": "p",
+        "text": "이러한 창구에 관한 논의는 이미 진행되고 있다. OECD는 2025년 AI 사고의 공통 보고 체계를 제시했다. 29개 항목 가운데 7개를 필수 항목으로 지정해, 국가와 분야가 달라도 같은 기준으로 사고를 보고하도록 하려는 시도다.[^23]"
+      },
+      {
+        "type": "p",
+        "text": "정책 연구단체 퓨처 소사이어티는 2026년 10월 공통 보고 양식과, 민감도에 따라 등급을 나눈 정보 공유 채널을 갖춘 국제 AI 사고 네트워크를 제안했다. 새로운 국제 협정 없이 소수 국가의 협력으로 시작할 수 있다는 제안이다. 같은 글은 9월 25일 미국과 중국이 중대한 AI 사고를 서로 통보하는 양자 채널의 설치에 합의했으나 그 범위는 아직 확정되지 않았다고 지적했다.[^24]"
+      },
+      {
+        "type": "p",
+        "text": "SKALA의 가짜 뉴스 사이트(3-2)는 국제 논의에서 '외국의 정보 조작과 간섭(FIMI)'이라고 부르는 활동에 해당할 수 있다. 이 영역에서는 캐나다 정부가 탐지와 공개를 직접 담당하고 있다."
+      },
+      {
+        "type": "p",
+        "text": "캐나다 외교부의 신속대응메커니즘(RRM Canada)은 디지털 정보 환경에서 외국 정부가 지원하는 허위정보를 감시하고, G7 신속대응메커니즘을 이끈다. 2023년 10월에는 의원 수십 명을 겨냥한 '스패무플라주(Spamouflage)' 캠페인을 탐지했다고 발표했다. 발표문은 이 캠페인이 중국과 연계되어 있고 딥페이크로 보이는 영상을 사용했다고 밝혔다.[^25]"
+      },
+      {
+        "type": "p",
+        "text": "선거에 관해서는 사전 경고와 사후 보고를 결합한다. 캐나다 사이버보안센터는 2025년 총선을 앞두고 중국, 러시아, 이란이 AI 도구로 개입을 시도할 가능성이 매우 높다고 평가했다. 다만 허위정보나 AI를 이용한 사이버 활동이 선거의 무결성을 근본적으로 훼손할 가능성은 매우 낮다고 보았다.[^26]"
+      },
+      {
+        "type": "p",
+        "text": "선거가 끝난 뒤 캐나다 정부는 외국의 개입 시도가 탐지되었으나 선거의 무결성에는 영향을 미치지 않았다고 발표했다.[^27] 2026년 2월에는 외교부 차관이 하원 위원회에서 이 총선에 AI를 이용한 유의미한 개입이 관측되지 않았다고 밝혔다.[^28]"
+      },
+      {
+        "type": "p",
+        "text": "캐나다의 사례는 공적 기관이 위협이 확인되지 않았다는 결론까지 공개한다는 점에서 참고할 만하다. 우려와 실제 위협을 구분하는 근거가 기업의 자율 공개가 아닌 공적 보고로 축적되기 때문이다."
+      },
+      {
+        "type": "p",
+        "text": "캐나다는 국제 논의도 주도하고 있다. 11월 9일 캐나다와 프랑스를 포함한 6개국 정상은 첨단 AI의 안전과 보안을 위한 파리 공동선언에 서명했고, 앤트로픽과 오픈AI를 포함한 기업들도 참여했다. 선언은 정보 공유와 보고, 조기 경보 체계를 세 번째 약속으로 제시했다.[^29] 카니 총리가 12월 G20 정상회의에서 금융안정위원회를 본뜬 기술안정위원회의 설립을 제안할 계획이며, 이 기구가 사고 대응 절차를 담당할 수 있다는 보도도 나왔다.[^30]"
+      },
+      {
+        "type": "p",
+        "text": "다만 이 논의들의 중심은 AI 시스템과 관련된 사고의 보고이고, 캐나다의 체계는 선거와 외국 정부가 지원하는 활동에 집중되어 있다. 여러 회사의 서비스에 걸친 악용 작전을 한 건으로 묶는 방법과, 계정이 없는 오픈 웨이트 모델의 이용을 포함하는 방법은 아직 구체화되지 않았다. 이번 공동 공개는 공적 창구가 수집해야 할 보고의 형태를 미리 보여 준다는 점에서도 의미가 있다."
+      },
+      {
+        "type": "p",
+        "text": "정치 영역의 AI 위험에 관한 증거는 여러 회사가 조각을 맞추는 방식으로 축적되기 시작했다. 다음 과제는 그 조각에 오픈 웨이트 모델과 누적되는 영향을 포함하는 일이다."
+      },
+      {
+        "type": "refs",
+        "items": [
+          {
+            "n": 21,
+            "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
+            "meta": "앤트로픽, 2026-12-15",
+            "note": "계정 차단, 새 탐지 방법, 기만적 모병의 별도 집행 영역 지정, 침해 지표와 탐지 규칙 공개(22~23쪽)",
+            "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+            "host": "anthropic.com",
+            "status": null
+          },
+          {
+            "n": 22,
+            "title": "Disrupting and warning of Russian deceptive war recruitment across the internet",
+            "meta": "오픈AI 위협 보고서, 2026-12",
+            "note": "대응 절차(12쪽), 운영 회사와 도메인, 앱 해시값 등 위협 지표(15~17쪽)",
+            "url": "https://disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site/OpenAI-threat-report-deceptive-recruitment.pdf",
+            "host": "disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site",
+            "status": null
+          },
+          {
+            "n": 23,
+            "title": "Towards a common reporting framework for AI incidents",
+            "meta": "OECD, 2025",
+            "note": "공통 보고 체계의 29개 항목과 7개 필수 항목(15~16쪽)",
+            "url": "https://www.oecd.org/en/publications/towards-a-common-reporting-framework-for-ai-incidents_f326d4ac-en.html",
+            "host": "oecd.org",
+            "status": null
+          },
+          {
+            "n": 24,
+            "title": "What Governments Need to Stop AI Incidents From Becoming Crises",
+            "meta": "퓨처 소사이어티, 2026-10-20",
+            "note": "국제 AI 사고 네트워크의 구성 요소, 미중 사고 통보 채널 합의와 그 범위",
+            "url": "https://thefuturesociety.org/ai-incident-reporting-governments",
+            "host": "thefuturesociety.org",
+            "status": null
+          },
+          {
+            "n": 25,
+            "title": "Rapid Response Mechanism Canada detects Spamouflage campaign targeting Members of Parliament",
+            "meta": "캐나다 외교부, 2023-10-23",
+            "note": "RRM Canada의 임무와 G7 신속대응메커니즘, 의원 수십 명을 겨냥한 캠페인의 탐지와 귀속",
+            "url": "https://www.canada.ca/en/global-affairs/news/2023/10/rapid-response-mechanism-canada-detects-spamouflage-campaign-targeting-members-of-parliament.html",
+            "host": "canada.ca",
+            "status": null
+          },
+          {
+            "n": 26,
+            "title": "Cyber Threats to Canada's Democratic Process: 2025 Update",
+            "meta": "캐나다 사이버보안센터, 2025-03",
+            "note": "AI 도구를 이용한 개입 시도의 가능성과 선거 무결성 훼손 가능성에 관한 평가",
+            "url": "https://www.cyber.gc.ca/en/guidance/cyber-threats-canadas-democratic-process-2025-update",
+            "host": "cyber.gc.ca",
+            "status": null
+          },
+          {
+            "n": 27,
+            "title": "Government of Canada publishes election security and integrity reports covering the 45th general election",
+            "meta": "캐나다 정부, 2025-10-02",
+            "note": "개입 시도의 탐지와 선거 무결성에 관한 결론",
+            "url": "https://www.canada.ca/en/democratic-institutions/news/2025/10/government-of-canada-publishes-election-security-and-integrity-reports-covering-the-45th-general-election.html",
+            "host": "canada.ca",
+            "status": null
+          },
+          {
+            "n": 28,
+            "title": "As AI 'very quickly' blurs truth and fiction, experts warn of U.S. threat",
+            "meta": "Global News, 2026-02-07",
+            "note": "총선에서 AI를 이용한 유의미한 개입이 관측되지 않았다는 발언",
+            "url": "https://globalnews.ca/news/11649043/ai-deepfake-disinformation-us-trump",
+            "host": "globalnews.ca",
+            "status": null
+          },
+          {
+            "n": 29,
+            "title": "Joint Declaration: Paris Call for AI Safety and Security",
+            "meta": "캐나다 총리실, 2026-11-09",
+            "note": "서명한 6개국 정상과 기업, 정보 공유·보고·조기 경보 체계 약속",
+            "url": "https://pm.gc.ca/en/news/statements/2026/11/09/joint-declaration-paris-call-ai-safety-and-security",
+            "host": "pm.gc.ca",
+            "status": null
+          },
+          {
+            "n": 30,
+            "title": "Prime Minister Carney reportedly to push G20 leaders to create a technology stability board for AI oversight",
+            "meta": "CBC, 2026-12",
+            "note": "기술안정위원회 구상과 사고 대응 절차",
+            "url": "https://cbc.ca/news/politics/carney-g20-ai-9.7460014",
+            "host": "cbc.ca",
+            "status": null
+          }
+        ]
+      }
+    ]
+  },
   "blog-modu-ai-political-bias-2026-12": {
     "intro": [
       "정부 지원으로 개발한 '모두의 AI'가 정치 쟁점에 진보 성향으로 편향된 답변을 한다는 보도가 나왔다.[^1] 같은 날 \"세금이 투입된 선전용 확성기\"라는 정당 논평까지 이어졌다.[^2] 이 노트는 그 조사가 실제로 측정한 내용을 확인하고, 조사가 전제만 하고 묻지 않은 문제, 즉 정답을 정할 수 없는 물음에 AI가 응답하는 방식을 정리한다. 필자는 인공지능안전연구소에서 일하지만 이 글은 개인의 견해임을 밝혀 둔다."
