@@ -8,6 +8,14 @@
     "image": "/images/sites/digest.webp"
   },
   {
+    "name": "AI 안전 뉴스",
+    "description": "지난 AI 안전·거버넌스 뉴스를 주제·연도·날짜별로 찾아봅니다.",
+    "since": 2026,
+    "status": "운영 중",
+    "url": "https://songkyungho.github.io/ai-safety-digest/archive.html",
+    "image": "/images/sites/news.webp"
+  },
+  {
     "name": "AI 안전 라이브러리",
     "description": "세계 각국의 AI 법·가이드라인·정책 문서를 모았습니다.",
     "since": 2026,
@@ -61,7 +69,8 @@
     "since": 2026,
     "status": "운영 중",
     "url": "https://songkyungho.github.io/democracy_risk_appendix/",
-    "image": "/images/sites/appendix.webp"
+    "image": "/images/sites/appendix.webp",
+    "home": false
   },
   {
     "name": "Korea AI Basic Act Explorer",

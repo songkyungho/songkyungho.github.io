@@ -5,10 +5,20 @@
       "description": "AI 안전·거버넌스 동향을 매일 모아 정리합니다.",
       "url": "https://songkyungho.github.io/ai-safety-digest/",
       "colors": [
+        "#2b2e3a",
+        "#3d4150"
+      ],
+      "image": "/images/sites/digest.webp"
+    },
+    {
+      "title": "AI 안전 뉴스",
+      "description": "지난 AI 안전·거버넌스 뉴스를 주제·연도·날짜별로 찾아봅니다.",
+      "url": "https://songkyungho.github.io/ai-safety-digest/archive.html",
+      "colors": [
         "#474284",
         "#565193"
       ],
-      "image": "/images/sites/digest.webp"
+      "image": "/images/sites/news.webp"
     },
     {
       "title": "AI 안전 라이브러리",
@@ -69,16 +79,6 @@
         "#3f627f"
       ],
       "image": "/images/sites/translations.webp"
-    },
-    {
-      "title": "AI 시대, 민주주의의 위험 · 온라인 부록",
-      "description": "보고서 「AI 시대, 민주주의의 위험」의 온라인 부록입니다. 안내받은 비밀번호로 열람합니다.",
-      "url": "https://songkyungho.github.io/democracy_risk_appendix/",
-      "colors": [
-        "#434280",
-        "#535290"
-      ],
-      "image": "/images/sites/appendix.webp"
     },
     {
       "title": "Korea AI Basic Act Explorer",

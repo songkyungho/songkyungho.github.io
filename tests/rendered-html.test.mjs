@@ -64,12 +64,14 @@ test("renders the AI safety site banners from projects.json", async () => {
     assert.equal(site?.image, link.image, `same thumbnail as /projects: ${link.title}`);
   }
 
-  // 프로젝트 페이지의 운영 중 사이트를 모두 배너로 두고, 같은 크기로 한 줄에 셋씩 둔다.
+  // 프로젝트 페이지의 운영 중 사이트를 배너로 두고, 같은 크기로 한 줄에 셋씩 둔다. "home": false인 사이트는 프로젝트 페이지에만 둔다.
   const list = html.match(/<ul class="project-links">([\s\S]*?)<\/ul>/)?.[1] ?? "";
   assert.equal((list.match(/<li>/g) ?? []).length, projects.links.length);
   for (const site of sites.filter((item) => item.status === "운영 중")) {
-    assert.ok(projects.links.some((link) => link.url === site.url), `banner for site: ${site.name}`);
+    assert.equal(projects.links.some((link) => link.url === site.url), site.home !== false, `banner for site: ${site.name}`);
   }
+  // 배너 순서: 다이제스트, 뉴스, 라이브러리.
+  assert.deepEqual(projects.links.slice(0, 3).map((link) => link.title), ["AI 안전 다이제스트", "AI 안전 뉴스", "AI 안전 라이브러리"]);
 
   // FEATURED 여섯 칸: 책 웹판과 프로젝트 카드, 최신 연구·보고서 한 칸, 골라 둔 연구(featuredResearch). 배너에 있는 사이트는 다시 싣지 않는다.
   const featured = html.match(/FEATURED<\/p>([\s\S]*?)<\/section>/)?.[1] ?? "";

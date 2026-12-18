@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/projects" },
 };
 
-type Site = { name: string; description: string; with?: string; since: number; status: string; url: string; image: string };
+type Site = { name: string; description: string; with?: string; since: number; status: string; url: string; image: string; home?: boolean };
 
 // 운영 중인 것을 먼저, 같은 묶음 안에서는 시작 연도가 늦은 것부터. 같은 해는 데이터 순서대로.
 const groups = ["운영 중", "종료"].map((status) => ({
