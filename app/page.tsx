@@ -140,7 +140,7 @@ export default function Home() {
                 {/* 위는 프로젝트 페이지와 같은 섬네일, 아래 글자 칸은 각 사이트 메인 헤더와 같은 그라데이션 */}
                 <a href={item.url} target="_blank" rel="noopener noreferrer" style={{ background: `linear-gradient(165deg, ${item.colors[0]} 0%, ${item.colors[1]} 100%)` }}>
                   <img src={item.image} alt="" width={960} height={536} loading="lazy" />
-                  <strong>{item.title}<span aria-hidden="true"> ↗</span></strong>
+                  <strong>{item.title}</strong>
                   <span>{item.description}</span>
                 </a>
               </li>

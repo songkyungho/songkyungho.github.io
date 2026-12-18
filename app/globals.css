@@ -306,7 +306,6 @@ a.source-title:hover { text-decoration: underline; text-underline-offset: 3px; }
 .project-links a { display: block; height: 100%; padding: 0 0 16px; overflow: hidden; border-radius: 4px; color: #f4f2eb; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; }
 .project-links img { display: block; width: 100%; height: auto; aspect-ratio: 960 / 536; object-fit: cover; }
 .project-links strong { display: block; padding: 13px 18px 0; font-size: .88rem; font-weight: 650; letter-spacing: -.01em; }
-.project-links strong span { opacity: .7; font-weight: 400; }
 .project-links a > span { display: block; margin-top: 4px; padding: 0 18px; color: rgba(244, 242, 235, .78); font-size: .72rem; line-height: 1.5; }
 .project-links a:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(29, 29, 31, .14); }
 
