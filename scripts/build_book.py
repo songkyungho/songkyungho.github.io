@@ -4,7 +4,10 @@
 app/data/book.json(부·장·절·블록)과 public/book/img/(그림)를 만든다.
 원고를 고친 뒤 이 스크립트를 다시 돌리면 웹판이 따라간다.
 
-사용: python3 scripts/build_book.py <정본.hwpx>
+사용: python3 scripts/build_book.py <정본.hwpx> --force
+
+2026-12-21부터 웹판 데이터(app/data/book.json)가 정본이다(저자 결정). 그 뒤의 교정은
+book.json에만 있으므로, 이 스크립트를 다시 돌리면 교정이 사라진다. 그래서 --force 없이는 돌지 않는다.
 """
 import html
 import io
@@ -15,6 +18,11 @@ import zipfile
 from pathlib import Path
 
 from PIL import Image
+
+if "--force" not in sys.argv:
+    sys.exit("book.json이 정본이다(2026-12-21). hwpx에서 다시 뽑으면 그 뒤의 교정이 사라진다. 정말 다시 뽑으려면 --force를 붙인다.")
+sys.argv = [a for a in sys.argv if a != "--force"]
+
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_JSON = ROOT / "app" / "data" / "book.json"

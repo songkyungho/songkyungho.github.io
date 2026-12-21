@@ -1,4 +1,5 @@
-// 『AI 안전』 웹판 데이터. app/data/book.json은 scripts/build_book.py가 정본 hwpx에서 만든다.
+// 『AI 안전』 웹판 데이터. 2026-12-21부터 app/data/book.json이 정본이다(저자 결정). 본문은 이 파일을 직접 고친다.
+// scripts/build_book.py는 옛 정본 hwpx에서 처음 뽑을 때 쓴 도구이고, 다시 돌리면 그 뒤의 교정이 사라진다.
 import data from "../data/book.json";
 
 export type Figure = { type: "figure"; src: string; width: number; height: number; label: string; caption: string; sources: string[] };
