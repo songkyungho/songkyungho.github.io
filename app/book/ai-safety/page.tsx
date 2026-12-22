@@ -3,7 +3,7 @@ import { BOOK_COVER, BOOK_PATH, book, chapterHeading, entries, groups } from "..
 
 export const metadata: Metadata = {
   title: `${book.cover.title}: ${book.cover.subtitle} | 송경호`,
-  description: "『국제 AI 안전 보고서』를 따라 읽는 교양서 『AI 안전』의 웹판이다. 누구나 무료로 읽을 수 있다.",
+  description: "『국제 AI 안전 보고서』를 따라 읽는 청소년 교양서 『AI 안전』의 웹판이다. 누구나 무료로 읽을 수 있다.",
   alternates: { canonical: BOOK_PATH },
 };
 
@@ -31,7 +31,7 @@ export default function BookHome() {
         <div>
           <h2>이 책에 대하여</h2>
           <p>
-            이 책은 『국제 AI 안전 보고서』를 따라 읽으며 AI 안전을 이해하는 데 필요한 최소한의 지식을 정리한다. 이
+            이 책은 청소년들을 위해 쓴 교양서로, 『국제 AI 안전 보고서』를 따라 읽으며 AI 안전을 이해하는 데 필요한 최소한의 지식을 정리한다. 이
             보고서는 30개가 넘는 나라와 국제기구가 지명한 100명 넘는 전문가가 AI를 두고 아는 것과 모르는 것을 정리한
             과학적 종합이다. 1부에서는 지금의 AI가 할 수 있는 일을, 2부에서는 악용과 오작동, 사회의 균열이라는 세 갈래
             위험을 살핀다. 3부에서는 위험을 줄이는 기술과 제도, 사회의 회복력을 다루고, 4부에서는 위험을 정의하고

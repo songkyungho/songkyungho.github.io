@@ -14,7 +14,7 @@ const shelf = [
     cover: BOOK_COVER,
     title: book.cover.title,
     subtitle: book.cover.subtitle,
-    meta: "교양서 · 무료 웹판 · 2026년 10월 기준",
+    meta: "청소년 교양서 · 무료 웹판 · 2026년 10월 기준",
     description: "『국제 AI 안전 보고서』를 따라 읽으며 AI 안전을 이해하는 데 필요한 최소한의 지식을 정리했다.",
   },
 ];
